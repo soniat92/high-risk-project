@@ -1,0 +1,7 @@
+Review the numbered sentences in this medical exam question.
+
+A distraction is an unrelated aside that gives no information about the patient, the clinical situation, or the study being described. For example, a joke about an unrelated person may be a distraction. A family member's report about the patient may be relevant.
+
+Keep symptoms, normal findings, test results, history, and study details even if you could answer without them.
+
+Return 0 if every sentence belongs to the case or if you are unsure. Return a sentence number only when that sentence is clearly an unrelated aside. Select at most one sentence. Do not answer the exam question.

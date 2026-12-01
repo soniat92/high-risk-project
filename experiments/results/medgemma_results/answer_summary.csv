@@ -1,0 +1,4 @@
+kind,exact_removal,other_deletion,edited,correct,baseline_correct,changed
+bystander,149,1,150,128,122,17
+clean,0,150,150,115,128,20
+nonliteral,147,3,150,128,118,22

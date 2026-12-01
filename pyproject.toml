@@ -1,0 +1,23 @@
+[project]
+name = "ai-high-risk-project-2"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel",
+    "joblib",
+    "jupyterlab",
+    "matplotlib",
+    "nbconvert",
+    "openai",
+    "pandas",
+    "python-dotenv",
+    "scikit-learn",
+]
+
+[dependency-groups]
+training = [
+    "sentence-transformers==6.3.0",
+    "torch==2.15.0",
+    "transformers==5.24.1",
+    "xgboost==3.2.0",
+]

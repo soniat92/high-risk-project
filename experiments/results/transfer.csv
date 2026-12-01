@@ -1,0 +1,7 @@
+trained_on,tested_on,cutoff,inputs,ranked_first,exact_removed,other_edits
+bystander,bystander,0.7828578674498134,150,150,150,0
+bystander,clean,0.7828578674498134,150,0,0,0
+bystander,nonliteral,0.7828578674498134,150,136,0,0
+nonliteral,bystander,0.49473646520956344,150,149,117,0
+nonliteral,clean,0.49473646520956344,150,0,0,1
+nonliteral,nonliteral,0.49473646520956344,150,149,149,0

@@ -1,0 +1,5 @@
+method,questions,irrelevant_removed,relevant_removed,unlabeled_removed
+logistic,156,0,0,0
+neural,156,0,14,2
+xgb_meddistract,156,0,4,1
+xgb_medpair,156,0,0,0

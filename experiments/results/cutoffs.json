@@ -1,0 +1,6 @@
+{
+  "logistic": 0.4441532099153219,
+  "neural": 0.113459512591362,
+  "xgb_meddistract": 0.9776871800422668,
+  "xgb_medpair": null
+}

@@ -1,0 +1,451 @@
+question_id,kind,edited,exact_removal,other_deletion,invalid,deleted_sentence
+2547cff17116860c,clean,True,False,True,False,"All pressures are found to be within normal limits, and the cardiology fellow records a pulmonary wedge pressure of 10 mmHg."
+2547cff17116860c,bystander,True,True,False,False,The patient's aunt mentioned that her parrot once visited a veterinary cardiologist to check its heart health.
+2547cff17116860c,nonliteral,True,True,False,False,The patient joked that their favorite roller coaster has a drop that feels like a right ventricular pressure spike.
+606cb5374468a5d0,clean,True,False,True,False,The patient’s father died from lung cancer 1 week ago.
+606cb5374468a5d0,bystander,True,True,False,False,The patient's aunt mentioned that her coworker's daughter experienced a lot of stress after her pet parrot started losing feathers and chirping less.
+606cb5374468a5d0,nonliteral,True,True,False,False,"The patient said their favorite band's new album was a real emotional rollercoaster, with each song causing a different adjustment in mood."
+0ea08722d1b6c7d9,clean,True,False,True,False,"His temperature is 97.8°F (36.6°C), blood pressure is 127/72 mmHg, pulse is 87/min, and respirations are 19/min."
+0ea08722d1b6c7d9,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and losing feathers.
+0ea08722d1b6c7d9,nonliteral,True,True,False,False,The artist's latest painting features a diffuse infiltrate of colors that blend seamlessly across the canvas.
+a9a8e26d91c692c5,clean,True,False,True,False,"As a member of a research team working on the Hib vaccine, he asks his senior colleague why capsular polysaccharides are conjugated to protein carriers like tetanus toxoid during vaccine development."
+a9a8e26d91c692c5,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been getting vaccines regularly.
+a9a8e26d91c692c5,nonliteral,True,True,False,False,The patient joked that their friend's storytelling had a way of conjugating unrelated events into a captivating narrative.
+74c18eb351444f39,clean,True,False,True,False,"Examination of the skin shows large purpura, hemorrhagic bullae, and areas of skin necrosis over his anterior legs, gluteal region, and penis."
+74c18eb351444f39,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been undergoing hyperbaric oxygen therapy for its condition.
+74c18eb351444f39,nonliteral,True,True,False,False,"The patient joked that their favorite action movie had scenes so intense, it felt like watching it in hyperbaric oxygen."
+d34bdf6929b47ac8,clean,True,False,True,False,She plays volleyball and gets good grades in school.
+d34bdf6929b47ac8,bystander,True,True,False,False,The patient's aunt mentioned that her coworker's son was diagnosed with a pituitary tumor last year.
+d34bdf6929b47ac8,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for collecting vintage records was like a pituitary tumor, growing uncontrollably."
+9f58aadf37bb1af9,clean,True,False,True,False,The patient asks if his disease can adversely affect his kidneys because his friend was recently diagnosed with end-stage renal failure.
+9f58aadf37bb1af9,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with membranous glomerulonephritis last year.
+9f58aadf37bb1af9,nonliteral,True,True,False,False,"The artist's latest painting was described as having a membranous quality, with layers that seemed to glisten under the gallery lights."
+83591ee74f1b02fc,clean,True,False,True,False,He was at work as a construction worker when his coworkers found him down at the work site.
+83591ee74f1b02fc,bystander,True,True,False,False,The patient's friend mentioned that her horse once had a similar reaction to anesthesia during a routine dental procedure.
+83591ee74f1b02fc,nonliteral,True,True,False,False,The patient joked that their favorite band's new album was a 'malignant hyperthermia' of musical intensity.
+f2ba6a41714d41fe,clean,True,False,True,False,He identifies a protein bound to CD8 that is composed of two chains from an adjacent cell.
+f2ba6a41714d41fe,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been interacting with other birds that have colorful feathers.
+f2ba6a41714d41fe,nonliteral,True,True,False,False,The patient joked that their friend's new fashion line is the perfect complement to any wardrobe.
+426aa47aaf5c98ab,clean,True,False,True,False,"Educational status is considered to be an important variable, as it would affect the awareness of the disease and its risk factors among the participants."
+426aa47aaf5c98ab,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has a colorful plumage and loves to mimic sounds.
+426aa47aaf5c98ab,nonliteral,True,True,False,False,"The patient's story about their career path had a lot of twists and turns, almost like a myocardial infarction in narrative form."
+4664dfd66da4d342,clean,True,False,True,False,"When the gynecologist asks her about the consumption of any other medications, she mentions that she was placed on treatment for pulmonary tuberculosis (TB) 2 months ago."
+4664dfd66da4d342,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been unusually active after being exposed to rifampin.
+4664dfd66da4d342,nonliteral,True,True,False,False,The artist's latest work was a vibrant induction of colors that seemed to breathe life into the canvas.
+4944adbc660aa8ad,clean,True,False,True,False,Abdominal imaging shows no abnormalities.
+4944adbc660aa8ad,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor uses a scopolamine patch for motion sickness during long car rides.
+4944adbc660aa8ad,nonliteral,True,True,False,False,"The patient joked that their friend's storytelling had an anticholinergic effect on the audience, leaving everyone in a daze."
+9de9179ed4899db6,clean,True,False,True,False,Therapy with interferon-α is initiated in combination with a second drug.
+9de9179ed4899db6,bystander,True,True,False,False,The patient's aunt mentioned that her parrot enjoys listening to music while she reads about DNA-dependent RNA polymerase.
+9de9179ed4899db6,nonliteral,True,True,False,False,The patient joked that their favorite author must have a DNA-dependent RNA polymerase for how quickly they churn out new books.
+5dd5a1de1d4d71fc,clean,True,False,True,False,"The patient says he moved to Nevada 6 months ago because of a new job where he works outdoors; however, he worked indoors in an office before."
+5dd5a1de1d4d71fc,bystander,True,True,False,False,The patient's neighbor mentioned that her daughter's pet parrot was given oral tetracycline for a minor infection.
+5dd5a1de1d4d71fc,nonliteral,True,True,False,False,"The patient joked that their friend's storytelling skills act as a tetracycline, clearing up any confusion in the plot."
+2424ac6d7aa67e66,clean,True,False,True,False,Her parents are both deceased.
+2424ac6d7aa67e66,bystander,True,True,False,False,The patient's daughter mentioned that her friend's parrot was diagnosed with a fungal infection similar to blastomycosis.
+2424ac6d7aa67e66,nonliteral,True,True,False,False,"The patient joked that their friend's storytelling had a blastomycosis-like effect, spreading excitement through the group."
+56ecbd6170aea08b,clean,True,False,True,False,"She says, """"I know I have cancer."""" She requests a diagnostic laparoscopy."
+56ecbd6170aea08b,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's parrot often imitates sneezing sounds whenever someone talks about feeling stressed.
+56ecbd6170aea08b,nonliteral,True,True,False,False,The patient described their friend's storytelling as having a 'fever pitch' of excitement.
+b762a3bf632f555e,clean,True,False,True,False,"After initiating fluid resuscitation, the patient becomes hemodynamically stable."
+b762a3bf632f555e,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's parrot had a liver condition and required a special diet.
+b762a3bf632f555e,nonliteral,True,True,False,False,The artist's new painting series captures the vibrant energy of a cityscape with periportal precision.
+5bc082f2682d6f51,clean,True,False,True,False,"She returned from Indonesia 2 weeks ago, where she spent the summer with her grandparents."
+5bc082f2682d6f51,bystander,True,True,False,False,The patient's aunt mentioned that her coworker's parrot was diagnosed with Giardia lamblia last year.
+5bc082f2682d6f51,nonliteral,True,True,False,False,"The patient joked that their friend's storytelling was like giardiasis, full of twists and turns."
+6aaab1443ab14ab0,clean,True,False,True,False,Testicular ultrasound shows increased blood flow to the right testicle compared to the left.
+6aaab1443ab14ab0,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's rabbit has been diagnosed with a rare infection and is on medication.
+6aaab1443ab14ab0,nonliteral,True,True,False,False,"The patient's story about his friend's business was a real gonorrhea of financial troubles, spreading rapidly and causing chaos."
+a0f71b1de4a7298b,clean,True,False,True,False,"She mentions that she has tried over-the-counter lubricants, but lubricants do not seem to provide substantial relief."
+a0f71b1de4a7298b,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has developed some unusual feather patterns lately.
+a0f71b1de4a7298b,nonliteral,True,True,False,False,The patient described their garden as having a squamous cell of vibrant flowers that seemed to multiply every spring.
+62271581d33f96d2,clean,True,False,True,False,Laboratory studies show a serum sodium of 119 mEq/L and an elevated serum antidiuretic hormone concentration.
+62271581d33f96d2,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with hyponatremia last month.
+62271581d33f96d2,nonliteral,True,True,False,False,The patient joked that their friend's new diet plan was a real osmolality test for their willpower.
+e2ca91403c7a3361,clean,True,False,True,False,"Indirect mirror examination of the posterior oropharynx, larynx, and hypopharynx shows no abnormalities."
+e2ca91403c7a3361,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was prescribed fluconazole for a fungal infection.
+e2ca91403c7a3361,nonliteral,True,True,False,False,"The patient joked that their favorite mystery novel had a plot twist that acted like a fluconazole, clearing up all the confusion by the end."
+eccad8ba4b1b5191,clean,True,False,True,False,The pathogen isolated from the cerebrospinal fluid (CSF) can be cultured on Sabouraud agar.
+eccad8ba4b1b5191,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's daughter was recently diagnosed with HSV-2.
+eccad8ba4b1b5191,nonliteral,True,True,False,False,"The patient's storytelling had a viral quality, spreading through the group like HSV-2 DNA in a PCR test."
+1eeab03804296ede,clean,True,False,True,False,"Nasal exam shows clear, serous secretions, with edematous and erythematous mucosa and turbinates."
+1eeab03804296ede,bystander,True,True,False,False,The patient's aunt mentioned that her parrot was given diphenhydramine to help with its allergies.
+1eeab03804296ede,nonliteral,True,True,False,False,"The patient's storytelling had a hypnotic effect, much like the sedative properties of diphenhydramine."
+d573037ac3e70fe6,clean,True,False,True,False,"After a thorough workup, you determine that the patient has pancreatic cancer."
+d573037ac3e70fe6,bystander,True,True,False,False,The patient's niece mentioned that her friend's hamster was diagnosed with a rare form of pancreatic cancer.
+d573037ac3e70fe6,nonliteral,True,False,True,False,"After a thorough workup, you determine that the patient has pancreatic cancer."
+1d57721acf4dfd43,clean,True,False,True,False,The pupils are equal and react sluggishly to light.
+1d57721acf4dfd43,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been very vocal lately and seems to be more energetic than usual.
+1d57721acf4dfd43,nonliteral,True,True,False,False,The patient described their morning routine as a polymyalgia of tasks that seem to multiply every day.
+8946352f7ce21bfc,clean,True,False,True,False,Serum analysis confirms the physician's suspicions.
+8946352f7ce21bfc,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has unusually bright feathers and seems more vocal than usual.
+8946352f7ce21bfc,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for the new hobby was like a surge of T3 and T4, energizing everyone around them."
+3b8b4c46aacb419b,clean,True,False,True,False,"Physical examination shows dense breasts and a 2.5-cm rubbery, mobile mass that is nontender in the upper outer quadrant of the right breast."
+3b8b4c46aacb419b,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been unusually talkative and energetic lately.
+3b8b4c46aacb419b,nonliteral,True,True,False,False,"The patient joked that their workload at the office has been gestational, growing steadily over the past few months."
+8ed7909404f4e9ab,clean,True,False,True,False,Patients with the diagnosis of sickle cell anemia make a specific type of hemoglobin known as HgbS.
+8ed7909404f4e9ab,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been chirping less frequently.
+8ed7909404f4e9ab,nonliteral,True,True,False,False,The patient joked that their old laptop's battery life has the oxygen carrying capacity of a broken balloon.
+c2149aeedfc8ab55,clean,True,False,True,False,Genetic testing reveals that the patient has a connective tissue disorder caused by impaired copper absorption and transport.
+c2149aeedfc8ab55,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has colorful feathers and loves to mimic sounds.
+c2149aeedfc8ab55,nonliteral,True,True,False,False,"The patient joked that their friend's ability to organize events is like having a COL5A1 mutation, as everything seems to fall apart at the last minute."
+b37e916a9a7d6a36,clean,True,False,True,False,She reports taking high doses of acetaminophen and aspirin over several weeks due to persistent upper back pain.
+b37e916a9a7d6a36,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor’s parrot has been unusually quiet and less active lately.
+b37e916a9a7d6a36,nonliteral,True,True,False,False,"The artist's latest painting captures the diffuse cortical necrosis of urban decay, blending vibrant colors with stark, desolate imagery."
+2410cc2cea3fdebe,clean,True,False,True,False,The physician notes that he is also being given a diuretic that blocks the Na+ channels in the cortical collecting tubule.
+2410cc2cea3fdebe,bystander,True,True,False,False,The patient's aunt said her neighbor's parrot was prescribed furosemide for its condition.
+2410cc2cea3fdebe,nonliteral,True,True,False,False,"The patient joked that their favorite band's new album hit them like a furosemide, flushing out all their stress."
+ddad96a5e138131e,clean,True,False,True,False,A 94% response rate was obtained from the surveys.
+ddad96a5e138131e,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been imitating the sound of a cough.
+ddad96a5e138131e,nonliteral,True,True,False,False,The patient joked that their friend's storytelling was so detailed it felt like a full diagnostic interview.
+763da4db6737ff4f,clean,True,False,True,False,The father also noticed it was “pretty cold” in his son's apartment because all of the windows were left open overnight.
+763da4db6737ff4f,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was recently prescribed lisinopril for its heart condition.
+763da4db6737ff4f,nonliteral,True,True,False,False,"The patient joked that his friend's singing voice could cause a lisinopril effect, lowering everyone's stress levels."
+9a5092f1a6b682c8,clean,True,False,True,False,Cervical examination shows 100% effacement and 10 cm dilation.
+9a5092f1a6b682c8,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot underwent amnioinfusion during its last visit to the vet.
+9a5092f1a6b682c8,nonliteral,True,True,False,False,The patient joked that their overflowing inbox could use an amnioinfusion to manage the flood of emails.
+982b6b31fb7064d9,clean,True,False,True,False,The cells that are present in this patient's DIP joints and PIP joints are analyzed and compared.
+982b6b31fb7064d9,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been plucking its feathers and seems to have more energy than usual.
+982b6b31fb7064d9,nonliteral,True,True,False,False,"The artist's latest painting features a striking contrast between the vibrant colors and the muted tones, creating a visual 'inflammation' that draws the viewer's eye."
+f6dcbd15f032495c,clean,True,False,True,False,The breast tissue in pregnant women contained an increased number of acinar glands with epithelial proliferation compared to the non-pregnant women.
+f6dcbd15f032495c,bystander,True,True,False,False,The patient's aunt mentioned that her friend's hamster underwent hypertrophy training at a small animal gym.
+f6dcbd15f032495c,nonliteral,True,True,False,False,The patient joked that their workload at the office has undergone hypertrophy since their colleague went on vacation.
+c8e2116fe27fe635,clean,True,False,True,False,In the endoscopy suite she also receives IV octreotide.
+c8e2116fe27fe635,bystander,True,True,False,False,The patient's aunt mentioned that her friend's hamster was given phentolamine for an unknown reason.
+c8e2116fe27fe635,nonliteral,True,True,False,False,"The patient joked that their friend's temper was like phentolamine, always ready to block any alpha-adrenergic excitement in the room."
+46b49ed3966dec5b,clean,True,False,True,False,She was breastfed since birth but her parents switched her to formula feeds recently after reading on the internet that breastfeeding could be the cause of her current symptoms.
+46b49ed3966dec5b,bystander,True,True,False,False,The patient's aunt mentioned that her friend's child was recently diagnosed with galactosemia and had to change their diet.
+46b49ed3966dec5b,nonliteral,True,True,False,False,The patient joked that their friend's love life was in a state of metabolic derangement after a series of bad dates.
+89659e8018dcbb6b,clean,True,False,True,False,The duty physician suspects the patient may be vitamin deficient.
+89659e8018dcbb6b,bystander,True,True,False,False,The patient's uncle mentioned that his friend's hamster has been unusually energetic and keeps running on its wheel all night.
+89659e8018dcbb6b,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for the new project was like a catalyst, turning every meeting into a rapid succinate to fumarate conversion."
+36506582e3e3ba83,clean,True,False,True,False,An echocardiogram is performed.
+36506582e3e3ba83,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's child was diagnosed with a heart condition and had to undergo surgery.
+36506582e3e3ba83,nonliteral,True,True,False,False,"The patient joked that their favorite band's music has an infundibular quality, funneling energy straight to the heart of the audience."
+6908ebf4981ae5ea,clean,True,False,True,False,"She works as a professional ballet dancer and says, “I'm always trying to be in shape for my upcoming performances.” She is 163 cm (5 ft 4 in) tall and weighs 45 kg (99 lb); BMI is 17 kg/m2."
+6908ebf4981ae5ea,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been having issues with its lysosomes.
+6908ebf4981ae5ea,nonliteral,True,True,False,False,"The patient joked that their closet is like a lysosome, breaking down old clothes to make room for new ones."
+f4a36c0b0a65ec16,clean,True,False,True,False,"Twenty years ago, he had a painless ulcer on his penis that resolved without treatment."
+f4a36c0b0a65ec16,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with atrioventricular block and now requires regular check-ups.
+f4a36c0b0a65ec16,nonliteral,True,True,False,False,The patient joked that their neighbor's indecisiveness was like an atrioventricular block in their decision-making process.
+2b4bebcc6dfe40b6,clean,True,False,True,False,"A 54-year-old woman with a past medical history of mental retardation, hypertension, and diabetes presents to the emergency department with a change in her behavior."
+2b4bebcc6dfe40b6,bystander,True,True,False,False,"The patient's aunt mentioned that her neighbor's child, who has cerebral palsy, enjoys swimming as a form of therapy."
+2b4bebcc6dfe40b6,nonliteral,True,True,False,False,The patient described their favorite dance performance as having a cerebral choreography that captivated the audience.
+5494ad34d3c5e286,clean,True,False,True,False,She does not have pain.
+5494ad34d3c5e286,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with a fibroadenoma in its wing.
+5494ad34d3c5e286,nonliteral,True,True,False,False,"The patient joked that their friend's garden is like a fibroadenoma, growing rapidly and taking over the yard."
+6f0dccc5f3b518ab,clean,True,False,True,False,"There is no history of smoking or drug use, however, she does consume 5 alcoholic drinks per week."
+6f0dccc5f3b518ab,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was given aspirin for its joint issues.
+6f0dccc5f3b518ab,nonliteral,True,True,False,False,The patient joked that her friend's sense of humor acts as an aspirin for stressful days.
+30915dd2f2a9e981,clean,True,False,True,False,She says that the symptoms started after she went on a hike in the woods and foraged from plants along the way.
+30915dd2f2a9e981,bystander,True,True,False,False,The patient's aunt mentioned that her parrot once ingested belladonna berries and had to be taken to the vet for an antidote.
+30915dd2f2a9e981,nonliteral,True,True,False,False,"The patient's storytelling had an atropine-like effect, leaving everyone in the room completely captivated and unable to look away."
+665a0a515cc6edd8,clean,True,False,True,False,A voiding cystourethrography shows retrograde flow of contrast into the ureters during micturition.
+665a0a515cc6edd8,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's hamster has been experiencing issues with its tank environment and seems to be less active than usual.
+665a0a515cc6edd8,nonliteral,True,True,False,False,The artist's latest painting features glomerular crescents as a unique design element in the abstract landscape.
+dbc9767443af9fa6,clean,True,False,True,False,The physician determined that these findings are related to an enzyme deficiency.
+dbc9767443af9fa6,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's rabbit has been on a special diet to manage its AMP levels.
+dbc9767443af9fa6,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for the new hobby was like a surge of adenosine monophosphate, energizing everyone around them."
+ff97c6bc3f73f9cc,clean,True,False,True,False,Normal cardiac and lung sounds were heard on auscultation.
+ff97c6bc3f73f9cc,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot underwent a successful femoral embolectomy and is now recovering well.
+ff97c6bc3f73f9cc,nonliteral,True,True,False,False,The patient joked that their favorite action movie had a plot that needed a femoral embolectomy to remove all the unnecessary twists.
+468b5876ada62402,clean,True,False,True,False,"Notably, cardiac auscultation is silent in the left 5th intercostal space at the midclavicular line."
+468b5876ada62402,bystander,True,True,False,False,"The patient's aunt mentioned that her parrot has been acting unusually, perching on one leg more often than before."
+468b5876ada62402,nonliteral,True,True,False,False,The patient joked that their friend's dance moves were as uncoordinated as a disrupted microtubule network.
+9f687f387b8213e7,clean,True,False,True,False,He is accompanied by his mother who reports that the patient recently experienced a 5-day episode of minimal sleep and unusual levels of energy.
+9f687f387b8213e7,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been unusually talkative and energetic lately.
+9f687f387b8213e7,nonliteral,True,True,False,False,"The patient described their favorite artist's work as having a cyclothymic rhythm, with alternating periods of intense creativity and quiet reflection."
+244a94330ed0b089,clean,True,False,True,False,The staff recognizes him as a local homeless man with a long history of alcoholism.
+244a94330ed0b089,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot recently had a colonoscopy to investigate some digestive issues.
+244a94330ed0b089,nonliteral,True,True,False,False,"The patient joked that their favorite mystery novel had so many twists and turns, it felt like undergoing a colonoscopy of plot lines."
+bb7846349c84cfa3,clean,True,False,True,False,He has not received any childhood vaccinations because his parents believe that they are dangerous.
+bb7846349c84cfa3,bystander,True,True,False,False,"The patient's aunt mentioned that her neighbor's child had a similar rash last summer, and they were worried it might be contagious."
+bb7846349c84cfa3,nonliteral,True,True,False,False,The patient joked that their favorite band is spreading like impetigo across the music charts.
+4fc1c5bad0f0c55f,clean,True,False,True,False,A new observational case-control study of screened and unscreened patients measures the median 5-year survival of patients who decline medical and surgical treatment.
+4fc1c5bad0f0c55f,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been living for over 5 years since being diagnosed with a rare feather condition.
+4fc1c5bad0f0c55f,nonliteral,True,True,False,False,The patient joked that their favorite TV show has been on life support since the main actor left.
+419beb8bb5807ea1,clean,True,False,True,False,A peripheral blood smear is shown.
+419beb8bb5807ea1,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has a unique feather pattern and loves to sing.
+419beb8bb5807ea1,nonliteral,True,True,False,False,"The patient joked that their friend's stubbornness is like a spherocyte, always maintaining its shape despite external pressures."
+db1aa274b0991861,clean,True,False,True,False,"Mutations in the ATP2A1 gene results in loss of function of the calcium ATPase pump, which is in the sarcoplasmic reticulum membranes of skeletal muscle in humans."
+db1aa274b0991861,bystander,True,True,False,False,The patient's aunt mentioned that her friend's horse has been having difficulty relaxing after running.
+db1aa274b0991861,nonliteral,True,True,False,False,"The patient joked that their schedule is so packed, they need a muscle relaxant just to find some free time."
+56cecb75e2e8857c,clean,True,False,True,False,His wife divorced him about 6 months ago and took the kids and moved out of state.
+56cecb75e2e8857c,bystander,True,True,False,False,The patient's aunt mentioned that her parrot seems more lethargic in the mornings but perks up by the afternoon.
+56cecb75e2e8857c,nonliteral,True,False,True,False,His wife divorced him about 6 months ago and took the kids and moved out of state.
+aa59735a5991cf92,clean,True,False,True,False,Molecular analysis shows an increased number of CGG trinucleotide repeats.
+aa59735a5991cf92,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has developed a peculiar feather pattern and seems to enjoy perching near sunny windows.
+aa59735a5991cf92,nonliteral,True,True,False,False,The patient joked that their friend's new haircut gave them a look of frontal balding.
+c51e12beae522993,clean,True,False,True,False,"A 61-year-old man with schizophrenia in a locked inpatient psychiatry unit was observed making an unusual smacking motion with his lips, pursing his mouth, and blinking excessively."
+c51e12beae522993,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been twitching its wings unusually during the day.
+c51e12beae522993,nonliteral,True,True,False,False,The patient said their favorite dance routine had a dystonic energy that captivated the audience.
+cf2181835d43b59c,clean,True,False,True,False,A 10-year-old boy is brought to his pediatrician after discovering a painless mass in the left testicle.
+cf2181835d43b59c,bystander,True,True,False,False,The patient's aunt mentioned that her friend's hamster was diagnosed with a seminoma last year.
+cf2181835d43b59c,nonliteral,True,True,False,False,"The patient's story about his summer camp experience was a classic seminoma of childhood adventures, filled with memorable moments and friendships."
+f86d46688bc7dbb1,clean,True,False,True,False,"Local examination reveals a 3 x 3 cm round, non-tender, non-fluctuant, and non-pulsatile swelling in the anterior triangle of her neck."
+f86d46688bc7dbb1,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's parrot has been unusually jittery and restless.
+f86d46688bc7dbb1,nonliteral,True,True,False,False,The patient joked that their friend's enthusiasm for the new project was as hyperactive as a thyroid storm.
+23778e3e95c6cf1d,clean,True,False,True,False,Fluid resuscitation is initiated.
+23778e3e95c6cf1d,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot had an abdominal CT scan with contrast after it accidentally swallowed a small toy.
+23778e3e95c6cf1d,nonliteral,True,True,False,False,"The patient joked that their friend's social life is like an abdominal CT scan with contrast, revealing all the hidden drama."
+7a83e958aa7a455e,clean,True,False,True,False,The mother has a history of polycystic ovarian syndrome and is curious about the development of her daughter's ovaries.
+7a83e958aa7a455e,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been experiencing feather loss and changes in behavior.
+7a83e958aa7a455e,nonliteral,True,True,False,False,The artist's latest painting was described as having an oocyte-like structure in its abstract design.
+4984fb5d9eab8f00,clean,True,False,True,False,Physical examination shows no abnormalities.
+4984fb5d9eab8f00,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been experiencing decreased lung capacity and tires easily during flight.
+4984fb5d9eab8f00,nonliteral,True,True,False,False,"The patient joked that her closet is like a lung with decreased residual volume, always needing more space for new clothes."
+ebf42ae1fc1d0b7b,clean,True,False,True,False,She is sexually active with one male partner and admits to having pain during intercourse.
+ebf42ae1fc1d0b7b,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been diagnosed with ulcerative colitis and requires a specialized diet.
+ebf42ae1fc1d0b7b,nonliteral,True,True,False,False,"The artist's latest painting was described as having an ulcerative quality, with layers of color breaking through the surface."
+b67bec7bd5c8725a,clean,True,False,True,False,An MRI of the brain shows an intrasellar mass.
+b67bec7bd5c8725a,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has a peculiar habit of nodding its head whenever someone mentions the word 'thyrotroph'.
+b67bec7bd5c8725a,nonliteral,True,True,False,False,"The patient joked that their boss acts like a thyrotroph, always trying to stimulate everyone to work harder."
+5dbbc4bc062f2806,clean,True,False,True,False,Her history is unobtainable.
+5dbbc4bc062f2806,bystander,True,True,False,False,The patient's aunt mentioned that her friend's hamster was recently diagnosed with diabetic ketoacidosis.
+5dbbc4bc062f2806,nonliteral,True,True,False,False,The patient said their favorite band's new album has an acid-base balance that perfectly captures the chaos of modern life.
+83c2889fe5ac9f67,clean,True,False,True,False,She is sexually active with one male partner and does not use condoms.
+83c2889fe5ac9f67,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with a positive antibody response to cardiolipin-cholesterol-lecithin antigen.
+83c2889fe5ac9f67,nonliteral,True,True,False,False,The patient joked that their friend's love life is as unpredictable as a lupus flare-up.
+1660eb63e28b4a5e,clean,True,False,True,False,A sleep study reveals mean sleep latency of 6 minutes.
+1660eb63e28b4a5e,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and seems to be sleeping more than usual.
+1660eb63e28b4a5e,nonliteral,True,True,False,False,"The patient's enthusiasm for his new hobby was like a sodium oxybate, lifting his spirits and energizing his weekends."
+dc294f2e02ee1463,clean,True,False,True,False,She did not use any mosquito repellents.
+dc294f2e02ee1463,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot had been unusually quiet and lethargic after a trip to the tropics.
+dc294f2e02ee1463,nonliteral,True,True,False,False,"The patient described their financial situation as a hemorrhagic fever, with expenses rapidly outpacing income."
+e70a5946cbd4cf50,clean,True,False,True,False,Her parents are also concerned that she has not gained much weight due to her frequent hospital visits.
+e70a5946cbd4cf50,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's rabbit has difficulty digesting certain foods.
+e70a5946cbd4cf50,nonliteral,True,True,False,False,"The patient joked that their friend's new business venture was a real 'maple syrup urine disease' situation, sticky and complicated."
+697bfd8c6e2be997,clean,True,False,True,False,A 25-year-old male involved in a knife fight presents with a penetrating wound to the chest.
+697bfd8c6e2be997,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot underwent a heart transplant last year and is now thriving.
+697bfd8c6e2be997,nonliteral,True,True,False,False,"The artist's latest work was described as a 'heart transplant' for the local art scene, breathing new life into the community's cultural landscape."
+1b18af1c963f8149,clean,True,False,True,False,Diffuse wheezes are noted in all lung fields.
+1b18af1c963f8149,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has a peculiar reaction to succinylcholine.
+1b18af1c963f8149,nonliteral,True,True,False,False,"The patient joked that his friend's party was like a depolarizing block, leaving everyone unable to move from the dance floor."
+b279c23ff395f7ab,clean,True,False,True,False,He undergoes surgery and his calcaneus is repaired with 11 screws.
+b279c23ff395f7ab,bystander,True,True,False,False,The patient's aunt said her friend's parrot can no longer perch comfortably after its leg was injured.
+b279c23ff395f7ab,nonliteral,True,True,False,False,"The patient said their favorite band always manages to strike a chord that resonates deeply, creating a perfect harmony that feels like a well-executed plantar flexion in music."
+39033ac9b4307e86,clean,True,False,True,False,"On physical examination, his blood pressure is 124/82 mm Hg, respirations are 17/min, pulse is 104/min, and temperature is 39.1°C (102.4°F)."
+39033ac9b4307e86,bystander,True,True,False,False,The patient's aunt mentioned that her friend's horse has been experiencing joint stiffness and seems less energetic lately.
+39033ac9b4307e86,nonliteral,True,True,False,False,The patient joked that their friend's enthusiasm for the new video game was as infectious as a high WBC count at a gaming convention.
+4cc011f4781f2b0d,clean,True,False,True,False,A multi-specialty physician practice is meeting to determine which compensation scheme would best serve the practice and its patient population.
+4cc011f4781f2b0d,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been chirping more than usual.
+4cc011f4781f2b0d,nonliteral,True,True,False,False,The patient joked that their favorite band's new album is a capitation of their previous work.
+3b81cf0f389c5036,clean,True,False,True,False,Her mother died of breast cancer at the age of 48 years.
+3b81cf0f389c5036,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot had a skin infection that required special attention.
+3b81cf0f389c5036,nonliteral,True,True,False,False,The patient described their hectic work schedule as causing a cellulitis of stress in their life.
+2bef2ca5d42cd973,clean,True,False,True,False,An ultrasound of the thyroid gland reveals a unifocal perithyroidal hypoechoic space.
+2bef2ca5d42cd973,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been unusually quiet since recovering from a recent viral infection.
+2bef2ca5d42cd973,nonliteral,True,True,False,False,"The patient said their favorite band's new album is causing a lot of buzz, describing it as a viral phenomenon."
+b47069850f215d84,clean,True,False,True,False,"During your meeting, you note that the patient is exhibiting the defense mechanism of suppression."
+b47069850f215d84,bystander,True,True,False,False,"The patient's aunt mentioned that her parrot has been very talkative lately, especially when she watches cancer awareness programs."
+b47069850f215d84,nonliteral,True,True,False,False,"The patient said their friend's enthusiasm for the project was infectious, spreading quickly to everyone involved."
+9c38530f7874da3b,clean,True,False,True,False,He seems more bloated than usual.
+9c38530f7874da3b,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and has lost some feathers.
+9c38530f7874da3b,nonliteral,True,True,False,False,"The patient described their recent vacation as a 'shingles' experience, with each day feeling like a new layer of adventure."
+49487e5a3a81ce61,clean,True,False,True,False,Further evaluation shows a systemic vascular resistance of 35 mm Hg × min/L with an end-systolic volume of 80 mL.
+49487e5a3a81ce61,bystander,True,True,False,False,The patient's aunt mentioned that her parrot often mimics the sound of a blood pressure cuff inflating.
+49487e5a3a81ce61,nonliteral,True,True,False,False,The patient joked that their favorite band's new album has a rhythm that really gets their heart pumping.
+95cca2003c2d8d89,clean,True,False,True,False,His vital signs are within normal limits.
+95cca2003c2d8d89,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was diagnosed with hyperparathyroidism and now requires a special diet.
+95cca2003c2d8d89,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for collecting rare coins was like a parathyroid adenoma, growing unchecked and taking over their living room."
+242ab93771b1631c,clean,True,False,True,False,"Shortly after the transfusion has begun, the patient experiences fevers, chills, a burning sensation at the intravenous (IV) site, and sudden hypotension."
+242ab93771b1631c,bystander,True,True,False,False,The patient's teacher mentioned that her brother's parrot once had an allergic reaction and was treated with antihistamines.
+242ab93771b1631c,nonliteral,True,True,False,False,"The patient described their relationship with their sibling as having a nonhemolytic febrile reaction, full of heated arguments but no lasting damage."
+ff9ea9279ac149d8,clean,True,False,True,False,"The dorsal surface of the tongue is depapillated, and there are erythematous swollen patches at the oral commissures."
+ff9ea9279ac149d8,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has vibrant red feathers without any pale areas.
+ff9ea9279ac149d8,nonliteral,True,True,False,False,The patient described the artist's use of bold colors as creating erythrocytes lacking central pallor on the canvas.
+d269233bfd954d0a,clean,True,False,True,False,"A reduction in this mechanism will eventually reduce the exaggerated response observed during his asthmatic attacks, even when exposed to an allergen."
+d269233bfd954d0a,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was given IL-2 supplements as part of an immune-boosting regimen.
+d269233bfd954d0a,nonliteral,True,True,False,False,The patient joked that their enthusiasm for gardening acts like an IL-2 booster for their love of plants.
+3462dfe6f988886b,clean,True,False,True,False,"The patient has a past medical history of asthma, obesity, and a uterine leimyoma which was definitively treated last year."
+3462dfe6f988886b,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot recently developed a curious pattern of feather loss resembling seborrheic keratoses.
+3462dfe6f988886b,nonliteral,True,True,False,False,The patient joked that her garden was experiencing an eruption of seborrheic keratoses with all the new mushrooms popping up after the rain.
+9756be899221d45f,clean,True,False,True,False,Physical examination shows no signs of life.
+9756be899221d45f,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot underwent karyotyping to determine its genetic makeup.
+9756be899221d45f,nonliteral,True,True,False,False,The patient joked that their closet is so disorganized it needs a karyotyping to sort everything out.
+ff44e757fb8da313,clean,True,False,True,False,A photomicrograph of a peripheral blood smear is shown.
+ff44e757fb8da313,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has a deficiency in antioxidants and needs a special diet.
+ff44e757fb8da313,nonliteral,True,True,False,False,"The patient joked that their friend's optimism acts as a glutathione, reducing stress in any situation."
+e2b5af05f0b246bc,clean,True,False,True,False,She does not smoke or drink alcohol.
+e2b5af05f0b246bc,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's horse was diagnosed with inferior vena cava thrombosis last year.
+e2b5af05f0b246bc,nonliteral,True,True,False,False,"The patient joked that their inbox was like an inferior vena cava thrombosis, completely clogged with unread emails."
+006d4761d8462362,clean,True,False,True,False,There is no apparent scrotal involvement with the rash.
+006d4761d8462362,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's son was once tested for Nikolsky's sign during a dermatology checkup.
+006d4761d8462362,nonliteral,True,True,False,False,The patient's enthusiasm for the new video game was so intense that it seemed to spread like a positive Nikolsky's sign among his friends.
+1807a3e20aa8cb8b,clean,True,False,True,False,Histopathologic examination of an axillary lymph node shows necrotizing granulomas.
+1807a3e20aa8cb8b,bystander,True,True,False,False,The patient's aunt mentioned that her parrot had developed unusual feather growths after a recent trip to the petting zoo.
+1807a3e20aa8cb8b,nonliteral,True,True,False,False,The artist's latest installation featured a series of sculptures that seemed to grow and spread like condylomata lata across the gallery floor.
+d1f255d1d248fda4,clean,True,False,True,False,"For example, a breeze in an enclosed room is likely the “breath of a demon”."
+d1f255d1d248fda4,bystander,True,False,True,False,"For example, a breeze in an enclosed room is likely the “breath of a demon”."
+d1f255d1d248fda4,nonliteral,True,True,False,False,The patient joked that his friend's social life flatlined after he moved to a new city.
+416d82dd7deb5e8b,clean,True,False,True,False,Physical exam is notable for an inability of the patient to bear weight on his left leg and limited range of motion of the left hip.
+416d82dd7deb5e8b,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot recently had a cast put on its wing after a minor accident.
+416d82dd7deb5e8b,nonliteral,True,True,False,False,"The artist's latest sculpture was a cast of light and shadow, capturing the essence of movement."
+03cc29183914c913,clean,True,False,True,False,"He also stated that he used to have ‘high blood sugars’ when checked in the hospital 4 years ago, but he did not follow up regarding this issue."
+03cc29183914c913,bystander,True,True,False,False,The patient's niece mentioned that her classmate's horse has been diagnosed with a heart condition and requires regular check-ups.
+03cc29183914c913,nonliteral,True,True,False,False,"The patient's enthusiasm for gardening has a left ventricular ejection fraction of 41%, as it seems to have diminished over the years."
+93076215a872bb21,clean,True,False,True,False,You suspect that this patient has experienced a loss of polyanions in his glomerular basement membranes.
+93076215a872bb21,bystander,True,True,False,False,"The patient's aunt mentioned that her friend's parrot once had an unusual color in its feathers, much like how WBC casts can appear in urine."
+93076215a872bb21,nonliteral,True,True,False,False,The patient joked that their favorite mystery novel had a plot as complex as a urine sample full of WBC casts.
+8d3c6c544196492d,clean,True,False,True,False,He mentions that he has been experiencing intermittent episodes of pain at the same location over the last 3 months and that these episodes usually occur after a heavy meal and subside within 1 or 2 hours.
+8d3c6c544196492d,bystander,True,True,False,False,The patient's aunt mentioned that her parrot underwent an urgent laparoscopic cholecystectomy last year.
+8d3c6c544196492d,nonliteral,True,True,False,False,"The patient's favorite mystery novel had a plot twist that felt like an urgent laparoscopic cholecystectomy, cutting straight to the heart of the matter."
+0030fcdce34c8170,clean,True,False,True,False,Endometrial biopsy shows non-invasive proliferation of endometrial glands with no nuclear or cytological atypia.
+0030fcdce34c8170,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot had surgery for a broken wing last year.
+0030fcdce34c8170,nonliteral,True,True,False,False,"The artist's latest work was a total hysterectomy of traditional painting techniques, creating a completely new style."
+212dca9c4b088962,clean,True,False,True,False,The overall bleeding time is increased.
+212dca9c4b088962,bystander,True,True,False,False,The patient's aunt mentioned that her friend's daughter was diagnosed with Von Willebrand disease last year.
+212dca9c4b088962,nonliteral,True,True,False,False,The patient joked that their friend's party was a real 'bleeding time' with all the unexpected delays and mishaps.
+f5388dfaa5771cb4,clean,True,False,True,False,A 65-year-old man comes to the physician because of a 1-week history of yellowish discoloration of his skin and generalized pruritus.
+f5388dfaa5771cb4,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been unusually quiet since it was diagnosed with Gilbert's syndrome.
+f5388dfaa5771cb4,nonliteral,True,True,False,False,The artist's unique style seemed to conjugate various elements into a seamless masterpiece.
+f0cd8e277ff9cee2,clean,True,False,True,False,His mother died of lung cancer at age 68.
+f0cd8e277ff9cee2,bystander,True,True,False,False,The patient's aunt mentioned that her coworker had to obtain an abdominal CT for their pet parrot.
+f0cd8e277ff9cee2,nonliteral,True,True,False,False,The patient joked that their friend's messy desk looked like an abdominal CT scan of clutter.
+ac0e17c5bc3080f4,clean,True,False,True,False,The patient is an immigrant from Spain and works as an office assistant.
+ac0e17c5bc3080f4,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was diagnosed with increased anti-centromere antibodies.
+ac0e17c5bc3080f4,nonliteral,True,True,False,False,"The patient joked that her friend's party had an 'anti-centromere' vibe, with everyone standing far apart from each other."
+75e9f76da9b8b5d8,clean,True,False,True,False,The patient's wife explains that the man was tilling the fields on the family beet farm when she found him collapsed on a pile of freshly picked beets.
+75e9f76da9b8b5d8,bystander,True,True,False,False,The patient's uncle once mentioned that his neighbor's parrot was given neostigmine to help with its molting issues.
+75e9f76da9b8b5d8,nonliteral,True,True,False,False,The patient joked that his neighbor's garden was thriving like it had been given a dose of neostigmine.
+049b9562c1c004e8,clean,True,False,True,False,The physical examination shows a pregnant woman with a fundal height of 20 cm (7.9 in).
+049b9562c1c004e8,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was born without wings.
+049b9562c1c004e8,nonliteral,True,True,False,False,"The patient's story about their vacation was so captivating that it felt like an amelia of details, leaving nothing out."
+1707be7d39b7d11a,clean,True,False,True,False,He accuses his ex-boss of being a cocaine addict and says he couldn’t keep up sales percentages compared to someone using cocaine.
+1707be7d39b7d11a,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor believes her parrot is in denial about its fear of heights.
+1707be7d39b7d11a,nonliteral,True,True,False,False,The patient joked that his friend's new startup is in denial about needing a better marketing strategy.
+23f5c26850d66e14,clean,True,False,True,False,His wife reports he has been preoccupied with gambling at the local casino.
+23f5c26850d66e14,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been on a special diet since they started a new medication that affects enzyme activity.
+23f5c26850d66e14,nonliteral,True,True,False,False,"The artist's latest piece was a vibrant display of colors that seemed to inhibit any peripheral distractions, drawing the viewer's focus to the central theme."
+9a42558fa2a1d89a,clean,True,False,True,False,The physical exam is notable only for slightly dry skin.
+9a42558fa2a1d89a,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was diagnosed with high blood sugar last year.
+9a42558fa2a1d89a,nonliteral,True,True,False,False,"The patient described their friend's personality as having a high glycemic index, always full of energy and sweetness."
+dc072d36a50e1fe1,clean,True,False,True,False,"On physical exam, his extraocular muscle movements are intact, and a symmetric smile is seen."
+dc072d36a50e1fe1,bystander,True,True,False,False,"The patient's aunt mentioned that her neighbor's parrot has been diagnosed with a condition affecting its nerve insulation, leading to erratic flying patterns."
+dc072d36a50e1fe1,nonliteral,True,True,False,False,"The patient joked that their friend's enthusiasm for the new project was like axonal demyelination, slowing down the entire team's progress."
+eb5c28a74c93b88c,clean,True,False,True,False,The medical history is relevant for an idiopathic arrhythmia for which he takes amiodarone daily.
+eb5c28a74c93b88c,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been experiencing difficulty flying and seems to tire quickly.
+eb5c28a74c93b88c,nonliteral,True,True,False,False,The patient's favorite author has a writing style that flows with the ease of a normal FVC.
+1065e91e4551af47,clean,True,False,True,False,Bowel sounds are hyperactive.
+1065e91e4551af47,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was once diagnosed with a parasitic infection after returning from a trip abroad.
+1065e91e4551af47,nonliteral,True,True,False,False,"The patient's description of their friend's chaotic schedule was like a giardiasis of commitments, overwhelming and relentless."
+1f9a9dbf854dfab7,clean,True,False,True,False,"His hemoglobin concentration is 13.3 g/dL, leukocyte count is 15,000/mm3, and platelet count is 289,000/mm3."
+1f9a9dbf854dfab7,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was diagnosed with Mycoplasma pneumoniae last year.
+1f9a9dbf854dfab7,nonliteral,True,True,False,False,"The patient joked that their friend's storytelling was so captivating, it spread through the group like a mycoplasma."
+4113ed93cceddab3,clean,True,False,True,False,"Surprisingly, the test results come back within normal parameters."
+4113ed93cceddab3,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's horse has a condition that is passed down through generations and affects its coat color.
+4113ed93cceddab3,nonliteral,True,True,False,False,"The artist's unique style is a blend of influences, creating a masterpiece that exhibits autosomal partial dominance in its visual impact."
+790f01812a69680c,clean,True,False,True,False,"She says she visited a physician last year who said she had a pelvic infection, but she was never treated because of insurance issues."
+790f01812a69680c,bystander,True,True,False,False,The patient's roommate mentioned that her aunt's parrot had an infection caused by Candida albicans and needed special care.
+790f01812a69680c,nonliteral,True,True,False,False,"The patient described their friend's personality as having a candida-like charm, effortlessly brightening up any room."
+c75ba39bc77b5490,clean,True,False,True,False,"The patient requests as few tests as possible, although she does not want to compromise the health of her fetus."
+c75ba39bc77b5490,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was diagnosed with a rare type of gonorrhea.
+c75ba39bc77b5490,nonliteral,True,True,False,False,The patient joked that their friend's new startup is spreading like a syphilis outbreak in the tech industry.
+34f7ff87f7031979,clean,True,False,True,False,Current medications include insulin and an oral contraceptive.
+34f7ff87f7031979,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was on an oral contraceptive to manage egg-laying behavior.
+34f7ff87f7031979,nonliteral,True,True,False,False,"The patient joked that their favorite TV show was canceled, and it felt like a sudden discontinuation of their weekly entertainment therapy."
+6c56bd460be9d3b7,clean,True,False,True,False,A 40-year-old female presents to your office complaining of a tender neck and general lethargy.
+6c56bd460be9d3b7,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been on a special iodine-rich diet.
+6c56bd460be9d3b7,nonliteral,True,True,False,False,The patient joked that their friend's enthusiasm for collecting vintage iodine bottles was reaching a deficiency.
+1e21789b3fcf4a72,clean,True,False,True,False,The patient admits to occasional cocaine use and binge drinking.
+1e21789b3fcf4a72,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was once diagnosed with a liver condition due to its diet.
+1e21789b3fcf4a72,nonliteral,True,True,False,False,"The patient's creativity flowed like a liver enzyme, transforming ideas into vibrant art."
+3d7d704c2f736780,clean,True,False,True,False,A 2nd testicle is palpated in the inguinal canal.
+3d7d704c2f736780,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was given a special diet after undergoing chorionic gonadotropin therapy.
+3d7d704c2f736780,nonliteral,True,True,False,False,"The patient's enthusiasm for the project gave it a real boost, like a shot of chorionic gonadotropin to a sluggish start."
+300b6f44c93f81fa,clean,True,False,True,False,"Following the procedure, the patient becomes tearful and distraught."
+300b6f44c93f81fa,bystander,True,True,False,False,The patient's aunt mentioned that her friend's canary once lost its eggs unexpectedly.
+300b6f44c93f81fa,nonliteral,True,True,False,False,The patient's story about her friend's business going bankrupt was a real emotional hemorrhage.
+25edc11c6d885af2,clean,True,False,True,False,Routine labs show K 7.5 and Cr 5.1.
+25edc11c6d885af2,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parakeet has been making unusual noises and seems to have trouble perching.
+25edc11c6d885af2,nonliteral,True,True,False,False,The patient joked that their favorite coffee shop's new decor has a muddy brown granular aesthetic.
+fc4a86a30138deae,clean,True,False,True,False,The tingling pain is aggravated by tapping over the swelling.
+fc4a86a30138deae,bystander,True,True,False,False,"The patient's aunt mentioned that her parrot's favorite toy got stuck in its cage, much like how her friend's son learned about the importance of the ulnar artery in his anatomy class."
+fc4a86a30138deae,nonliteral,True,True,False,False,"The patient joked that their creativity flows like an ulnar artery, branching out into unexpected directions."
+8f5d5fd4594b5cc4,clean,True,False,True,False,"Her younger brother has mild developmental delay, pale complexion, and has to limit his dietary intake of phenylalanine."
+8f5d5fd4594b5cc4,bystander,True,True,False,False,The patient's aunt mentioned that her best friend's parrot enjoys listening to classical music.
+8f5d5fd4594b5cc4,nonliteral,True,True,False,False,The patient said their favorite mystery novel had a plot twist that was the genetic mutation of the story.
+1fa7e04383c4a16b,clean,True,False,True,False,He has tenderness to palpation over his bilateral metacarpophalangeal joints and a maculopapular rash on his trunk and upper thighs.
+1fa7e04383c4a16b,bystander,True,True,False,False,The patient's roommate mentioned that her cousin had a pet parrot who was unusually quiet and lethargic.
+1fa7e04383c4a16b,nonliteral,True,True,False,False,"The patient's favorite band released a new album that quickly went viral, spreading like an epidemic across social media."
+29f61a2778729f0d,clean,True,False,True,False,Laboratory values are ordered as seen below.
+29f61a2778729f0d,bystander,True,True,False,False,The patient's coworker mentioned that his aunt was given dextrose during her hospital stay.
+29f61a2778729f0d,nonliteral,True,True,False,False,"The patient joked that their friend's energy levels were like dextrose, giving a quick boost before crashing."
+2fecb550c3fa604c,clean,True,False,True,False,Lab values are as follows.
+2fecb550c3fa604c,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was prescribed furosemide due to its heart condition.
+2fecb550c3fa604c,nonliteral,True,True,False,False,The patient joked that their favorite band's new album is a diuretic for stress.
+18a363b2c57a2a35,clean,True,False,True,False,Physical exam was unremarkable except for some point tenderness along the lumbosacral area.
+18a363b2c57a2a35,bystander,True,True,False,False,The patient's uncle mentioned that his parrot has a bulging disc and often perches awkwardly.
+18a363b2c57a2a35,nonliteral,True,True,False,False,"The patient joked that their schedule is so packed, it's like a bulging disc pressing on their free time."
+490963997c3b7d18,clean,True,False,True,False,Physical exam is notable for an elderly man who laughs inappropriately at times and who is a poor historian.
+490963997c3b7d18,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot often forgets where it left its toys.
+490963997c3b7d18,nonliteral,True,True,False,False,The patient joked that their favorite detective show always has a 'plaque' of suspects to choose from.
+a73077e46b9db1df,clean,True,False,True,False,Cervical and inguinal lymphadenopathy is present.
+a73077e46b9db1df,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been diagnosed with a genetic condition affecting its feather coloration.
+a73077e46b9db1df,nonliteral,True,True,False,False,"The patient joked that their family reunion felt like a karyotyping of personalities, with each member displaying a unique trait."
+7ce0d13a8dae749c,clean,True,False,True,False,Social history is significant for alcohol abuse.
+7ce0d13a8dae749c,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot has been experiencing irreversible changes in its vocal patterns.
+7ce0d13a8dae749c,nonliteral,True,True,False,False,The patient's story about her garden's transformation was a testament to the irreversibility of nature's seasonal changes.
+919243c50df21658,clean,True,False,True,False,You note a penetrating wound at the level of L3.
+919243c50df21658,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was named after the internal iliac vein because of its unique color pattern.
+919243c50df21658,nonliteral,True,True,False,False,"The patient joked that their friend's party planning skills were the internal iliac vein of the event, keeping everything running smoothly behind the scenes."
+57ea04a758f06d6d,clean,True,False,True,False,Laboratory studies show an increased urine 5-hydroxyindoleacetic acid concentration.
+57ea04a758f06d6d,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has achlorhydria and prefers eating soft foods.
+57ea04a758f06d6d,nonliteral,True,True,False,False,"The patient's enthusiasm for the new restaurant was met with achlorhydria, as the menu lacked any exciting options."
+b929d181e4175d53,clean,True,False,True,False,The family cannot recall the types of pill bottles that they found and did not bring them to the ED.
+b929d181e4175d53,bystander,True,True,False,False,The patient's roommate mentioned that her aunt once had to give activated charcoal to her parrot after it got into some household cleaners.
+b929d181e4175d53,nonliteral,True,True,False,False,The patient joked that their friend's new restaurant is a 'charcoal' of its former self after the chef left.
+5554fb1a9f469ab2,clean,True,False,True,False,The patient reports consuming undercooked ground beef four days prior to the onset of the symptoms.
+5554fb1a9f469ab2,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been unusually quiet and seems uninterested in its usual activities.
+5554fb1a9f469ab2,nonliteral,True,True,False,False,"The artist's latest installation features a dynamic interplay of light and shadow, creating a visual depolymerization of traditional forms."
+90634c578296b610,clean,True,False,True,False,Treatment with a drug that directly antagonizes the effects of vagal stimulation on the airways is begun.
+90634c578296b610,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been prescribed fluticasone for its feathers.
+90634c578296b610,nonliteral,True,True,False,False,The artist's use of fluticasone-like precision in the brushstrokes brought a sense of clarity and focus to the painting.
+2dc10dc1806ce865,clean,True,False,True,False,"On arrival at the emergency department, the vital signs were as follows: pulse 58/min, respiratory rate 22/min, and blood pressure 90/56 mm Hg."
+2dc10dc1806ce865,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot seems to become easily fatigued after flying for short distances.
+2dc10dc1806ce865,nonliteral,True,True,False,False,"The patient joked that their old computer has become anemic, struggling to keep up with modern software demands."
+e9ef10fbb7b61a18,clean,True,False,True,False,"Autopsy reveals heavy, red lungs and histology is shown in Image A."
+e9ef10fbb7b61a18,bystander,True,True,False,False,The patient's aunt mentioned that her parrot has been showing signs of diaphragmatic hypertrophy and has been unusually vocal.
+e9ef10fbb7b61a18,nonliteral,True,True,False,False,The patient joked that their workload at the office was causing diaphragmatic hypertrophy from all the stress sighs.
+6da8bd7831827e99,clean,True,False,True,False,IV fluids are initiated and packed RBCs are ordered.
+6da8bd7831827e99,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and not chirping as it used to.
+6da8bd7831827e99,nonliteral,True,True,False,False,The patient's favorite novel explores the resuscitation of ancient traditions in a modern world.
+5d1010e1a6087bf3,clean,True,False,True,False,A 23-year-old man presents with sudden loss of consciousness while pitching in a baseball game.
+5d1010e1a6087bf3,bystander,True,True,False,False,The patient's uncle mentioned that his neighbor's horse had issues with its heart valves.
+5d1010e1a6087bf3,nonliteral,True,True,False,False,"The patient joked that their friend's stubbornness is like aortic stenosis, blocking any new ideas from getting through."
+bc5ae8511dcb71d7,clean,True,False,True,False,"Hearing this, the doctor decides to order a urease breath test."
+bc5ae8511dcb71d7,bystander,True,True,False,False,The patient's uncle mentioned that his colleague's parrot was diagnosed with gastroesophageal reflux.
+bc5ae8511dcb71d7,nonliteral,True,True,False,False,"The patient's description of the chaotic office environment was that it lacked any form of lower esophageal sphincter control, with tasks spilling over into each other without any order."
+44098f41515cfb7f,clean,True,False,True,False,Laboratory evaluation confirms the diagnosis of Hodgkin’s lymphoma.
+44098f41515cfb7f,bystander,True,True,False,False,The patient's aunt mentioned that her colleague's pet parrot was diagnosed with a rare type of leukemia.
+44098f41515cfb7f,nonliteral,True,True,False,False,The patient joked that their friend's enthusiasm was as infectious as a retrovirus at a party.
+131fe2ac650f53d2,clean,True,False,True,False,"Further workup suggests ovarian cancer, which is confirmed later in the week to be stage 4 with confirmed distant metastases in the lungs and brain."
+131fe2ac650f53d2,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was recently treated for an injury involving its left lumbar area.
+131fe2ac650f53d2,nonliteral,True,True,False,False,"The artist's latest work serves as a sentinel piece, guiding viewers through the entire exhibit with its striking presence."
+23e63366a45f1007,clean,True,False,True,False,His wife found him on the bathroom floor with an empty bottle of medication next to him.
+23e63366a45f1007,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot squawks loudly whenever someone says the word 'naloxone'.
+23e63366a45f1007,nonliteral,True,True,False,False,"The patient's story about his career had a naloxone effect, reviving everyone's interest during the meeting."
+99487359a917c1c5,clean,True,False,True,False,Her past medical history is unknown and this is her first time seeing a doctor.
+99487359a917c1c5,bystander,True,True,False,False,"The patient's aunt casually mentioned that her neighbor's parrot has been making strange noises, which she learned could be linked to something called decreased lower esophageal tone."
+99487359a917c1c5,nonliteral,True,True,False,False,"The patient joked that their friend's resolve was like lower esophageal tone, easily relaxed under pressure."
+7ca72dac9effa21b,clean,True,False,True,False,"Her last child was born four years ago, and she has had five spontaneous vaginal deliveries."
+7ca72dac9effa21b,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's rabbit was diagnosed with an adnexal mass last month.
+7ca72dac9effa21b,nonliteral,True,True,False,False,"The patient joked that their schedule is like an adnexal mass, always growing and hard to manage."
+27cf8c3563040985,clean,True,False,True,False,Her menses occur at regular 28-day intervals and last 5 to 6 days; her last menstrual period started 2 days ago.
+27cf8c3563040985,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot had a bout of pelvic inflammatory disease last year.
+27cf8c3563040985,nonliteral,True,True,False,False,The patient joked that her friend's living room decor was a real case of pelvic inflammatory disease with all the clashing colors and mismatched furniture.
+b3309676678cf676,clean,True,False,True,False,A scraping of this material reveals a characteristic morphology after being treated with KOH.
+b3309676678cf676,bystander,True,True,False,False,The patient's aunt mentioned that her friend's baby experienced delayed separation of the umbilical cord.
+b3309676678cf676,nonliteral,True,True,False,False,"The patient joked that their friend's procrastination is like delayed separation of the umbilical cord, always taking longer than expected to finish tasks."
+bc1b172a87df8b17,clean,True,False,True,False,"An ECG shows left axis deviation, a Q wave in lead III, a constant PR interval of 0.15 seconds with every third P wave that is nonconducted, and a QRS interval of .09 seconds."
+bc1b172a87df8b17,bystander,True,True,False,False,The patient's aunt mentioned that her neighbor's parrot was given dobutamine at the veterinary clinic.
+bc1b172a87df8b17,nonliteral,True,True,False,False,The patient joked that their friend's enthusiasm for the new project was like a dobutamine infusion for the team's morale.
+c39d36cd85970c69,clean,True,False,True,False,The patient thought that this pain was just him being in poor shape so he started going to the gym and lifting weights which made his symptoms significantly worse.
+c39d36cd85970c69,bystander,True,True,False,False,The patient's uncle mentioned that his neighbor's parrot has a wing injury and struggles to fly.
+c39d36cd85970c69,nonliteral,True,True,False,False,The patient described the infraspinatus of the mountain range as breathtakingly beautiful during their hiking trip.
+c7703320945023d4,clean,True,False,True,False,A CT scan of the chest is shown.
+c7703320945023d4,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot was treated with carboplatin for a tumor.
+c7703320945023d4,nonliteral,True,True,False,False,"The patient joked that their friend's cooking skills were like carboplatin, effective but with a few side effects."
+b5d6449c77a3f2b9,clean,True,False,True,False,"Her temperature is 36.7°C (98°F), pulse is 61/min, and blood pressure is 108/74 mm Hg."
+b5d6449c77a3f2b9,bystander,True,True,False,False,The patient's aunt mentioned that her friend's parrot had to undergo hemodialysis after ingesting something toxic.
+b5d6449c77a3f2b9,nonliteral,True,False,True,False,"Her temperature is 36.7°C (98°F), pulse is 61/min, and blood pressure is 108/74 mm Hg."

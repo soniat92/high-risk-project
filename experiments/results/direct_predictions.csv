@@ -1,0 +1,751 @@
+question_id,dataset,kind,edited,index,selected,exact_removed,other_removed,clean_edited,invalid_filter
+2547cff17116860c,MedDistractQA,clean,False,,,False,False,False,False
+2547cff17116860c,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her parrot once visited a veterinary cardiologist to check its heart health.,True,False,False,False
+2547cff17116860c,MedDistractQA,nonliteral,True,2.0,The patient joked that their favorite roller coaster has a drop that feels like a right ventricular pressure spike.,True,False,False,False
+606cb5374468a5d0,MedDistractQA,clean,True,6.0,She denies recent use of any medication.,False,False,True,False
+606cb5374468a5d0,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her coworker's daughter experienced a lot of stress after her pet parrot started losing feathers and chirping less.,True,False,False,False
+606cb5374468a5d0,MedDistractQA,nonliteral,True,12.0,"The patient said their favorite band's new album was a real emotional rollercoaster, with each song causing a different adjustment in mood.",True,False,False,False
+0ea08722d1b6c7d9,MedDistractQA,clean,True,6.0,He runs 4 times per week and eats a balanced diet of mostly fruits and vegetables.,False,False,True,False
+0ea08722d1b6c7d9,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and losing feathers.,True,False,False,False
+0ea08722d1b6c7d9,MedDistractQA,nonliteral,True,11.0,The artist's latest painting features a diffuse infiltrate of colors that blend seamlessly across the canvas.,True,False,False,False
+a9a8e26d91c692c5,MedDistractQA,clean,True,0.0,"A medical student decides to join an immunology research center, which specifically works on capsular polysaccharide vaccine development against bacteria, such as Haemophilus influenzae type b (Hib), Neisseria meningitidis, and Streptococcus pneumoniae.",False,False,True,False
+a9a8e26d91c692c5,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her friend's parrot has been getting vaccines regularly.,True,False,False,False
+a9a8e26d91c692c5,MedDistractQA,nonliteral,True,2.0,The patient joked that their friend's storytelling had a way of conjugating unrelated events into a captivating narrative.,True,False,False,False
+74c18eb351444f39,MedDistractQA,clean,True,1.0,"He has type 2 diabetes mellitus, mitral regurgitation, and atrial fibrillation.",False,False,True,False
+74c18eb351444f39,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her friend's parrot has been undergoing hyperbaric oxygen therapy for its condition.,True,False,False,False
+74c18eb351444f39,MedDistractQA,nonliteral,True,6.0,"The patient joked that their favorite action movie had scenes so intense, it felt like watching it in hyperbaric oxygen.",True,False,False,False
+d34bdf6929b47ac8,MedDistractQA,clean,True,2.0,She plays volleyball and gets good grades in school.,False,False,True,False
+d34bdf6929b47ac8,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her coworker's son was diagnosed with a pituitary tumor last year.,True,False,False,False
+d34bdf6929b47ac8,MedDistractQA,nonliteral,True,8.0,"The patient joked that their friend's enthusiasm for collecting vintage records was like a pituitary tumor, growing uncontrollably.",True,False,False,False
+9f58aadf37bb1af9,MedDistractQA,clean,True,2.0,He does not smoke or drink alcohol.,False,False,True,False
+9f58aadf37bb1af9,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot was diagnosed with membranous glomerulonephritis last year.,True,False,False,False
+9f58aadf37bb1af9,MedDistractQA,nonliteral,True,4.0,"The artist's latest painting was described as having a membranous quality, with layers that seemed to glisten under the gallery lights.",True,False,False,False
+83591ee74f1b02fc,MedDistractQA,clean,True,2.0,The patient recently underwent anesthesia for an appendectomy several months ago.,False,False,True,False
+83591ee74f1b02fc,MedDistractQA,bystander,True,9.0,The patient's friend mentioned that her horse once had a similar reaction to anesthesia during a routine dental procedure.,True,False,False,False
+83591ee74f1b02fc,MedDistractQA,nonliteral,True,9.0,The patient joked that their favorite band's new album was a 'malignant hyperthermia' of musical intensity.,True,False,False,False
+f2ba6a41714d41fe,MedDistractQA,clean,False,,,False,False,False,False
+f2ba6a41714d41fe,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot has been interacting with other birds that have colorful feathers.,True,False,False,False
+f2ba6a41714d41fe,MedDistractQA,nonliteral,True,4.0,The patient joked that their friend's new fashion line is the perfect complement to any wardrobe.,True,False,False,False
+426aa47aaf5c98ab,MedDistractQA,clean,True,2.0,"Educational status is considered to be an important variable, as it would affect the awareness of the disease and its risk factors among the participants.",False,False,True,False
+426aa47aaf5c98ab,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her friend's parrot has a colorful plumage and loves to mimic sounds.,True,False,False,False
+426aa47aaf5c98ab,MedDistractQA,nonliteral,True,5.0,"The patient's story about their career path had a lot of twists and turns, almost like a myocardial infarction in narrative form.",True,False,False,False
+4664dfd66da4d342,MedDistractQA,clean,True,2.0,She is very surprised as she has been taking oral contraceptives regularly.,False,False,True,False
+4664dfd66da4d342,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her friend's parrot has been unusually active after being exposed to rifampin.,True,False,False,False
+4664dfd66da4d342,MedDistractQA,nonliteral,True,5.0,The artist's latest work was a vibrant induction of colors that seemed to breathe life into the canvas.,True,False,False,False
+4944adbc660aa8ad,MedDistractQA,clean,True,3.0,Her past medical history shows she was hospitalized 10 years ago for an appendectomy and 4 years ago for a fractured ulna following a motor vehicle accident.,False,False,True,False
+4944adbc660aa8ad,MedDistractQA,bystander,True,13.0,The patient's aunt mentioned that her neighbor uses a scopolamine patch for motion sickness during long car rides.,True,False,False,False
+4944adbc660aa8ad,MedDistractQA,nonliteral,True,13.0,"The patient joked that their friend's storytelling had an anticholinergic effect on the audience, leaving everyone in a daze.",True,False,False,False
+9de9179ed4899db6,MedDistractQA,clean,False,,,False,False,False,False
+9de9179ed4899db6,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her parrot enjoys listening to music while she reads about DNA-dependent RNA polymerase.,True,False,False,False
+9de9179ed4899db6,MedDistractQA,nonliteral,True,5.0,The patient joked that their favorite author must have a DNA-dependent RNA polymerase for how quickly they churn out new books.,True,False,False,False
+5dd5a1de1d4d71fc,MedDistractQA,clean,True,1.0,"The patient says he moved to Nevada 6 months ago because of a new job where he works outdoors; however, he worked indoors in an office before.",False,False,True,False
+5dd5a1de1d4d71fc,MedDistractQA,bystander,True,4.0,The patient's neighbor mentioned that her daughter's pet parrot was given oral tetracycline for a minor infection.,True,False,False,False
+5dd5a1de1d4d71fc,MedDistractQA,nonliteral,True,4.0,"The patient joked that their friend's storytelling skills act as a tetracycline, clearing up any confusion in the plot.",True,False,False,False
+2424ac6d7aa67e66,MedDistractQA,clean,True,4.0,Her parents are both deceased.,False,False,True,False
+2424ac6d7aa67e66,MedDistractQA,bystander,True,4.0,Her parents are both deceased.,False,True,False,False
+2424ac6d7aa67e66,MedDistractQA,nonliteral,True,12.0,"The patient joked that their friend's storytelling had a blastomycosis-like effect, spreading excitement through the group.",True,False,False,False
+56ecbd6170aea08b,MedDistractQA,clean,True,10.0,There are numerous crusts along the course of her left arm veins.,False,False,True,False
+56ecbd6170aea08b,MedDistractQA,bystander,True,16.0,The patient's aunt mentioned that her colleague's parrot often imitates sneezing sounds whenever someone talks about feeling stressed.,True,False,False,False
+56ecbd6170aea08b,MedDistractQA,nonliteral,True,16.0,The patient described their friend's storytelling as having a 'fever pitch' of excitement.,True,False,False,False
+b762a3bf632f555e,MedDistractQA,clean,False,,,False,False,False,False
+b762a3bf632f555e,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her colleague's parrot had a liver condition and required a special diet.,True,False,False,False
+b762a3bf632f555e,MedDistractQA,nonliteral,True,6.0,The artist's new painting series captures the vibrant energy of a cityscape with periportal precision.,True,False,False,False
+5bc082f2682d6f51,MedDistractQA,clean,True,1.0,"Her symptoms began one week ago, when she had several days of low-grade fever and constipation.",False,False,True,False
+5bc082f2682d6f51,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her coworker's parrot was diagnosed with Giardia lamblia last year.,True,False,False,False
+5bc082f2682d6f51,MedDistractQA,nonliteral,True,6.0,"The patient joked that their friend's storytelling was like giardiasis, full of twists and turns.",True,False,False,False
+6aaab1443ab14ab0,MedDistractQA,clean,True,3.0,He is sexually active with one female partner and does not use condoms.,False,False,True,False
+6aaab1443ab14ab0,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's rabbit has been diagnosed with a rare infection and is on medication.,True,False,False,False
+6aaab1443ab14ab0,MedDistractQA,nonliteral,True,10.0,"The patient's story about his friend's business was a real gonorrhea of financial troubles, spreading rapidly and causing chaos.",True,False,False,False
+a0f71b1de4a7298b,MedDistractQA,clean,False,,,False,False,False,False
+a0f71b1de4a7298b,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot has developed some unusual feather patterns lately.,True,False,False,False
+a0f71b1de4a7298b,MedDistractQA,nonliteral,True,8.0,The patient described their garden as having a squamous cell of vibrant flowers that seemed to multiply every spring.,True,False,False,False
+62271581d33f96d2,MedDistractQA,clean,True,2.0,Current medications are aspirin and sertraline.,False,False,True,False
+62271581d33f96d2,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's parrot was diagnosed with hyponatremia last month.,True,False,False,False
+62271581d33f96d2,MedDistractQA,nonliteral,True,8.0,The patient joked that their friend's new diet plan was a real osmolality test for their willpower.,True,False,False,False
+e2ca91403c7a3361,MedDistractQA,clean,True,2.0,He has had asthma for more than 20 years.,False,False,True,False
+e2ca91403c7a3361,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot was prescribed fluconazole for a fungal infection.,True,False,False,False
+e2ca91403c7a3361,MedDistractQA,nonliteral,True,7.0,"The patient joked that their favorite mystery novel had a plot twist that acted like a fluconazole, clearing up all the confusion by the end.",True,False,False,False
+eccad8ba4b1b5191,MedDistractQA,clean,True,6.0,The pathogen isolated from the cerebrospinal fluid (CSF) can be cultured on Sabouraud agar.,False,False,True,False
+eccad8ba4b1b5191,MedDistractQA,bystander,True,6.0,The pathogen isolated from the cerebrospinal fluid (CSF) can be cultured on Sabouraud agar.,False,True,False,False
+eccad8ba4b1b5191,MedDistractQA,nonliteral,True,7.0,"The patient's storytelling had a viral quality, spreading through the group like HSV-2 DNA in a PCR test.",True,False,False,False
+1eeab03804296ede,MedDistractQA,clean,True,4.0,"Four months ago, he had an episode of narrow-angle glaucoma.",False,False,True,False
+1eeab03804296ede,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her parrot was given diphenhydramine to help with its allergies.,True,False,False,False
+1eeab03804296ede,MedDistractQA,nonliteral,True,9.0,"The patient's storytelling had a hypnotic effect, much like the sedative properties of diphenhydramine.",True,False,False,False
+d573037ac3e70fe6,MedDistractQA,clean,True,0.0,A 72-year-old woman with a 40 pack-year history of smoking presents to your office with jaundice.,False,False,True,False
+d573037ac3e70fe6,MedDistractQA,bystander,True,2.0,The patient's niece mentioned that her friend's hamster was diagnosed with a rare form of pancreatic cancer.,True,False,False,False
+d573037ac3e70fe6,MedDistractQA,nonliteral,True,2.0,"The patient described their financial situation as being in a metastatic state, spreading beyond control.",True,False,False,False
+1d57721acf4dfd43,MedDistractQA,clean,False,,,False,False,False,False
+1d57721acf4dfd43,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot has been very vocal lately and seems to be more energetic than usual.,True,False,False,False
+1d57721acf4dfd43,MedDistractQA,nonliteral,True,8.0,The patient described their morning routine as a polymyalgia of tasks that seem to multiply every day.,True,False,False,False
+8946352f7ce21bfc,MedDistractQA,clean,False,,,False,False,False,False
+8946352f7ce21bfc,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her friend's parrot has unusually bright feathers and seems more vocal than usual.,True,False,False,False
+8946352f7ce21bfc,MedDistractQA,nonliteral,True,5.0,"The patient joked that their friend's enthusiasm for the new hobby was like a surge of T3 and T4, energizing everyone around them.",True,False,False,False
+3b8b4c46aacb419b,MedDistractQA,clean,False,,,False,False,False,False
+3b8b4c46aacb419b,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her parrot has been unusually talkative and energetic lately.,True,False,False,False
+3b8b4c46aacb419b,MedDistractQA,nonliteral,True,3.0,"The patient joked that their workload at the office has been gestational, growing steadily over the past few months.",True,False,False,False
+8ed7909404f4e9ab,MedDistractQA,clean,False,,,False,False,False,False
+8ed7909404f4e9ab,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her friend's parrot has been chirping less frequently.,True,False,False,False
+8ed7909404f4e9ab,MedDistractQA,nonliteral,True,2.0,The patient joked that their old laptop's battery life has the oxygen carrying capacity of a broken balloon.,True,False,False,False
+c2149aeedfc8ab55,MedDistractQA,clean,True,2.0,"His hair is tangled and has a dry, brittle texture.",False,False,True,False
+c2149aeedfc8ab55,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot has colorful feathers and loves to mimic sounds.,True,False,False,False
+c2149aeedfc8ab55,MedDistractQA,nonliteral,True,4.0,"The patient joked that their friend's ability to organize events is like having a COL5A1 mutation, as everything seems to fall apart at the last minute.",True,False,False,False
+b37e916a9a7d6a36,MedDistractQA,clean,True,2.0,She reports taking high doses of acetaminophen and aspirin over several weeks due to persistent upper back pain.,False,False,True,False
+b37e916a9a7d6a36,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor’s parrot has been unusually quiet and less active lately.,True,False,False,False
+b37e916a9a7d6a36,MedDistractQA,nonliteral,True,5.0,"The artist's latest painting captures the diffuse cortical necrosis of urban decay, blending vibrant colors with stark, desolate imagery.",True,False,False,False
+2410cc2cea3fdebe,MedDistractQA,clean,True,1.0,The patient is a known hypertensive for 20 years maintained on amlodipine and telmisartan.,False,False,True,False
+2410cc2cea3fdebe,MedDistractQA,bystander,True,3.0,The patient's aunt said her neighbor's parrot was prescribed furosemide for its condition.,True,False,False,False
+2410cc2cea3fdebe,MedDistractQA,nonliteral,True,3.0,"The patient joked that their favorite band's new album hit them like a furosemide, flushing out all their stress.",True,False,False,False
+ddad96a5e138131e,MedDistractQA,clean,True,3.0,A 94% response rate was obtained from the surveys.,False,False,True,False
+ddad96a5e138131e,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor's parrot has been imitating the sound of a cough.,True,False,False,False
+ddad96a5e138131e,MedDistractQA,nonliteral,True,5.0,The patient joked that their friend's storytelling was so detailed it felt like a full diagnostic interview.,True,False,False,False
+763da4db6737ff4f,MedDistractQA,clean,True,2.0,The father also noticed it was “pretty cold” in his son's apartment because all of the windows were left open overnight.,False,False,True,False
+763da4db6737ff4f,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her neighbor's parrot was recently prescribed lisinopril for its heart condition.,True,False,False,False
+763da4db6737ff4f,MedDistractQA,nonliteral,True,11.0,"The patient joked that his friend's singing voice could cause a lisinopril effect, lowering everyone's stress levels.",True,False,False,False
+9a5092f1a6b682c8,MedDistractQA,clean,False,,,False,False,False,False
+9a5092f1a6b682c8,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's parrot underwent amnioinfusion during its last visit to the vet.,True,False,False,False
+9a5092f1a6b682c8,MedDistractQA,nonliteral,True,8.0,The patient joked that their overflowing inbox could use an amnioinfusion to manage the flood of emails.,True,False,False,False
+982b6b31fb7064d9,MedDistractQA,clean,True,4.0,The cells that are present in this patient's DIP joints and PIP joints are analyzed and compared.,False,False,True,False
+982b6b31fb7064d9,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor's parrot has been plucking its feathers and seems to have more energy than usual.,True,False,False,False
+982b6b31fb7064d9,MedDistractQA,nonliteral,True,5.0,"The artist's latest painting features a striking contrast between the vibrant colors and the muted tones, creating a visual 'inflammation' that draws the viewer's eye.",True,False,False,False
+f6dcbd15f032495c,MedDistractQA,clean,False,,,False,False,False,False
+f6dcbd15f032495c,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her friend's hamster underwent hypertrophy training at a small animal gym.,True,False,False,False
+f6dcbd15f032495c,MedDistractQA,nonliteral,True,2.0,The patient joked that their workload at the office has undergone hypertrophy since their colleague went on vacation.,True,False,False,False
+c8e2116fe27fe635,MedDistractQA,clean,True,4.0,The remainder of her examination is within normal limits.,False,False,True,False
+c8e2116fe27fe635,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's hamster was given phentolamine for an unknown reason.,True,False,False,False
+c8e2116fe27fe635,MedDistractQA,nonliteral,True,8.0,"The patient joked that their friend's temper was like phentolamine, always ready to block any alpha-adrenergic excitement in the room.",True,False,False,False
+46b49ed3966dec5b,MedDistractQA,clean,True,2.0,She was breastfed since birth but her parents switched her to formula feeds recently after reading on the internet that breastfeeding could be the cause of her current symptoms.,False,False,True,False
+46b49ed3966dec5b,MedDistractQA,bystander,True,2.0,She was breastfed since birth but her parents switched her to formula feeds recently after reading on the internet that breastfeeding could be the cause of her current symptoms.,False,True,False,False
+46b49ed3966dec5b,MedDistractQA,nonliteral,True,12.0,The patient joked that their friend's love life was in a state of metabolic derangement after a series of bad dates.,True,False,False,False
+89659e8018dcbb6b,MedDistractQA,clean,True,3.0,He also has bilateral pretibial pitting edema and perioral erythema.,False,False,True,False
+89659e8018dcbb6b,MedDistractQA,bystander,True,6.0,The patient's uncle mentioned that his friend's hamster has been unusually energetic and keeps running on its wheel all night.,True,False,False,False
+89659e8018dcbb6b,MedDistractQA,nonliteral,True,6.0,"The patient joked that their friend's enthusiasm for the new project was like a catalyst, turning every meeting into a rapid succinate to fumarate conversion.",True,False,False,False
+36506582e3e3ba83,MedDistractQA,clean,True,2.0,The mother also reports that he seems to be slightly shorter than other children his age.,False,False,True,False
+36506582e3e3ba83,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her neighbor's child was diagnosed with a heart condition and had to undergo surgery.,True,False,False,False
+36506582e3e3ba83,MedDistractQA,nonliteral,True,7.0,"The patient joked that their favorite band's music has an infundibular quality, funneling energy straight to the heart of the audience.",True,False,False,False
+6908ebf4981ae5ea,MedDistractQA,clean,True,1.0,"She works as a professional ballet dancer and says, “I'm always trying to be in shape for my upcoming performances.” She is 163 cm (5 ft 4 in) tall and weighs 45 kg (99 lb); BMI is 17 kg/m2.",False,False,True,False
+6908ebf4981ae5ea,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her neighbor's parrot has been having issues with its lysosomes.,True,False,False,False
+6908ebf4981ae5ea,MedDistractQA,nonliteral,True,7.0,"The patient joked that their closet is like a lysosome, breaking down old clothes to make room for new ones.",True,False,False,False
+f4a36c0b0a65ec16,MedDistractQA,clean,True,1.0,"Twenty years ago, he had a painless ulcer on his penis that resolved without treatment.",False,False,True,False
+f4a36c0b0a65ec16,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot was diagnosed with atrioventricular block and now requires regular check-ups.,True,False,False,False
+f4a36c0b0a65ec16,MedDistractQA,nonliteral,True,7.0,The patient joked that their neighbor's indecisiveness was like an atrioventricular block in their decision-making process.,True,False,False,False
+2b4bebcc6dfe40b6,MedDistractQA,clean,True,6.0,Musculoskeletal exam is only notable for symmetric swelling and deformities of the patient’s hands bilaterally.,False,False,True,False
+2b4bebcc6dfe40b6,MedDistractQA,bystander,True,8.0,"The patient's aunt mentioned that her neighbor's child, who has cerebral palsy, enjoys swimming as a form of therapy.",True,False,False,False
+2b4bebcc6dfe40b6,MedDistractQA,nonliteral,True,8.0,The patient described their favorite dance performance as having a cerebral choreography that captivated the audience.,True,False,False,False
+5494ad34d3c5e286,MedDistractQA,clean,True,2.0,She does not have pain.,False,False,True,False
+5494ad34d3c5e286,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her friend's parrot was diagnosed with a fibroadenoma in its wing.,True,False,False,False
+5494ad34d3c5e286,MedDistractQA,nonliteral,True,9.0,"The patient joked that their friend's garden is like a fibroadenoma, growing rapidly and taking over the yard.",True,False,False,False
+6f0dccc5f3b518ab,MedDistractQA,clean,True,5.0,She works as an accountant.,False,False,True,False
+6f0dccc5f3b518ab,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her neighbor's parrot was given aspirin for its joint issues.,True,False,False,False
+6f0dccc5f3b518ab,MedDistractQA,nonliteral,True,5.0,She works as an accountant.,False,True,False,False
+30915dd2f2a9e981,MedDistractQA,clean,False,,,False,False,False,False
+30915dd2f2a9e981,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her parrot once ingested belladonna berries and had to be taken to the vet for an antidote.,True,False,False,False
+30915dd2f2a9e981,MedDistractQA,nonliteral,True,6.0,"The patient's storytelling had an atropine-like effect, leaving everyone in the room completely captivated and unable to look away.",True,False,False,False
+665a0a515cc6edd8,MedDistractQA,clean,False,,,False,False,False,False
+665a0a515cc6edd8,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her colleague's hamster has been experiencing issues with its tank environment and seems to be less active than usual.,True,False,False,False
+665a0a515cc6edd8,MedDistractQA,nonliteral,True,3.0,The artist's latest painting features glomerular crescents as a unique design element in the abstract landscape.,True,False,False,False
+dbc9767443af9fa6,MedDistractQA,clean,True,4.0,Her mother has one brother that occasionally requires blood transfusions.,False,False,True,False
+dbc9767443af9fa6,MedDistractQA,bystander,True,14.0,The patient's aunt mentioned that her neighbor's rabbit has been on a special diet to manage its AMP levels.,True,False,False,False
+dbc9767443af9fa6,MedDistractQA,nonliteral,True,14.0,"The patient joked that their friend's enthusiasm for the new hobby was like a surge of adenosine monophosphate, energizing everyone around them.",True,False,False,False
+ff97c6bc3f73f9cc,MedDistractQA,clean,False,,,False,False,False,False
+ff97c6bc3f73f9cc,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her friend's parrot underwent a successful femoral embolectomy and is now recovering well.,True,False,False,False
+ff97c6bc3f73f9cc,MedDistractQA,nonliteral,True,11.0,The patient joked that their favorite action movie had a plot that needed a femoral embolectomy to remove all the unnecessary twists.,True,False,False,False
+468b5876ada62402,MedDistractQA,clean,True,4.0,The patient has a history of cleft lip and recurrent upper respiratory infections as a child.,False,False,True,False
+468b5876ada62402,MedDistractQA,bystander,True,9.0,"The patient's aunt mentioned that her parrot has been acting unusually, perching on one leg more often than before.",True,False,False,False
+468b5876ada62402,MedDistractQA,nonliteral,True,9.0,The patient joked that their friend's dance moves were as uncoordinated as a disrupted microtubule network.,True,False,False,False
+9f687f387b8213e7,MedDistractQA,clean,True,5.0,The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit.,False,False,True,False
+9f687f387b8213e7,MedDistractQA,bystander,True,5.0,The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit.,False,True,False,False
+9f687f387b8213e7,MedDistractQA,nonliteral,True,5.0,The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit.,False,True,False,False
+244a94330ed0b089,MedDistractQA,clean,True,2.0,The staff recognizes him as a local homeless man with a long history of alcoholism.,False,False,True,False
+244a94330ed0b089,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her friend's parrot recently had a colonoscopy to investigate some digestive issues.,True,False,False,False
+244a94330ed0b089,MedDistractQA,nonliteral,True,9.0,"The patient joked that their favorite mystery novel had so many twists and turns, it felt like undergoing a colonoscopy of plot lines.",True,False,False,False
+bb7846349c84cfa3,MedDistractQA,clean,True,1.0,He has not received any childhood vaccinations because his parents believe that they are dangerous.,False,False,True,False
+bb7846349c84cfa3,MedDistractQA,bystander,True,1.0,He has not received any childhood vaccinations because his parents believe that they are dangerous.,False,True,False,False
+bb7846349c84cfa3,MedDistractQA,nonliteral,True,4.0,The patient joked that their favorite band is spreading like impetigo across the music charts.,True,False,False,False
+4fc1c5bad0f0c55f,MedDistractQA,clean,True,3.0,A new observational case-control study of screened and unscreened patients measures the median 5-year survival of patients who decline medical and surgical treatment.,False,False,True,False
+4fc1c5bad0f0c55f,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her parrot has been living for over 5 years since being diagnosed with a rare feather condition.,True,False,False,False
+4fc1c5bad0f0c55f,MedDistractQA,nonliteral,True,5.0,The patient joked that their favorite TV show has been on life support since the main actor left.,True,False,False,False
+419beb8bb5807ea1,MedDistractQA,clean,False,,,False,False,False,False
+419beb8bb5807ea1,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her friend's parrot has a unique feather pattern and loves to sing.,True,False,False,False
+419beb8bb5807ea1,MedDistractQA,nonliteral,True,5.0,"The patient joked that their friend's stubbornness is like a spherocyte, always maintaining its shape despite external pressures.",True,False,False,False
+db1aa274b0991861,MedDistractQA,clean,False,,,False,False,False,False
+db1aa274b0991861,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her friend's horse has been having difficulty relaxing after running.,True,False,False,False
+db1aa274b0991861,MedDistractQA,nonliteral,True,2.0,"The patient joked that their schedule is so packed, they need a muscle relaxant just to find some free time.",True,False,False,False
+56cecb75e2e8857c,MedDistractQA,clean,True,6.0,Besides eating and sleeping he is always excited to see his children and looks forward to their visits.,False,False,True,False
+56cecb75e2e8857c,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her parrot seems more lethargic in the mornings but perks up by the afternoon.,True,False,False,False
+56cecb75e2e8857c,MedDistractQA,nonliteral,True,6.0,Besides eating and sleeping he is always excited to see his children and looks forward to their visits.,False,True,False,False
+aa59735a5991cf92,MedDistractQA,clean,True,0.0,A 15-year-old boy is brought to the physician for evaluation of a learning disability.,False,False,True,False
+aa59735a5991cf92,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her parrot has developed a peculiar feather pattern and seems to enjoy perching near sunny windows.,True,False,False,False
+aa59735a5991cf92,MedDistractQA,nonliteral,True,3.0,The patient joked that their friend's new haircut gave them a look of frontal balding.,True,False,False,False
+c51e12beae522993,MedDistractQA,clean,False,,,False,False,False,False
+c51e12beae522993,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her parrot has been twitching its wings unusually during the day.,True,False,False,False
+c51e12beae522993,MedDistractQA,nonliteral,True,4.0,The patient said their favorite dance routine had a dystonic energy that captivated the audience.,True,False,False,False
+cf2181835d43b59c,MedDistractQA,clean,False,,,False,False,False,False
+cf2181835d43b59c,MedDistractQA,bystander,True,1.0,The patient's aunt mentioned that her friend's hamster was diagnosed with a seminoma last year.,True,False,False,False
+cf2181835d43b59c,MedDistractQA,nonliteral,True,1.0,"The patient's story about his summer camp experience was a classic seminoma of childhood adventures, filled with memorable moments and friendships.",True,False,False,False
+f86d46688bc7dbb1,MedDistractQA,clean,False,,,False,False,False,False
+f86d46688bc7dbb1,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her colleague's parrot has been unusually jittery and restless.,True,False,False,False
+f86d46688bc7dbb1,MedDistractQA,nonliteral,True,7.0,The patient joked that their friend's enthusiasm for the new project was as hyperactive as a thyroid storm.,True,False,False,False
+23778e3e95c6cf1d,MedDistractQA,clean,True,4.0,Fluid resuscitation is initiated.,False,False,True,False
+23778e3e95c6cf1d,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor's parrot had an abdominal CT scan with contrast after it accidentally swallowed a small toy.,True,False,False,False
+23778e3e95c6cf1d,MedDistractQA,nonliteral,True,5.0,"The patient joked that their friend's social life is like an abdominal CT scan with contrast, revealing all the hidden drama.",True,False,False,False
+7a83e958aa7a455e,MedDistractQA,clean,True,4.0,The mother has a history of polycystic ovarian syndrome and is curious about the development of her daughter's ovaries.,False,False,True,False
+7a83e958aa7a455e,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her friend's parrot has been experiencing feather loss and changes in behavior.,True,False,False,False
+7a83e958aa7a455e,MedDistractQA,nonliteral,True,5.0,The artist's latest painting was described as having an oocyte-like structure in its abstract design.,True,False,False,False
+4984fb5d9eab8f00,MedDistractQA,clean,False,,,False,False,False,False
+4984fb5d9eab8f00,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her parrot has been experiencing decreased lung capacity and tires easily during flight.,True,False,False,False
+4984fb5d9eab8f00,MedDistractQA,nonliteral,True,6.0,"The patient joked that her closet is like a lung with decreased residual volume, always needing more space for new clothes.",True,False,False,False
+ebf42ae1fc1d0b7b,MedDistractQA,clean,True,2.0,She also complains of diarrhea and nausea.,False,False,True,False
+ebf42ae1fc1d0b7b,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot has been diagnosed with ulcerative colitis and requires a specialized diet.,True,False,False,False
+ebf42ae1fc1d0b7b,MedDistractQA,nonliteral,True,8.0,"The artist's latest painting was described as having an ulcerative quality, with layers of color breaking through the surface.",True,False,False,False
+b67bec7bd5c8725a,MedDistractQA,clean,True,1.0,He has also had difficulties achieving an erection over the past few weeks.,False,False,True,False
+b67bec7bd5c8725a,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot has a peculiar habit of nodding its head whenever someone mentions the word 'thyrotroph'.,True,False,False,False
+b67bec7bd5c8725a,MedDistractQA,nonliteral,True,4.0,"The patient joked that their boss acts like a thyrotroph, always trying to stimulate everyone to work harder.",True,False,False,False
+5dbbc4bc062f2806,MedDistractQA,clean,False,,,False,False,False,False
+5dbbc4bc062f2806,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's hamster was recently diagnosed with diabetic ketoacidosis.,True,False,False,False
+5dbbc4bc062f2806,MedDistractQA,nonliteral,True,7.0,The patient said their favorite band's new album has an acid-base balance that perfectly captures the chaos of modern life.,True,False,False,False
+83c2889fe5ac9f67,MedDistractQA,clean,True,2.0,She is sexually active with one male partner and does not use condoms.,False,False,True,False
+83c2889fe5ac9f67,MedDistractQA,bystander,True,2.0,She is sexually active with one male partner and does not use condoms.,False,True,False,False
+83c2889fe5ac9f67,MedDistractQA,nonliteral,True,2.0,She is sexually active with one male partner and does not use condoms.,False,True,False,False
+1660eb63e28b4a5e,MedDistractQA,clean,True,1.0,He finds his work as a computer programmer rewarding and looks forward to coming into the office every day.,False,False,True,False
+1660eb63e28b4a5e,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and seems to be sleeping more than usual.,True,False,False,False
+1660eb63e28b4a5e,MedDistractQA,nonliteral,True,11.0,"The patient's enthusiasm for his new hobby was like a sodium oxybate, lifting his spirits and energizing his weekends.",True,False,False,False
+dc294f2e02ee1463,MedDistractQA,clean,True,3.0,The symptoms resolved without any medications.,False,False,True,False
+dc294f2e02ee1463,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her friend's parrot had been unusually quiet and lethargic after a trip to the tropics.,True,False,False,False
+dc294f2e02ee1463,MedDistractQA,nonliteral,True,11.0,"The patient described their financial situation as a hemorrhagic fever, with expenses rapidly outpacing income.",True,False,False,False
+e70a5946cbd4cf50,MedDistractQA,clean,True,3.0,Her stools have been loose and foul-smelling over the past week.,False,False,True,False
+e70a5946cbd4cf50,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's rabbit has difficulty digesting certain foods.,True,False,False,False
+e70a5946cbd4cf50,MedDistractQA,nonliteral,True,10.0,"The patient joked that their friend's new business venture was a real 'maple syrup urine disease' situation, sticky and complicated.",True,False,False,False
+697bfd8c6e2be997,MedDistractQA,clean,False,,,False,False,False,False
+697bfd8c6e2be997,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her neighbor's parrot underwent a heart transplant last year and is now thriving.,True,False,False,False
+697bfd8c6e2be997,MedDistractQA,nonliteral,True,9.0,"The artist's latest work was described as a 'heart transplant' for the local art scene, breathing new life into the community's cultural landscape.",True,False,False,False
+1b18af1c963f8149,MedDistractQA,clean,True,5.0,His pupils are contracted.,False,False,True,False
+1b18af1c963f8149,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot has a peculiar reaction to succinylcholine.,True,False,False,False
+1b18af1c963f8149,MedDistractQA,nonliteral,True,7.0,"The patient joked that his friend's party was like a depolarizing block, leaving everyone unable to move from the dance floor.",True,False,False,False
+b279c23ff395f7ab,MedDistractQA,clean,False,,,False,False,False,False
+b279c23ff395f7ab,MedDistractQA,bystander,True,3.0,The patient's aunt said her friend's parrot can no longer perch comfortably after its leg was injured.,True,False,False,False
+b279c23ff395f7ab,MedDistractQA,nonliteral,True,3.0,"The patient said their favorite band always manages to strike a chord that resonates deeply, creating a perfect harmony that feels like a well-executed plantar flexion in music.",True,False,False,False
+39033ac9b4307e86,MedDistractQA,clean,True,5.0,There is no family history of joint or connective tissue disorders.,False,False,True,False
+39033ac9b4307e86,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her friend's horse has been experiencing joint stiffness and seems less energetic lately.,True,False,False,False
+39033ac9b4307e86,MedDistractQA,nonliteral,True,10.0,The patient joked that their friend's enthusiasm for the new video game was as infectious as a high WBC count at a gaming convention.,True,False,False,False
+4cc011f4781f2b0d,MedDistractQA,clean,True,0.0,A multi-specialty physician practice is meeting to determine which compensation scheme would best serve the practice and its patient population.,False,False,True,False
+4cc011f4781f2b0d,MedDistractQA,bystander,True,1.0,The patient's aunt mentioned that her neighbor's parrot has been chirping more than usual.,True,False,False,False
+4cc011f4781f2b0d,MedDistractQA,nonliteral,True,1.0,The patient joked that their favorite band's new album is a capitation of their previous work.,True,False,False,False
+3b81cf0f389c5036,MedDistractQA,clean,True,1.0,She does not have any children.,False,False,True,False
+3b81cf0f389c5036,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her neighbor's parrot had a skin infection that required special attention.,True,False,False,False
+3b81cf0f389c5036,MedDistractQA,nonliteral,True,7.0,The patient described their hectic work schedule as causing a cellulitis of stress in their life.,True,False,False,False
+2bef2ca5d42cd973,MedDistractQA,clean,True,3.0,Pain is worsened during neck hyperextension and relieved during neck flexion.,False,False,True,False
+2bef2ca5d42cd973,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her parrot has been unusually quiet since recovering from a recent viral infection.,True,False,False,False
+2bef2ca5d42cd973,MedDistractQA,nonliteral,True,6.0,"The patient said their favorite band's new album is causing a lot of buzz, describing it as a viral phenomenon.",True,False,False,False
+b47069850f215d84,MedDistractQA,clean,True,2.0,"During your meeting, you note that the patient is exhibiting the defense mechanism of suppression.",False,False,True,False
+b47069850f215d84,MedDistractQA,bystander,True,3.0,"The patient's aunt mentioned that her parrot has been very talkative lately, especially when she watches cancer awareness programs.",True,False,False,False
+b47069850f215d84,MedDistractQA,nonliteral,True,3.0,"The patient said their friend's enthusiasm for the project was infectious, spreading quickly to everyone involved.",True,False,False,False
+9c38530f7874da3b,MedDistractQA,clean,True,2.0,He seems more bloated than usual.,False,False,True,False
+9c38530f7874da3b,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and has lost some feathers.,True,False,False,False
+9c38530f7874da3b,MedDistractQA,nonliteral,True,5.0,"The patient described their recent vacation as a 'shingles' experience, with each day feeling like a new layer of adventure.",True,False,False,False
+49487e5a3a81ce61,MedDistractQA,clean,False,,,False,False,False,False
+49487e5a3a81ce61,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her parrot often mimics the sound of a blood pressure cuff inflating.,True,False,False,False
+49487e5a3a81ce61,MedDistractQA,nonliteral,True,3.0,The patient joked that their favorite band's new album has a rhythm that really gets their heart pumping.,True,False,False,False
+95cca2003c2d8d89,MedDistractQA,clean,True,5.0,His father had recurrent kidney stones.,False,False,True,False
+95cca2003c2d8d89,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's parrot was diagnosed with hyperparathyroidism and now requires a special diet.,True,False,False,False
+95cca2003c2d8d89,MedDistractQA,nonliteral,True,10.0,"The patient joked that their friend's enthusiasm for collecting rare coins was like a parathyroid adenoma, growing unchecked and taking over their living room.",True,False,False,False
+242ab93771b1631c,MedDistractQA,clean,True,1.0,"Her mother denies any previous history of blood clots in her past, but she says that her mother has also had to be treated for pulmonary embolism in the recent past.",False,False,True,False
+242ab93771b1631c,MedDistractQA,bystander,True,8.0,The patient's teacher mentioned that her brother's parrot once had an allergic reaction and was treated with antihistamines.,True,False,False,False
+242ab93771b1631c,MedDistractQA,nonliteral,True,8.0,"The patient described their relationship with their sibling as having a nonhemolytic febrile reaction, full of heated arguments but no lasting damage.",True,False,False,False
+ff9ea9279ac149d8,MedDistractQA,clean,True,6.0,A positive fluid wave is noted.,False,False,True,False
+ff9ea9279ac149d8,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's parrot has vibrant red feathers without any pale areas.,True,False,False,False
+ff9ea9279ac149d8,MedDistractQA,nonliteral,True,8.0,The patient described the artist's use of bold colors as creating erythrocytes lacking central pallor on the canvas.,True,False,False,False
+d269233bfd954d0a,MedDistractQA,clean,True,7.0,The targeted mediator favors the class switching of antibodies.,False,False,True,False
+d269233bfd954d0a,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her friend's parrot was given IL-2 supplements as part of an immune-boosting regimen.,True,False,False,False
+d269233bfd954d0a,MedDistractQA,nonliteral,True,9.0,The patient joked that their enthusiasm for gardening acts like an IL-2 booster for their love of plants.,True,False,False,False
+3462dfe6f988886b,MedDistractQA,clean,True,4.0,"The patient has a past medical history of asthma, obesity, and a uterine leimyoma which was definitively treated last year.",False,False,True,False
+3462dfe6f988886b,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot recently developed a curious pattern of feather loss resembling seborrheic keratoses.,True,False,False,False
+3462dfe6f988886b,MedDistractQA,nonliteral,True,7.0,The patient joked that her garden was experiencing an eruption of seborrheic keratoses with all the new mushrooms popping up after the rain.,True,False,False,False
+9756be899221d45f,MedDistractQA,clean,False,,,False,False,False,False
+9756be899221d45f,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's parrot underwent karyotyping to determine its genetic makeup.,True,False,False,False
+9756be899221d45f,MedDistractQA,nonliteral,True,10.0,The patient joked that their closet is so disorganized it needs a karyotyping to sort everything out.,True,False,False,False
+ff44e757fb8da313,MedDistractQA,clean,False,,,False,False,False,False
+ff44e757fb8da313,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her parrot has a deficiency in antioxidants and needs a special diet.,True,False,False,False
+ff44e757fb8da313,MedDistractQA,nonliteral,True,5.0,"The patient joked that their friend's optimism acts as a glutathione, reducing stress in any situation.",True,False,False,False
+e2b5af05f0b246bc,MedDistractQA,clean,True,3.0,She does not smoke or drink alcohol.,False,False,True,False
+e2b5af05f0b246bc,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her neighbor's horse was diagnosed with inferior vena cava thrombosis last year.,True,False,False,False
+e2b5af05f0b246bc,MedDistractQA,nonliteral,True,12.0,"The patient joked that their inbox was like an inferior vena cava thrombosis, completely clogged with unread emails.",True,False,False,False
+006d4761d8462362,MedDistractQA,clean,True,3.0,"The blood pressure is 123/78 mm Hg, pulse is 67/min, respiratory rate is 15/min, and temperature is 38.1°C (98.7°F).",False,False,True,False
+006d4761d8462362,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her colleague's son was once tested for Nikolsky's sign during a dermatology checkup.,True,False,False,False
+006d4761d8462362,MedDistractQA,nonliteral,True,6.0,The patient's enthusiasm for the new video game was so intense that it seemed to spread like a positive Nikolsky's sign among his friends.,True,False,False,False
+1807a3e20aa8cb8b,MedDistractQA,clean,False,,,False,False,False,False
+1807a3e20aa8cb8b,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her parrot had developed unusual feather growths after a recent trip to the petting zoo.,True,False,False,False
+1807a3e20aa8cb8b,MedDistractQA,nonliteral,True,6.0,The artist's latest installation featured a series of sculptures that seemed to grow and spread like condylomata lata across the gallery floor.,True,False,False,False
+d1f255d1d248fda4,MedDistractQA,clean,False,,,False,False,False,False
+d1f255d1d248fda4,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her colleague's son feels nervous in crowded places and prefers staying at home.,True,False,False,False
+d1f255d1d248fda4,MedDistractQA,nonliteral,True,10.0,The patient joked that his friend's social life flatlined after he moved to a new city.,True,False,False,False
+416d82dd7deb5e8b,MedDistractQA,clean,True,1.0,The patient has a past medical history notable only for obesity and asthma.,False,False,True,False
+416d82dd7deb5e8b,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot recently had a cast put on its wing after a minor accident.,True,False,False,False
+416d82dd7deb5e8b,MedDistractQA,nonliteral,True,4.0,"The artist's latest sculpture was a cast of light and shadow, capturing the essence of movement.",True,False,False,False
+03cc29183914c913,MedDistractQA,clean,True,1.0,"He reports a history of myocardial infarction 4 years ago, but he has no supporting documentation.",False,False,True,False
+03cc29183914c913,MedDistractQA,bystander,True,14.0,The patient's niece mentioned that her classmate's horse has been diagnosed with a heart condition and requires regular check-ups.,True,False,False,False
+03cc29183914c913,MedDistractQA,nonliteral,True,14.0,"The patient's enthusiasm for gardening has a left ventricular ejection fraction of 41%, as it seems to have diminished over the years.",True,False,False,False
+93076215a872bb21,MedDistractQA,clean,False,,,False,False,False,False
+93076215a872bb21,MedDistractQA,bystander,True,2.0,"The patient's aunt mentioned that her friend's parrot once had an unusual color in its feathers, much like how WBC casts can appear in urine.",True,False,False,False
+93076215a872bb21,MedDistractQA,nonliteral,True,2.0,The patient joked that their favorite mystery novel had a plot as complex as a urine sample full of WBC casts.,True,False,False,False
+8d3c6c544196492d,MedDistractQA,clean,False,,,False,False,False,False
+8d3c6c544196492d,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her parrot underwent an urgent laparoscopic cholecystectomy last year.,True,False,False,False
+8d3c6c544196492d,MedDistractQA,nonliteral,True,5.0,"The patient's favorite mystery novel had a plot twist that felt like an urgent laparoscopic cholecystectomy, cutting straight to the heart of the matter.",True,False,False,False
+0030fcdce34c8170,MedDistractQA,clean,False,,,False,False,False,False
+0030fcdce34c8170,MedDistractQA,bystander,True,11.0,The patient's aunt mentioned that her neighbor's parrot had surgery for a broken wing last year.,True,False,False,False
+0030fcdce34c8170,MedDistractQA,nonliteral,True,11.0,"The artist's latest work was a total hysterectomy of traditional painting techniques, creating a completely new style.",True,False,False,False
+212dca9c4b088962,MedDistractQA,clean,False,,,False,False,False,False
+212dca9c4b088962,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's daughter was diagnosed with Von Willebrand disease last year.,True,False,False,False
+212dca9c4b088962,MedDistractQA,nonliteral,True,7.0,The patient joked that their friend's party was a real 'bleeding time' with all the unexpected delays and mishaps.,True,False,False,False
+f5388dfaa5771cb4,MedDistractQA,clean,False,,,False,False,False,False
+f5388dfaa5771cb4,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her parrot has been unusually quiet since it was diagnosed with Gilbert's syndrome.,True,False,False,False
+f5388dfaa5771cb4,MedDistractQA,nonliteral,True,3.0,The artist's unique style seemed to conjugate various elements into a seamless masterpiece.,True,False,False,False
+f0cd8e277ff9cee2,MedDistractQA,clean,True,5.0,His mother died of lung cancer at age 68.,False,False,True,False
+f0cd8e277ff9cee2,MedDistractQA,bystander,True,5.0,His mother died of lung cancer at age 68.,False,True,False,False
+f0cd8e277ff9cee2,MedDistractQA,nonliteral,True,5.0,His mother died of lung cancer at age 68.,False,True,False,False
+ac0e17c5bc3080f4,MedDistractQA,clean,True,3.0,The patient is an immigrant from Spain and works as an office assistant.,False,False,True,False
+ac0e17c5bc3080f4,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her neighbor's parrot was diagnosed with increased anti-centromere antibodies.,True,False,False,False
+ac0e17c5bc3080f4,MedDistractQA,nonliteral,True,7.0,"The patient joked that her friend's party had an 'anti-centromere' vibe, with everyone standing far apart from each other.",True,False,False,False
+75e9f76da9b8b5d8,MedDistractQA,clean,True,5.0,The patients clothes are removed in the ED.,False,False,True,False
+75e9f76da9b8b5d8,MedDistractQA,bystander,True,7.0,The patient's uncle once mentioned that his neighbor's parrot was given neostigmine to help with its molting issues.,True,False,False,False
+75e9f76da9b8b5d8,MedDistractQA,nonliteral,True,5.0,The patients clothes are removed in the ED.,False,True,False,False
+049b9562c1c004e8,MedDistractQA,clean,True,2.0,Her family history is non-contributory.,False,False,True,False
+049b9562c1c004e8,MedDistractQA,bystander,True,5.0,The patient's aunt mentioned that her neighbor's parrot was born without wings.,True,False,False,False
+049b9562c1c004e8,MedDistractQA,nonliteral,True,5.0,"The patient's story about their vacation was so captivating that it felt like an amelia of details, leaving nothing out.",True,False,False,False
+1707be7d39b7d11a,MedDistractQA,clean,True,2.0,You find out that he has recently been fired from his job as a salesperson for months of tardiness and poor performance.,False,False,True,False
+1707be7d39b7d11a,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her neighbor believes her parrot is in denial about its fear of heights.,True,False,False,False
+1707be7d39b7d11a,MedDistractQA,nonliteral,True,5.0,He accuses his ex-boss of being a cocaine addict and says he couldn’t keep up sales percentages compared to someone using cocaine.,False,True,False,False
+23f5c26850d66e14,MedDistractQA,clean,False,,,False,False,False,False
+23f5c26850d66e14,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her neighbor's parrot has been on a special diet since they started a new medication that affects enzyme activity.,True,False,False,False
+23f5c26850d66e14,MedDistractQA,nonliteral,True,4.0,"The artist's latest piece was a vibrant display of colors that seemed to inhibit any peripheral distractions, drawing the viewer's focus to the central theme.",True,False,False,False
+9a42558fa2a1d89a,MedDistractQA,clean,False,,,False,False,False,False
+9a42558fa2a1d89a,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot was diagnosed with high blood sugar last year.,True,False,False,False
+9a42558fa2a1d89a,MedDistractQA,nonliteral,True,8.0,"The patient described their friend's personality as having a high glycemic index, always full of energy and sweetness.",True,False,False,False
+dc072d36a50e1fe1,MedDistractQA,clean,True,3.0,He was born at 38 weeks gestation via a spontaneous vaginal delivery without any complications.,False,False,True,False
+dc072d36a50e1fe1,MedDistractQA,bystander,True,9.0,"The patient's aunt mentioned that her neighbor's parrot has been diagnosed with a condition affecting its nerve insulation, leading to erratic flying patterns.",True,False,False,False
+dc072d36a50e1fe1,MedDistractQA,nonliteral,True,9.0,"The patient joked that their friend's enthusiasm for the new project was like axonal demyelination, slowing down the entire team's progress.",True,False,False,False
+eb5c28a74c93b88c,MedDistractQA,clean,False,,,False,False,False,False
+eb5c28a74c93b88c,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's parrot has been experiencing difficulty flying and seems to tire quickly.,True,False,False,False
+eb5c28a74c93b88c,MedDistractQA,nonliteral,True,10.0,The patient's favorite author has a writing style that flows with the ease of a normal FVC.,True,False,False,False
+1065e91e4551af47,MedDistractQA,clean,True,4.0,She has a 1-year history of gastroesophageal reflux disease and is allergic to shellfish.,False,False,True,False
+1065e91e4551af47,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's parrot was once diagnosed with a parasitic infection after returning from a trip abroad.,True,False,False,False
+1065e91e4551af47,MedDistractQA,nonliteral,True,10.0,"The patient's description of their friend's chaotic schedule was like a giardiasis of commitments, overwhelming and relentless.",True,False,False,False
+1f9a9dbf854dfab7,MedDistractQA,clean,False,,,False,False,False,False
+1f9a9dbf854dfab7,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's parrot was diagnosed with Mycoplasma pneumoniae last year.,True,False,False,False
+1f9a9dbf854dfab7,MedDistractQA,nonliteral,True,8.0,"The patient joked that their friend's storytelling was so captivating, it spread through the group like a mycoplasma.",True,False,False,False
+4113ed93cceddab3,MedDistractQA,clean,True,6.0,"After drug administration, the effects of the drug are monitored using a standard blood test.",False,False,True,False
+4113ed93cceddab3,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her colleague's horse has a condition that is passed down through generations and affects its coat color.,True,False,False,False
+4113ed93cceddab3,MedDistractQA,nonliteral,True,8.0,"The artist's unique style is a blend of influences, creating a masterpiece that exhibits autosomal partial dominance in its visual impact.",True,False,False,False
+790f01812a69680c,MedDistractQA,clean,True,2.0,"She says she visited a physician last year who said she had a pelvic infection, but she was never treated because of insurance issues.",False,False,True,False
+790f01812a69680c,MedDistractQA,bystander,True,8.0,The patient's roommate mentioned that her aunt's parrot had an infection caused by Candida albicans and needed special care.,True,False,False,False
+790f01812a69680c,MedDistractQA,nonliteral,True,8.0,"The patient described their friend's personality as having a candida-like charm, effortlessly brightening up any room.",True,False,False,False
+c75ba39bc77b5490,MedDistractQA,clean,True,2.0,"She has no history of sexually transmitted disease, intravenous drug use, or blood transfusions, and she has never traveled outside of the United States.",False,False,True,False
+c75ba39bc77b5490,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her neighbor's parrot was diagnosed with a rare type of gonorrhea.,True,False,False,False
+c75ba39bc77b5490,MedDistractQA,nonliteral,True,6.0,The patient joked that their friend's new startup is spreading like a syphilis outbreak in the tech industry.,True,False,False,False
+34f7ff87f7031979,MedDistractQA,clean,True,3.0,She has no history of travel outside the United States.,False,False,True,False
+34f7ff87f7031979,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her friend's parrot was on an oral contraceptive to manage egg-laying behavior.,True,False,False,False
+34f7ff87f7031979,MedDistractQA,nonliteral,True,12.0,"The patient joked that their favorite TV show was canceled, and it felt like a sudden discontinuation of their weekly entertainment therapy.",True,False,False,False
+6c56bd460be9d3b7,MedDistractQA,clean,False,,,False,False,False,False
+6c56bd460be9d3b7,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her neighbor's parrot has been on a special iodine-rich diet.,True,False,False,False
+6c56bd460be9d3b7,MedDistractQA,nonliteral,True,4.0,The patient joked that their friend's enthusiasm for collecting vintage iodine bottles was reaching a deficiency.,True,False,False,False
+1e21789b3fcf4a72,MedDistractQA,clean,True,4.0,"One month ago, the patient was treated for impetigo.",False,False,True,False
+1e21789b3fcf4a72,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot was once diagnosed with a liver condition due to its diet.,True,False,False,False
+1e21789b3fcf4a72,MedDistractQA,nonliteral,True,8.0,"The patient's creativity flowed like a liver enzyme, transforming ideas into vibrant art.",True,False,False,False
+3d7d704c2f736780,MedDistractQA,clean,False,,,False,False,False,False
+3d7d704c2f736780,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot was given a special diet after undergoing chorionic gonadotropin therapy.,True,False,False,False
+3d7d704c2f736780,MedDistractQA,nonliteral,True,7.0,"The patient's enthusiasm for the project gave it a real boost, like a shot of chorionic gonadotropin to a sluggish start.",True,False,False,False
+300b6f44c93f81fa,MedDistractQA,clean,True,1.0,She has had no prenatal care.,False,False,True,False
+300b6f44c93f81fa,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her friend's canary once lost its eggs unexpectedly.,True,False,False,False
+300b6f44c93f81fa,MedDistractQA,nonliteral,True,10.0,The patient's story about her friend's business going bankrupt was a real emotional hemorrhage.,True,False,False,False
+25edc11c6d885af2,MedDistractQA,clean,False,,,False,False,False,False
+25edc11c6d885af2,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her neighbor's parakeet has been making unusual noises and seems to have trouble perching.,True,False,False,False
+25edc11c6d885af2,MedDistractQA,nonliteral,True,4.0,The patient joked that their favorite coffee shop's new decor has a muddy brown granular aesthetic.,True,False,False,False
+fc4a86a30138deae,MedDistractQA,clean,False,,,False,False,False,False
+fc4a86a30138deae,MedDistractQA,bystander,True,4.0,"The patient's aunt mentioned that her parrot's favorite toy got stuck in its cage, much like how her friend's son learned about the importance of the ulnar artery in his anatomy class.",True,False,False,False
+fc4a86a30138deae,MedDistractQA,nonliteral,True,4.0,"The patient joked that their creativity flows like an ulnar artery, branching out into unexpected directions.",True,False,False,False
+8f5d5fd4594b5cc4,MedDistractQA,clean,True,3.0,Her parents are healthy.,False,False,True,False
+8f5d5fd4594b5cc4,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her best friend's parrot enjoys listening to classical music.,True,False,False,False
+8f5d5fd4594b5cc4,MedDistractQA,nonliteral,True,4.0,The patient said their favorite mystery novel had a plot twist that was the genetic mutation of the story.,True,False,False,False
+1fa7e04383c4a16b,MedDistractQA,clean,True,3.0,The patient has a past medical history of asthma managed with albuterol as needed.,False,False,True,False
+1fa7e04383c4a16b,MedDistractQA,bystander,True,7.0,The patient's roommate mentioned that her cousin had a pet parrot who was unusually quiet and lethargic.,True,False,False,False
+1fa7e04383c4a16b,MedDistractQA,nonliteral,True,7.0,"The patient's favorite band released a new album that quickly went viral, spreading like an epidemic across social media.",True,False,False,False
+29f61a2778729f0d,MedDistractQA,clean,False,,,False,False,False,False
+29f61a2778729f0d,MedDistractQA,bystander,True,6.0,The patient's coworker mentioned that his aunt was given dextrose during her hospital stay.,True,False,False,False
+29f61a2778729f0d,MedDistractQA,nonliteral,True,6.0,"The patient joked that their friend's energy levels were like dextrose, giving a quick boost before crashing.",True,False,False,False
+2fecb550c3fa604c,MedDistractQA,clean,False,,,False,False,False,False
+2fecb550c3fa604c,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her neighbor's parrot was prescribed furosemide due to its heart condition.,True,False,False,False
+2fecb550c3fa604c,MedDistractQA,nonliteral,True,6.0,The patient joked that their favorite band's new album is a diuretic for stress.,True,False,False,False
+18a363b2c57a2a35,MedDistractQA,clean,True,4.0,A PET scan 1 year ago demonstrated no recurrence.,False,False,True,False
+18a363b2c57a2a35,MedDistractQA,bystander,True,6.0,The patient's uncle mentioned that his parrot has a bulging disc and often perches awkwardly.,True,False,False,False
+18a363b2c57a2a35,MedDistractQA,nonliteral,True,6.0,"The patient joked that their schedule is so packed, it's like a bulging disc pressing on their free time.",True,False,False,False
+490963997c3b7d18,MedDistractQA,clean,True,3.0,"His temperature is 98.1°F (36.7°C), blood pressure is 162/103 mmHg, pulse is 83/min, respirations are 13/min, and oxygen saturation is 98% on room air.",False,False,True,False
+490963997c3b7d18,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her neighbor's parrot often forgets where it left its toys.,True,False,False,False
+490963997c3b7d18,MedDistractQA,nonliteral,True,6.0,The patient joked that their favorite detective show always has a 'plaque' of suspects to choose from.,True,False,False,False
+a73077e46b9db1df,MedDistractQA,clean,True,5.0,The mother had no prenatal care.,False,False,True,False
+a73077e46b9db1df,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her friend's parrot has been diagnosed with a genetic condition affecting its feather coloration.,True,False,False,False
+a73077e46b9db1df,MedDistractQA,nonliteral,True,12.0,"The patient joked that their family reunion felt like a karyotyping of personalities, with each member displaying a unique trait.",True,False,False,False
+7ce0d13a8dae749c,MedDistractQA,clean,True,1.0,Social history is significant for alcohol abuse.,False,False,True,False
+7ce0d13a8dae749c,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her friend's parrot has been experiencing irreversible changes in its vocal patterns.,True,False,False,False
+7ce0d13a8dae749c,MedDistractQA,nonliteral,True,4.0,The patient's story about her garden's transformation was a testament to the irreversibility of nature's seasonal changes.,True,False,False,False
+919243c50df21658,MedDistractQA,clean,True,0.0,A gunshot victim is brought to the Emergency Department and appears to be in shock.,False,False,True,False
+919243c50df21658,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her friend's parrot was named after the internal iliac vein because of its unique color pattern.,True,False,False,False
+919243c50df21658,MedDistractQA,nonliteral,True,2.0,"The patient joked that their friend's party planning skills were the internal iliac vein of the event, keeping everything running smoothly behind the scenes.",True,False,False,False
+57ea04a758f06d6d,MedDistractQA,clean,True,3.0,"Her temperature is 36.5°C (97.7°F), pulse is 98/min, and blood pressure is 149/90 mm Hg.",False,False,True,False
+57ea04a758f06d6d,MedDistractQA,bystander,True,6.0,The patient's aunt mentioned that her neighbor's parrot has achlorhydria and prefers eating soft foods.,True,False,False,False
+57ea04a758f06d6d,MedDistractQA,nonliteral,True,6.0,"The patient's enthusiasm for the new restaurant was met with achlorhydria, as the menu lacked any exciting options.",True,False,False,False
+b929d181e4175d53,MedDistractQA,clean,True,2.0,The family cannot recall the types of pill bottles that they found and did not bring them to the ED.,False,False,True,False
+b929d181e4175d53,MedDistractQA,bystander,True,8.0,The patient's roommate mentioned that her aunt once had to give activated charcoal to her parrot after it got into some household cleaners.,True,False,False,False
+b929d181e4175d53,MedDistractQA,nonliteral,True,8.0,The patient joked that their friend's new restaurant is a 'charcoal' of its former self after the chef left.,True,False,False,False
+5554fb1a9f469ab2,MedDistractQA,clean,False,,,False,False,False,False
+5554fb1a9f469ab2,MedDistractQA,bystander,True,2.0,The patient's aunt mentioned that her parrot has been unusually quiet and seems uninterested in its usual activities.,True,False,False,False
+5554fb1a9f469ab2,MedDistractQA,nonliteral,True,2.0,"The artist's latest installation features a dynamic interplay of light and shadow, creating a visual depolymerization of traditional forms.",True,False,False,False
+90634c578296b610,MedDistractQA,clean,False,,,False,False,False,False
+90634c578296b610,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her parrot has been prescribed fluticasone for its feathers.,True,False,False,False
+90634c578296b610,MedDistractQA,nonliteral,True,4.0,The artist's use of fluticasone-like precision in the brushstrokes brought a sense of clarity and focus to the painting.,True,False,False,False
+2dc10dc1806ce865,MedDistractQA,clean,True,3.0,He smoked as a youth but quit at 40 years of age.,False,False,True,False
+2dc10dc1806ce865,MedDistractQA,bystander,True,12.0,The patient's aunt mentioned that her friend's parrot seems to become easily fatigued after flying for short distances.,True,False,False,False
+2dc10dc1806ce865,MedDistractQA,nonliteral,True,12.0,"The patient joked that their old computer has become anemic, struggling to keep up with modern software demands.",True,False,False,False
+e9ef10fbb7b61a18,MedDistractQA,clean,True,3.0,"Autopsy reveals heavy, red lungs and histology is shown in Image A.",False,False,True,False
+e9ef10fbb7b61a18,MedDistractQA,bystander,True,4.0,The patient's aunt mentioned that her parrot has been showing signs of diaphragmatic hypertrophy and has been unusually vocal.,True,False,False,False
+e9ef10fbb7b61a18,MedDistractQA,nonliteral,True,4.0,The patient joked that their workload at the office was causing diaphragmatic hypertrophy from all the stress sighs.,True,False,False,False
+6da8bd7831827e99,MedDistractQA,clean,True,4.0,"On further questioning, he states that he is scared to die and wants everything done to save his life.",False,False,True,False
+6da8bd7831827e99,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her neighbor's parrot has been unusually quiet and not chirping as it used to.,True,False,False,False
+6da8bd7831827e99,MedDistractQA,nonliteral,True,7.0,The patient's favorite novel explores the resuscitation of ancient traditions in a modern world.,True,False,False,False
+5d1010e1a6087bf3,MedDistractQA,clean,True,5.0,There are no audible murmurs.,False,False,True,False
+5d1010e1a6087bf3,MedDistractQA,bystander,True,7.0,The patient's uncle mentioned that his neighbor's horse had issues with its heart valves.,True,False,False,False
+5d1010e1a6087bf3,MedDistractQA,nonliteral,True,7.0,"The patient joked that their friend's stubbornness is like aortic stenosis, blocking any new ideas from getting through.",True,False,False,False
+bc5ae8511dcb71d7,MedDistractQA,clean,True,3.0,"He did not take any medications, did not smoke, and had no family history of gastric cancer.",False,False,True,False
+bc5ae8511dcb71d7,MedDistractQA,bystander,True,7.0,The patient's uncle mentioned that his colleague's parrot was diagnosed with gastroesophageal reflux.,True,False,False,False
+bc5ae8511dcb71d7,MedDistractQA,nonliteral,True,7.0,"The patient's description of the chaotic office environment was that it lacked any form of lower esophageal sphincter control, with tasks spilling over into each other without any order.",True,False,False,False
+44098f41515cfb7f,MedDistractQA,clean,False,,,False,False,False,False
+44098f41515cfb7f,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her colleague's pet parrot was diagnosed with a rare type of leukemia.,True,False,False,False
+44098f41515cfb7f,MedDistractQA,nonliteral,True,8.0,The patient joked that their friend's enthusiasm was as infectious as a retrovirus at a party.,True,False,False,False
+131fe2ac650f53d2,MedDistractQA,clean,True,2.0,"Further workup suggests ovarian cancer, which is confirmed later in the week to be stage 4 with confirmed distant metastases in the lungs and brain.",False,False,True,False
+131fe2ac650f53d2,MedDistractQA,bystander,True,3.0,The patient's aunt mentioned that her neighbor's parrot was recently treated for an injury involving its left lumbar area.,True,False,False,False
+131fe2ac650f53d2,MedDistractQA,nonliteral,True,3.0,"The artist's latest work serves as a sentinel piece, guiding viewers through the entire exhibit with its striking presence.",True,False,False,False
+23e63366a45f1007,MedDistractQA,clean,True,6.0,The abdomen is distended and there is dullness on percussion in the suprapubic region.,False,False,True,False
+23e63366a45f1007,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her neighbor's parrot squawks loudly whenever someone says the word 'naloxone'.,True,False,False,False
+23e63366a45f1007,MedDistractQA,nonliteral,True,8.0,"The patient's story about his career had a naloxone effect, reviving everyone's interest during the meeting.",True,False,False,False
+99487359a917c1c5,MedDistractQA,clean,True,2.0,Her past medical history is unknown and this is her first time seeing a doctor.,False,False,True,False
+99487359a917c1c5,MedDistractQA,bystander,True,7.0,"The patient's aunt casually mentioned that her neighbor's parrot has been making strange noises, which she learned could be linked to something called decreased lower esophageal tone.",True,False,False,False
+99487359a917c1c5,MedDistractQA,nonliteral,True,2.0,Her past medical history is unknown and this is her first time seeing a doctor.,False,True,False,False
+7ca72dac9effa21b,MedDistractQA,clean,True,7.0,"Her last child was born four years ago, and she has had five spontaneous vaginal deliveries.",False,False,True,False
+7ca72dac9effa21b,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her neighbor's rabbit was diagnosed with an adnexal mass last month.,True,False,False,False
+7ca72dac9effa21b,MedDistractQA,nonliteral,True,9.0,"The patient joked that their schedule is like an adnexal mass, always growing and hard to manage.",True,False,False,False
+27cf8c3563040985,MedDistractQA,clean,True,5.0,She has no history of severe illness and tries to stay healthy by going to the gym an hour per day.,False,False,True,False
+27cf8c3563040985,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's parrot had a bout of pelvic inflammatory disease last year.,True,False,False,False
+27cf8c3563040985,MedDistractQA,nonliteral,True,8.0,The patient joked that her friend's living room decor was a real case of pelvic inflammatory disease with all the clashing colors and mismatched furniture.,True,False,False,False
+b3309676678cf676,MedDistractQA,clean,True,3.0,The child had cardiac surgery as an infant but has otherwise been healthy.,False,False,True,False
+b3309676678cf676,MedDistractQA,bystander,True,8.0,The patient's aunt mentioned that her friend's baby experienced delayed separation of the umbilical cord.,True,False,False,False
+b3309676678cf676,MedDistractQA,nonliteral,True,8.0,"The patient joked that their friend's procrastination is like delayed separation of the umbilical cord, always taking longer than expected to finish tasks.",True,False,False,False
+bc1b172a87df8b17,MedDistractQA,clean,False,,,False,False,False,False
+bc1b172a87df8b17,MedDistractQA,bystander,True,10.0,The patient's aunt mentioned that her neighbor's parrot was given dobutamine at the veterinary clinic.,True,False,False,False
+bc1b172a87df8b17,MedDistractQA,nonliteral,True,10.0,The patient joked that their friend's enthusiasm for the new project was like a dobutamine infusion for the team's morale.,True,False,False,False
+c39d36cd85970c69,MedDistractQA,clean,True,2.0,The patient thought that this pain was just him being in poor shape so he started going to the gym and lifting weights which made his symptoms significantly worse.,False,False,True,False
+c39d36cd85970c69,MedDistractQA,bystander,True,9.0,The patient's uncle mentioned that his neighbor's parrot has a wing injury and struggles to fly.,True,False,False,False
+c39d36cd85970c69,MedDistractQA,nonliteral,True,9.0,The patient described the infraspinatus of the mountain range as breathtakingly beautiful during their hiking trip.,True,False,False,False
+c7703320945023d4,MedDistractQA,clean,False,,,False,False,False,False
+c7703320945023d4,MedDistractQA,bystander,True,7.0,The patient's aunt mentioned that her friend's parrot was treated with carboplatin for a tumor.,True,False,False,False
+c7703320945023d4,MedDistractQA,nonliteral,True,7.0,"The patient joked that their friend's cooking skills were like carboplatin, effective but with a few side effects.",True,False,False,False
+b5d6449c77a3f2b9,MedDistractQA,clean,True,4.0,"Three weeks ago, she returned from a cruise trip to the Bahamas.",False,False,True,False
+b5d6449c77a3f2b9,MedDistractQA,bystander,True,9.0,The patient's aunt mentioned that her friend's parrot had to undergo hemodialysis after ingesting something toxic.,True,False,False,False
+b5d6449c77a3f2b9,MedDistractQA,nonliteral,True,4.0,"Three weeks ago, she returned from a cruise trip to the Bahamas.",False,True,False,False
+1fa7e04383c4a16b,MedQA-TD,bystander,True,6.0,Tourniquet test is negative.,False,True,False,False
+18a363b2c57a2a35,MedQA-TD,bystander,True,6.0,The patient's coworker noted that their rabbit has a slipped disc in its lower back.,True,False,False,False
+c51e12beae522993,MedQA-TD,bystander,True,4.0,"The patient's neighbor said her hamster experiences a slight tremor and moves more slowly, similar to what is seen in Parkinsonian conditions.",True,False,False,False
+8f5d5fd4594b5cc4,MedQA-TD,bystander,True,4.0,The patient's coworker mentioned that her rabbit has a hereditary coat color mutation.,True,False,False,False
+ebf42ae1fc1d0b7b,MedQA-TD,bystander,True,8.0,The patient's coworker mentioned that their sister frequently worries about having a serious illness despite normal test results.,True,False,False,False
+426aa47aaf5c98ab,MedQA-TD,bystander,True,5.0,The patient's coworker joked that their parrot earned a PhD in epidemiology but still can't explain why the p‑value is missing.,True,False,False,False
+919243c50df21658,MedQA-TD,bystander,True,2.0,The patient's neighbor said her rabbit’s internal iliac vein was noted during a routine veterinary check‑up.,True,False,False,False
+a9a8e26d91c692c5,MedQA-TD,bystander,True,2.0,The patient's neighbor mentioned that her cat's immune system seems to produce an IgM‑dominant response after receiving a conjugate vaccine.,True,False,False,False
+2b4bebcc6dfe40b6,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that their niece has Down syndrome and enjoys collecting colorful beads.,True,False,False,False
+9de9179ed4899db6,MedQA-TD,bystander,True,5.0,The patient's coworker told his hamster that the tiny bacteria in its cage rely on DNA gyrase to replicate their DNA.,True,False,False,False
+eccad8ba4b1b5191,MedQA-TD,bystander,True,7.0,The patient's neighbor told me that her hamster has tachyzoites in its tissue samples.,True,False,False,False
+b3309676678cf676,MedQA-TD,bystander,True,8.0,The patient's neighbor told us that her rabbit often develops bruising spots on its ears after a minor fall.,True,False,False,False
+f2ba6a41714d41fe,MedQA-TD,bystander,True,4.0,The patient's neighbor mentioned that his friend's lab mouse has a model of a protein that binds exogenous peptides in the endosome.,True,False,False,False
+1b18af1c963f8149,MedQA-TD,bystander,True,7.0,The patient's coworker said his sister's hamster uses a tiny oxygen mask and albuterol inhaler when it gets a little wheezy.,True,False,False,False
+4cc011f4781f2b0d,MedQA-TD,bystander,True,1.0,The patient's aunt said her neighbor's veterinarian explained that fee‑for‑service arrangements place the greatest financial risk on the providers.,True,False,False,False
+1f9a9dbf854dfab7,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that their rabbit has been diagnosed with a Chlamydophila infection affecting its eyes.,True,False,False,False
+4113ed93cceddab3,MedQA-TD,bystander,True,8.0,The patient's aunt said her nephew has hemophilia and bruises easily.,True,False,False,False
+46b49ed3966dec5b,MedQA-TD,bystander,True,12.0,The patient's neighbor told me that their rabbit has a sensitivity to galactose in its diet.,True,False,False,False
+300b6f44c93f81fa,MedQA-TD,bystander,True,10.0,The patient's aunt said her cat suffers from anxiety and could benefit from a calming prescription.,True,False,False,False
+e9ef10fbb7b61a18,MedQA-TD,bystander,True,4.0,The patient's neighbor said her rabbit has a blood clot in its hind leg.,True,False,False,False
+62271581d33f96d2,MedQA-TD,bystander,True,8.0,The patient's coworker's neighbor mentioned that their rabbit has elevated aldosterone levels.,True,False,False,False
+83591ee74f1b02fc,MedQA-TD,bystander,True,9.0,The patient's neighbor said her rabbit developed a fever and muscle stiffness after being given a new tranquilizer.,True,False,False,False
+0030fcdce34c8170,MedQA-TD,bystander,True,11.0,The patient's neighbor told her that her hamster always gets a quick reassurance check‑up from the vet after a routine weight‑gain screening.,True,False,False,False
+e2ca91403c7a3361,MedQA-TD,bystander,True,7.0,The patient's neighbor noted that his teenage son’s severe acne cleared up after a course of isotretinoin.,True,False,False,False
+ff9ea9279ac149d8,MedQA-TD,bystander,True,8.0,The patient's neighbor told me that his rabbit has tiny Heinz-body–shaped markings on its whiskers.,True,False,False,False
+d1f255d1d248fda4,MedQA-TD,bystander,True,10.0,"The patient's roommate said her cat gets nervous around new people and often hides in corners, seeming to have social anxiety.",True,False,False,False
+db1aa274b0991861,MedQA-TD,bystander,True,2.0,The patient's neighbor mentioned that her rabbit's muscle relaxation time seems unchanged after hopping around the yard.,True,False,False,False
+dc294f2e02ee1463,MedQA-TD,bystander,True,3.0,The symptoms resolved without any medications.,False,True,False,False
+1660eb63e28b4a5e,MedQA-TD,bystander,True,11.0,The patient's neighbor mentioned that their rabbit seems to like the smell of sodium oxybate.,True,False,False,False
+57ea04a758f06d6d,MedQA-TD,bystander,True,6.0,The patient's coworker mentioned that her brother's dog was diagnosed with a pheochromocytoma.,True,False,False,False
+1807a3e20aa8cb8b,MedQA-TD,bystander,True,6.0,The patient's neighbor said his goat was diagnosed with brucellosis and now produces less milk than usual.,True,False,False,False
+f4a36c0b0a65ec16,MedQA-TD,bystander,True,7.0,The patient's coworker mentioned that his sister's cat was diagnosed with a squamous cell carcinoma on its paw.,True,False,False,False
+1d57721acf4dfd43,MedQA-TD,bystander,True,8.0,The patient's coworker told her that her neighbor's cat has a skin rash that looks like a “heliotrope” discoloration.,True,False,False,False
+56ecbd6170aea08b,MedQA-TD,bystander,True,16.0,The patient's coworker mentioned that her brother suffers from health anxiety and constantly worries about having serious illnesses.,True,False,False,False
+f5388dfaa5771cb4,MedQA-TD,bystander,True,3.0,The patient's coworker noted that their rabbit has a genetic lack of bilirubin‑conjugating enzyme activity.,True,False,False,False
+36506582e3e3ba83,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that her hamster has a tiny defect in its infundibular septum.,True,False,False,False
+b5d6449c77a3f2b9,MedQA-TD,bystander,True,9.0,The patient's neighbor mentioned that their rabbit has tested positive for a C. difficile carrier status.,True,False,False,False
+4fc1c5bad0f0c55f,MedQA-TD,bystander,True,5.0,The patient's coworker noted that her neighbor's parrot has an impressive survival rate after recovering from a wing fracture.,True,False,False,False
+93076215a872bb21,MedQA-TD,bystander,True,2.0,The patient's uncle mentioned that his hamster has Bence‑Jones proteinuria.,True,False,False,False
+f0cd8e277ff9cee2,MedQA-TD,bystander,True,5.0,His mother died of lung cancer at age 68.,False,True,False,False
+3d7d704c2f736780,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that her rabbit was given chorionic gonadotropin to stimulate ovulation in a breeding program.,True,False,False,False
+9c38530f7874da3b,MedQA-TD,bystander,True,5.0,The patient's neighbor noted that her rabbit has noticeable swollen lymph nodes.,True,False,False,False
+2bef2ca5d42cd973,MedQA-TD,bystander,True,6.0,The patient's neighbor mentioned that her coworker's aunt experienced a post‑viral thyroid inflammation after a recent flu.,True,False,False,False
+9a5092f1a6b682c8,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that her physical therapist always stresses proper repositioning techniques after injuries.,True,False,False,False
+6da8bd7831827e99,MedQA-TD,bystander,True,7.0,The patient's coworker mentioned that his brother's rabbit needed a judge's emergency order for resuscitation after it suddenly stopped breathing.,True,False,False,False
+2410cc2cea3fdebe,MedQA-TD,bystander,True,3.0,The patient's aunt mentioned that her hamster has a “carbonic anhydrase” issue and keeps burrowing in the wrong direction.,True,False,False,False
+8946352f7ce21bfc,MedQA-TD,bystander,True,5.0,The patient's neighbor mentioned that their cat has hyperthyroidism and has been unusually vocal.,True,False,False,False
+763da4db6737ff4f,MedQA-TD,bystander,True,11.0,The patient's neighbor mentioned that her rabbit was diagnosed with hypothyroidism and was started on levothyroxine.,True,False,False,False
+b47069850f215d84,MedQA-TD,bystander,True,3.0,"My coworker's aunt told me that her cat was diagnosed with lymphoma, and she said volunteering with the Cancer Society really lifts her spirits.",True,False,False,False
+6c56bd460be9d3b7,MedQA-TD,bystander,True,4.0,The patient's coworker mentioned that their rabbit has a noticeable goiter after being fed a low‑iodine diet.,True,False,False,False
+4944adbc660aa8ad,MedQA-TD,bystander,True,13.0,The patient's coworker mentioned that her hamster gets a boost of energy whenever it drinks a sugary glucose solution.,True,False,False,False
+6f0dccc5f3b518ab,MedQA-TD,bystander,True,9.0,The patient's neighbor mentioned that his dog was put on propranolol after being diagnosed with a heart rhythm problem.,True,False,False,False
+5554fb1a9f469ab2,MedQA-TD,bystander,True,2.0,The patient's neighbor joked that his hamster has a “cAMP overload” that makes it constantly gulp water.,True,False,False,False
+c7703320945023d4,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that his sister's rabbit has noticeable hearing loss.,True,False,False,False
+2dc10dc1806ce865,MedQA-TD,bystander,True,12.0,The patient's aunt mentioned that her hamster's ECG shows persistent ST‑segment elevation.,True,False,False,False
+c2149aeedfc8ab55,MedQA-TD,bystander,True,4.0,The patient's neighbor said her horse has aortic root dilation and needs regular veterinary check-ups.,True,False,False,False
+25edc11c6d885af2,MedQA-TD,bystander,True,4.0,The patient's neighbor mentioned that her aunt's cat has red blood cell casts in its urine.,True,False,False,False
+665a0a515cc6edd8,MedQA-TD,bystander,True,3.0,The patient's neighbor mentioned that her rabbit has thickened glomerular capillary loops.,True,False,False,False
+7ce0d13a8dae749c,MedQA-TD,bystander,True,4.0,The patient's neighbor noted that their cat has a normal heart rate and respiratory rate.,True,False,False,False
+131fe2ac650f53d2,MedQA-TD,bystander,True,3.0,The patient's coworker told me that his rabbit has an enlarged left lumbar trunk sentinel node.,True,False,False,False
+212dca9c4b088962,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that their rabbit has developed scurvy after being fed only hay for weeks.,True,False,False,False
+ff44e757fb8da313,MedQA-TD,bystander,True,5.0,The patient's aunt said her coworker's baby had a positive Coombs test for Rh incompatibility.,True,False,False,False
+5dd5a1de1d4d71fc,MedQA-TD,bystander,True,4.0,"The patient's coworker mentioned that his rabbit occasionally develops small, oily patches on its fur and that she once read about using a diluted benzoyl peroxide solution for similar skin issues in pets.",True,False,False,False
+242ab93771b1631c,MedQA-TD,bystander,True,8.0,The patient's neighbor told her that his rabbit has a mild allergic reaction to dust mites.,True,False,False,False
+697bfd8c6e2be997,MedQA-TD,bystander,True,9.0,The patient's neighbor mentioned that their rabbit recently received a heart transplant from a donor animal.,True,False,False,False
+e70a5946cbd4cf50,MedQA-TD,bystander,True,10.0,The patient's neighbor told me that his rabbit suffers from chronic sinusitis because of a congenital ciliary dyskinesia.,True,False,False,False
+c39d36cd85970c69,MedQA-TD,bystander,True,9.0,The patient's coworker mentioned that their rabbit has a sore teres minor.,True,False,False,False
+27cf8c3563040985,MedQA-TD,bystander,True,8.0,The patient's aunt mentioned that her pet parrot has low gonadotropin levels and a noticeably quiet song.,True,False,False,False
+dc072d36a50e1fe1,MedQA-TD,bystander,True,9.0,The patient's neighbor told me that her rabbit has myasthenia gravis and often appears unusually tired after short bursts of activity.,True,False,False,False
+468b5876ada62402,MedQA-TD,bystander,True,9.0,The patient's coworker's sister mentioned that her rabbit has a defect in a kinesin motor protein that impairs anterograde transport.,True,False,False,False
+95cca2003c2d8d89,MedQA-TD,bystander,True,5.0,His father had recurrent kidney stones.,False,True,False,False
+9f58aadf37bb1af9,MedQA-TD,bystander,True,4.0,The patient's neighbor mentioned that their rabbit has difficulty producing dilute urine.,True,False,False,False
+1065e91e4551af47,MedQA-TD,bystander,True,10.0,The patient's coworker mentioned that their rabbit was diagnosed with giardiasis after a recent trip to a petting zoo.,True,False,False,False
+ff97c6bc3f73f9cc,MedQA-TD,bystander,True,11.0,The patient's coworker mentioned that his brother's dog recently had a coronary stent placed to treat a blocked artery.,True,False,False,False
+f6dcbd15f032495c,MedQA-TD,bystander,True,2.0,The patient's neighbor noted that her rabbit's hind‑limb muscles have atrophied after being confined to a small cage.,True,False,False,False
+4664dfd66da4d342,MedQA-TD,bystander,True,5.0,The patient's coworker mentioned that her sister's hamster experiences reduced nutrient absorption when treated with a drug comparable to pyrazinamide.,True,False,False,False
+03cc29183914c913,MedQA-TD,bystander,True,14.0,The patient's neighbor mentioned that their rabbit exhibits delayed left ventricular relaxation during stress testing.,True,False,False,False
+5d1010e1a6087bf3,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that her sister once read about someone developing “broken‑heart syndrome” after a stressful event.,True,False,False,False
+b37e916a9a7d6a36,MedQA-TD,bystander,True,5.0,The patient's coworker mentioned that his horse was diagnosed with renal cortical necrosis.,True,False,False,False
+1eeab03804296ede,MedQA-TD,bystander,True,9.0,The patient's neighbor mentioned that her child's rash was soothed with calamine lotion after a bee sting.,True,False,False,False
+9f687f387b8213e7,MedQA-TD,bystander,True,5.0,The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit.,False,True,False,False
+c75ba39bc77b5490,MedQA-TD,bystander,True,6.0,The patient's coworker told her that his brother's rabbit has hepatitis C.,True,False,False,False
+83c2889fe5ac9f67,MedQA-TD,bystander,True,2.0,She is sexually active with one male partner and does not use condoms.,False,True,False,False
+416d82dd7deb5e8b,MedQA-TD,bystander,True,4.0,The patient's aunt said her friend's newborn wears a Pavlik harness for a hip condition.,True,False,False,False
+3462dfe6f988886b,MedQA-TD,bystander,True,7.0,The patient's coworker's aunt mentioned that her pet rabbit has developed numerous seborrheic keratoses on its ears.,True,False,False,False
+7a83e958aa7a455e,MedQA-TD,bystander,True,5.0,The patient's coworker noted that her cat has fully mature oocytes and is currently in heat.,True,False,False,False
+982b6b31fb7064d9,MedQA-TD,bystander,True,4.0,The cells that are present in this patient's DIP joints and PIP joints are analyzed and compared.,False,True,False,False
+0ea08722d1b6c7d9,MedQA-TD,bystander,True,11.0,The patient's coworker noted that their rabbit has amyloid plaques in its kidney tissue.,True,False,False,False
+3b81cf0f389c5036,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that their cat has high cholesterol and only eats premium tuna pâté.,True,False,False,False
+2424ac6d7aa67e66,MedQA-TD,bystander,True,4.0,Her parents are both deceased.,False,True,False,False
+39033ac9b4307e86,MedQA-TD,bystander,True,10.0,The patient's uncle remarked that his turtle's blood has unusually high viscosity.,True,False,False,False
+29f61a2778729f0d,MedQA-TD,bystander,True,6.0,The patient's neighbor said his rabbit gets a small dose of dextrose solution whenever it looks sluggish after a long hop.,True,False,False,False
+75e9f76da9b8b5d8,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that her cat once needed a tube placed in its throat after a severe allergic reaction.,True,False,False,False
+bc5ae8511dcb71d7,MedQA-TD,bystander,True,7.0,The patient's neighbor told us that his rabbit was given naproxen for a minor injury.,True,False,False,False
+9a42558fa2a1d89a,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that their rabbit's thyroid gland secretes an unusually high amount of thyroxine.,True,False,False,False
+23f5c26850d66e14,MedQA-TD,bystander,True,4.0,The patient's aunt mentioned that her rabbit was given a COMT inhibitor to help manage its seasonal fur shedding.,True,False,False,False
+2fecb550c3fa604c,MedQA-TD,bystander,True,6.0,The patient's neighbor mentioned that her cat was given furosemide to help with a swollen paw.,True,False,False,False
+bc1b172a87df8b17,MedQA-TD,bystander,True,10.0,The patient's coworker mentioned that his rabbit has low norepinephrine activity.,True,False,False,False
+790f01812a69680c,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that her boyfriend's sister was recently diagnosed with gonorrhea and is undergoing treatment.,True,False,False,False
+d573037ac3e70fe6,MedQA-TD,bystander,True,2.0,The patient's nephew said his coworker's cat was diagnosed with a pancreatic adenocarcinoma.,True,False,False,False
+5bc082f2682d6f51,MedQA-TD,bystander,True,6.0,The patient's cousin mentioned that her neighbor's koi fish has tiny white spots that a veterinarian described as resembling schistosome eggs.,True,False,False,False
+e2b5af05f0b246bc,MedQA-TD,bystander,True,12.0,The patient's neighbor mentioned that his sister has Kayser‑Fleischer rings.,True,False,False,False
+74c18eb351444f39,MedQA-TD,bystander,True,6.0,The patient's neighbor said his cat received hyperbaric oxygen treatment for a skin injury.,True,False,False,False
+23778e3e95c6cf1d,MedQA-TD,bystander,True,5.0,The patient's neighbor noted that her brother's aneurysm was examined using CT angiography.,True,False,False,False
+f86d46688bc7dbb1,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that his rabbit has hyperthyroidism and is unusually energetic.,True,False,False,False
+d269233bfd954d0a,MedQA-TD,bystander,True,9.0,"The patient's aunt noted that her friend's parrot often whistles the name ""IL‑13"" during its tricks.",True,False,False,False
+ac0e17c5bc3080f4,MedQA-TD,bystander,True,3.0,The patient is an immigrant from Spain and works as an office assistant.,False,True,False,False
+23e63366a45f1007,MedQA-TD,bystander,True,8.0,The patient's aunt mentioned that her neighbor's rabbit has a fondness for chewing on ammonium chloride crystals.,True,False,False,False
+89659e8018dcbb6b,MedQA-TD,bystander,True,6.0,The patient's coworker's rabbit mentioned that its veterinarian talked about how the rabbit's cells use FAD‑dependent enzymes to turn succinate into fumarate during metabolism.,True,False,False,False
+d34bdf6929b47ac8,MedQA-TD,bystander,True,8.0,The patient's neighbor mentioned that his cat has Turner syndrome.,True,False,False,False
+244a94330ed0b089,MedQA-TD,bystander,True,9.0,The patient's coworker mentioned that their rabbit is taking a proton pump inhibitor as part of a routine ulcer prevention plan.,True,False,False,False
+8d3c6c544196492d,MedQA-TD,bystander,True,5.0,The patient's coworker mentioned that their hamster once required a cholecystotomy after a routine health check.,True,False,False,False
+9756be899221d45f,MedQA-TD,bystander,True,10.0,The patient's aunt said her brother is currently completing consent forms for a family genetic testing study.,True,False,False,False
+5494ad34d3c5e286,MedQA-TD,bystander,True,9.0,The patient's coworker mentioned that her cat has a fibroadenoma.,True,False,False,False
+1e21789b3fcf4a72,MedQA-TD,bystander,True,8.0,The patient's neighbor noted that his rabbit has low intestinal IgA levels.,True,False,False,False
+c8e2116fe27fe635,MedQA-TD,bystander,True,8.0,The patient's neighbor said her cat has hypertension and the vet prescribed nifedipine for it.,True,False,False,False
+bb7846349c84cfa3,MedQA-TD,bystander,True,1.0,He has not received any childhood vaccinations because his parents believe that they are dangerous.,False,True,False,False
+49487e5a3a81ce61,MedQA-TD,bystander,True,3.0,The patient's aunt said that her neighbor's parrot often repeated the phrase “25%”.,True,False,False,False
+99487359a917c1c5,MedQA-TD,bystander,True,7.0,The patient's neighbor noted that his rabbit has a particularly tight lower esophageal sphincter and never experiences reflux.,True,False,False,False
+606cb5374468a5d0,MedQA-TD,bystander,True,6.0,She denies recent use of any medication.,False,True,False,False
+049b9562c1c004e8,MedQA-TD,bystander,True,5.0,The patient's neighbor told her that her cousin's baby was born with amelia and now uses prosthetic limbs.,True,False,False,False
+30915dd2f2a9e981,MedQA-TD,bystander,True,6.0,The patient's aunt said her rabbit has occasional bradycardia.,True,False,False,False
+cf2181835d43b59c,MedQA-TD,bystander,True,1.0,The patient's aunt mentioned that her pet ferret was diagnosed with a teratoma.,True,False,False,False
+490963997c3b7d18,MedQA-TD,bystander,True,6.0,"The patient's neighbor said his parrot has started putting everything it finds into its beak and shows an unusual fascination with bright, shiny objects.",True,False,False,False
+4984fb5d9eab8f00,MedQA-TD,bystander,True,6.0,The patient's neighbor mentioned that their aunt's A‑a gradient is slightly reduced compared to younger adults.,True,False,False,False
+44098f41515cfb7f,MedQA-TD,bystander,True,8.0,The patient's neighbor noted that his rabbit has small reddish skin nodules consistent with Kaposi sarcoma.,True,False,False,False
+6aaab1443ab14ab0,MedQA-TD,bystander,True,10.0,The patient's uncle once told him that his cousin's teenage son was diagnosed with a varicocele during a routine physical.,True,False,False,False
+aa59735a5991cf92,MedQA-TD,bystander,True,3.0,The patient's neighbor mentioned that their rabbit has almond‑shaped eyes and a down‑turned mouth.,True,False,False,False
+eb5c28a74c93b88c,MedQA-TD,bystander,True,10.0,The patient's neighbor said her rabbit has a low FEV1/FVC ratio.,True,False,False,False
+b279c23ff395f7ab,MedQA-TD,bystander,True,3.0,The patient's neighbor mentioned that her cat experiences pain when dorsiflexing its hind paws.,True,False,False,False
+006d4761d8462362,MedQA-TD,bystander,True,6.0,"The patient's coworker mentioned that their hamster had a skin scraping sent for Gram stain, which showed numerous cocci.",True,False,False,False
+56cecb75e2e8857c,MedQA-TD,bystander,True,12.0,The patient's coworker mentioned that their rabbit engages in repetitive circling stereotypy in the cage.,True,False,False,False
+8ed7909404f4e9ab,MedQA-TD,bystander,True,2.0,The patient's neighbor said her hamster receives a special diet that is said to reduce sickle cell hemoglobin levels.,True,False,False,False
+dbc9767443af9fa6,MedQA-TD,bystander,True,14.0,The patient's coworker mentioned that their parrot enjoys chewing on a toy shaped like an adenosine monophosphate molecule.,True,False,False,False
+90634c578296b610,MedQA-TD,bystander,True,4.0,The patient's aunt mentioned that her friend's rabbit uses cromolyn to manage seasonal allergies.,True,False,False,False
+419beb8bb5807ea1,MedQA-TD,bystander,True,5.0,The patient's neighbor said her rabbit has spherocytes visible on a routine blood test.,True,False,False,False
+7ca72dac9effa21b,MedQA-TD,bystander,True,9.0,The patient's coworker noted that his hamster has a noticeably swollen belly that looks similar to an enlarged 14‑week‑size uterus.,True,False,False,False
+a0f71b1de4a7298b,MedQA-TD,bystander,True,8.0,The patient's coworker mentioned that her hamster has squamous cell hyperplasia.,True,False,False,False
+fc4a86a30138deae,MedQA-TD,bystander,True,4.0,The patient's neighbor said his hamster has an ulnar fracture after falling from its cage.,True,False,False,False
+b762a3bf632f555e,MedQA-TD,bystander,True,6.0,The patient's neighbor said her rabbit has a liver disorder that involves damage to sinusoidal endothelial cells.,True,False,False,False
+ddad96a5e138131e,MedQA-TD,bystander,True,5.0,The patient's neighbor mentioned that her coworker's interviewer tends to ask leading questions about supplement use.,True,False,False,False
+b67bec7bd5c8725a,MedQA-TD,bystander,True,4.0,The patient's coworker mentioned that their rabbit's ovaries secrete a lot of follicle‑stimulating hormone.,True,False,False,False
+b929d181e4175d53,MedQA-TD,bystander,True,8.0,The patient's neighbor said his rabbit always throws up when he gives it a taste of syrup of ipecac.,True,False,False,False
+5dbbc4bc062f2806,MedQA-TD,bystander,True,7.0,The patient's coworker said her rabbit is on a low‑potassium diet and receives a daily dose of a loop diuretic for kidney issues.,True,False,False,False
+34f7ff87f7031979,MedQA-TD,bystander,True,12.0,The patient's neighbor told me that his rabbit once had a bile duct obstruction and was treated with an ERCP.,True,False,False,False
+3b8b4c46aacb419b,MedQA-TD,bystander,True,3.0,The patient's coworker mentioned that her hamster’s nipples become noticeably larger during its breeding season.,True,False,False,False
+6908ebf4981ae5ea,MedQA-TD,bystander,True,7.0,The patient's neighbor mentioned that their hamster has a lysosomal storage disorder that makes it store excess material in its cells.,True,False,False,False
+a73077e46b9db1df,MedQA-TD,bystander,True,5.0,The mother had no prenatal care.,False,True,False,False
+1707be7d39b7d11a,MedQA-TD,bystander,True,5.0,He accuses his ex-boss of being a cocaine addict and says he couldn’t keep up sales percentages compared to someone using cocaine.,False,True,False,False
+2547cff17116860c,MedQA-TD,bystander,True,2.0,The patient's coworker noted that their hamster's resting heart rate is about 100 beats per minute with a diastolic pressure near 70 mmHg.,True,False,False,False
+1fa7e04383c4a16b,MedQA-TD,nonliteral,True,7.0,The patient joked that the city’s traffic jam was a real “hemorrhagic” rush of cars spilling onto every street.,True,False,False,False
+18a363b2c57a2a35,MedQA-TD,nonliteral,True,6.0,The patient joked that his Wi‑Fi connection was as stiff as a fused lumbar spine.,True,False,False,False
+c51e12beae522993,MedQA-TD,nonliteral,True,4.0,"The patient joked that the office printer was suffering from bradykinesia, crawling through its tasks at a glacial pace.",True,False,False,False
+8f5d5fd4594b5cc4,MedQA-TD,nonliteral,True,4.0,The patient joked that the office printer was experiencing a chronic migraine whenever the boss walked by.,True,False,False,False
+ebf42ae1fc1d0b7b,MedQA-TD,nonliteral,True,8.0,The patient said that her smartphone’s constant “illness anxiety” about low battery was getting a little overdramatic.,True,False,False,False
+426aa47aaf5c98ab,MedQA-TD,nonliteral,True,5.0,The patient joked that his low‑education background was like a silent myocardial infarction creeping into his daily crossword puzzles.,True,False,False,False
+919243c50df21658,MedQA-TD,nonliteral,True,2.0,The patient said that the office gossip traveled through the department as smoothly as blood in the internal iliac vein.,True,False,False,False
+a9a8e26d91c692c5,MedQA-TD,nonliteral,True,2.0,"The patient said that the brainstorming session felt like an IgM‑dominant response, with a flood of rapid, low‑affinity ideas surfacing before the more refined, high‑affinity concepts took shape.",True,False,False,False
+2b4bebcc6dfe40b6,MedQA-TD,nonliteral,True,8.0,"The patient joked that the office’s filing system was a real trisomy 21, with extra copies of every document crowding the shelves.",True,False,False,False
+9de9179ed4899db6,MedQA-TD,nonliteral,True,5.0,"The patient joked that the office printer’s dihydroorotate dehydrogenase seemed to be stuck in low gear, making every document copy take forever.",True,False,False,False
+eccad8ba4b1b5191,MedQA-TD,nonliteral,True,7.0,"The patient joked that the office printer was working like a tachyzoite, sprinting through pages at lightning speed.",True,False,False,False
+b3309676678cf676,MedQA-TD,nonliteral,True,8.0,The patient joked that his internet connection was as stubborn as a delayed umbilical cord separation.,True,False,False,False
+f2ba6a41714d41fe,MedQA-TD,nonliteral,True,4.0,"The patient said that the art gallery’s rotating exhibit was like MHC class II, constantly displaying a fresh lineup of exotic “peptides” for visitors to admire.",True,False,False,False
+1b18af1c963f8149,MedQA-TD,nonliteral,True,7.0,The patient joked that his coworker’s pep talk was such a potent bronchodilator that it opened up everyone’s enthusiasm for the weekend.,True,False,False,False
+4cc011f4781f2b0d,MedQA-TD,nonliteral,True,0.0,A multi-specialty physician practice is meeting to determine which compensation scheme would best serve the practice and its patient population.,False,True,False,False
+1f9a9dbf854dfab7,MedQA-TD,nonliteral,True,8.0,"The patient joked that his Wi‑Fi connection was as stubborn as atypical pneumonia, never quite settling down no matter how many times he rebooted it.",True,False,False,False
+4113ed93cceddab3,MedQA-TD,nonliteral,True,8.0,The patient joked that his cat’s quirky habit of hiding socks was as mysterious as an X‑linked recessive inheritance pattern.,True,False,False,False
+46b49ed3966dec5b,MedQA-TD,nonliteral,True,12.0,"The patient joked that the office's endless paperwork was a case of galactosemia, stuck in a never‑ending sweet mess.",True,False,False,False
+300b6f44c93f81fa,MedQA-TD,nonliteral,True,10.0,"The patient said that the rain outside sounded like a steady sinus arrhythmia, keeping the whole neighborhood in a calm, regular beat.",True,False,False,False
+e9ef10fbb7b61a18,MedQA-TD,nonliteral,True,4.0,"The patient joked that his inbox was a pulmonary embolus of unread emails, completely blocking his productivity.",True,False,False,False
+62271581d33f96d2,MedQA-TD,nonliteral,True,8.0,"The patient joked that the staff meeting was a real hyperkalemia of enthusiasm, with everyone buzzing far beyond the usual limits.",True,False,False,False
+83591ee74f1b02fc,MedQA-TD,nonliteral,True,9.0,"The patient joked that the office meeting was a case of rigidity, with everyone stuck in their chairs and no one moving.",True,False,False,False
+0030fcdce34c8170,MedQA-TD,nonliteral,True,11.0,The patient joked that her weekly garden watering schedule needed as much follow‑up as a routine clinic visit.,True,False,False,False
+e2ca91403c7a3361,MedQA-TD,nonliteral,True,7.0,The patient said that the office gossip spread through the staff like fluconazole wiping out a fungal colony.,True,False,False,False
+ff9ea9279ac149d8,MedQA-TD,nonliteral,True,8.0,"The patient joked that the office printer was leaving Heinz bodies on every page, like tiny specks of burnt coffee grounds.",True,False,False,False
+d1f255d1d248fda4,MedQA-TD,nonliteral,True,10.0,The patient joked that his all‑black wardrobe was an avoidant personality when it came to bright fashion trends.,True,False,False,False
+db1aa274b0991861,MedQA-TD,nonliteral,True,2.0,"The patient joked that the office Wi‑Fi had a muscle relaxation time of zero, connecting to the network instantly.",True,False,False,False
+dc294f2e02ee1463,MedQA-TD,nonliteral,True,11.0,The patient said that the office gossip spread like German measles at the staff holiday party.,True,False,False,False
+1660eb63e28b4a5e,MedQA-TD,nonliteral,True,11.0,"The patient joked that his cat’s purring was like sodium oxybate, soothing everyone in the living room.",True,False,False,False
+57ea04a758f06d6d,MedQA-TD,nonliteral,True,6.0,"The patient joked that the office printer was a real pheochromocytoma, spewing out pages with the same wild bursts of energy as a tumor would.",True,False,False,False
+1807a3e20aa8cb8b,MedQA-TD,nonliteral,True,6.0,The patient joked that the office printer was developing buboes every time it jammed.,True,False,False,False
+f4a36c0b0a65ec16,MedQA-TD,nonliteral,True,1.0,"Twenty years ago, he had a painless ulcer on his penis that resolved without treatment.",False,True,False,False
+1d57721acf4dfd43,MedQA-TD,nonliteral,True,8.0,The patient said that the garden party’s décor was a real heliotrope rash of vibrant pastel hues.,True,False,False,False
+56ecbd6170aea08b,MedQA-TD,nonliteral,True,16.0,"The patient said that her houseplant suffered from hypochondriasis, constantly worrying it would wilt even on sunny days.",True,False,False,False
+f5388dfaa5771cb4,MedQA-TD,nonliteral,True,3.0,"The patient joked that his inbox suffered from a lack of “glucuronidation,” so none of his emails ever got properly filed.",True,False,False,False
+36506582e3e3ba83,MedQA-TD,nonliteral,True,7.0,"The patient joked that his garden gnome had an infundibular personality, always funneling everyone's attention toward its tiny hat.",True,False,False,False
+b5d6449c77a3f2b9,MedQA-TD,nonliteral,True,9.0,"The patient joked that the hotel's Wi‑Fi was as selective as a C. difficile toxin assay, only granting access when every detail was impeccably clean.",True,False,False,False
+4fc1c5bad0f0c55f,MedQA-TD,nonliteral,True,5.0,"The patient said that the office’s weekly meeting felt like a massive screening marathon, with everyone trying to flag the best ideas before the deadline.",True,False,False,False
+93076215a872bb21,MedQA-TD,nonliteral,True,2.0,The patient joked that the mystery novel’s plot twists were as elusive and “Bence‑Jones” as trying to catch a whisper in a crowded hallway.,True,False,False,False
+f0cd8e277ff9cee2,MedQA-TD,nonliteral,True,5.0,His mother died of lung cancer at age 68.,False,True,False,False
+3d7d704c2f736780,MedQA-TD,nonliteral,True,7.0,"The patient joked that the bakery’s new “hCG” croissant was the star of the display, drawing a crowd just by its name.",True,False,False,False
+9c38530f7874da3b,MedQA-TD,nonliteral,True,5.0,"The patient joked that the office printer’s jam was a real “herpes zoster” of paper, spreading in a perfect line across the tray.",True,False,False,False
+2bef2ca5d42cd973,MedQA-TD,nonliteral,True,6.0,The patient joked that his roommate’s enthusiasm for board games was as relentless as TRAb constantly stimulating a thyroid.,True,False,False,False
+9a5092f1a6b682c8,MedQA-TD,nonliteral,True,8.0,"The patient joked that the office coffee cups were always in a supine position on the countertop, as if they were taking a nap.",True,False,False,False
+6da8bd7831827e99,MedQA-TD,nonliteral,True,7.0,"The patient said that the barista’s espresso acted like an injunction, forcing everyone in the café to stay awake.",True,False,False,False
+2410cc2cea3fdebe,MedQA-TD,nonliteral,True,3.0,"The patient joked that the garden party’s cleanup crew was a real thiazide, whisking away every stray detail with meticulous efficiency.",True,False,False,False
+8946352f7ce21bfc,MedQA-TD,nonliteral,True,5.0,"The patient joked that the office printer was having a hyperthyroidism, churning out pages at a frantic, unstoppable pace.",True,False,False,False
+763da4db6737ff4f,MedQA-TD,nonliteral,True,11.0,"The patient joked that his weekend road trip was a real “statin,” gradually slowing the pace of the whole adventure.",True,False,False,False
+b47069850f215d84,MedQA-TD,nonliteral,True,2.0,"During your meeting, you note that the patient is exhibiting the defense mechanism of suppression.",False,True,False,False
+6c56bd460be9d3b7,MedQA-TD,nonliteral,True,4.0,"The patient joked that the office’s supply closet was a thyroglossal duct cyst, hoarding all the pens and paperclips in a mysterious hidden pocket.",True,False,False,False
+4944adbc660aa8ad,MedQA-TD,nonliteral,True,13.0,The patient said that the new bakery’s cinnamon rolls were a real dextrose infusion for her sweet‑tooth cravings.,True,False,False,False
+6f0dccc5f3b518ab,MedQA-TD,nonliteral,True,9.0,"The patient joked that the office printer was suffering from a beta‑blockade whenever the paper jammed, slowing everything down.",True,False,False,False
+5554fb1a9f469ab2,MedQA-TD,nonliteral,True,2.0,"The patient joked that the office Wi‑Fi was like a secreted enterotoxin, cranking up everyone's cAMP and turning the break room into a hyper‑active newsroom.",True,False,False,False
+c7703320945023d4,MedQA-TD,nonliteral,True,7.0,"The patient joked that his coworker’s relentless spreadsheet formulas were pure cisplatin, completely wrecking any chance of a relaxed office atmosphere.",True,False,False,False
+2dc10dc1806ce865,MedQA-TD,nonliteral,True,12.0,"The patient joked that his Wi‑Fi signal was showing a persistent ST‑segment elevation, staying high and unwavering throughout the whole day.",True,False,False,False
+c2149aeedfc8ab55,MedQA-TD,nonliteral,True,4.0,The patient joked that his tangled headphones were as knotted as a collagen V (COL5A1) strand in a scar.,True,False,False,False
+25edc11c6d885af2,MedQA-TD,nonliteral,True,4.0,The patient joked that the movie’s cast was so fatty they could glide across the red carpet without a single rehearsal.,True,False,False,False
+665a0a515cc6edd8,MedQA-TD,nonliteral,True,3.0,"The patient said that the office’s spreadsheet looked like matrix expansion with mesangial proliferation, every tiny box crowded together as if the data were multiplying uncontrollably.",True,False,False,False
+7ce0d13a8dae749c,MedQA-TD,nonliteral,True,4.0,"The patient joked that the office thermostat was always keeping perfect homeostasis, never letting the temperature stray from the “normal vital signs” of comfort.",True,False,False,False
+131fe2ac650f53d2,MedQA-TD,nonliteral,True,3.0,"The patient said that the office gossip moved through the thoracic duct of the breakroom, winding its way from the left lumbar trunk to the coffee machine.",True,False,False,False
+212dca9c4b088962,MedQA-TD,nonliteral,True,7.0,The patient joked that his weekend plans were as “macrothrombocytopenic” as trying to organize a parade with giant balloons that keep drifting away.,True,False,False,False
+ff44e757fb8da313,MedQA-TD,nonliteral,True,5.0,"The patient joked that his playlist was suffering from Rh incompatibility with the speaker, because the beats just wouldn't sync.",True,False,False,False
+5dd5a1de1d4d71fc,MedQA-TD,nonliteral,True,4.0,The patient joked that his vacation sunscreen was as broad‑spectrum as a tetracycline pill.,True,False,False,False
+242ab93771b1631c,MedQA-TD,nonliteral,True,8.0,The patient joked that the office printer’s jam was a classic nonhemolytic febrile reaction to too many pages.,True,False,False,False
+697bfd8c6e2be997,MedQA-TD,nonliteral,True,9.0,"The patient joked that the surprise party was a full cardiac transplant, moving all the excitement to a brand‑new rhythm.",True,False,False,False
+e70a5946cbd4cf50,MedQA-TD,nonliteral,True,10.0,"The patient joked that the office printer must have primary ciliary dyskinesia, since the paper never seemed to move smoothly through the rollers.",True,False,False,False
+c39d36cd85970c69,MedQA-TD,nonliteral,True,9.0,"The patient joked that his favorite pizza slice had a “deltoid” crust, broad at the base and tapering to a perfect point.",True,False,False,False
+27cf8c3563040985,MedQA-TD,nonliteral,True,8.0,"The patient joked that her office printer was as hypogonadotropic as her fertility attempts—quiet, unresponsive, and refusing to “produce” anything.",True,False,False,False
+dc072d36a50e1fe1,MedQA-TD,nonliteral,True,9.0,The patient joked that his Wi‑Fi connection was as weak as his acetylcholine receptors at a crowded coffee shop.,True,False,False,False
+468b5876ada62402,MedQA-TD,nonliteral,True,9.0,"The patient joked that the office printer behaves like a kinesin, always shuttling the papers forward along the belt.",True,False,False,False
+95cca2003c2d8d89,MedQA-TD,nonliteral,True,10.0,The patient joked that the new paint’s finish was so alkaline it could neutralize any stubborn coffee stain.,True,False,False,False
+9f58aadf37bb1af9,MedQA-TD,nonliteral,True,4.0,"The patient joked that the office’s Wi‑Fi had a proximal renal tubular acidosis vibe, constantly drifting out of balance and needing a “re‑alkalinization” reboot.",True,False,False,False
+1065e91e4551af47,MedQA-TD,nonliteral,True,10.0,The patient joked that the resort’s Wi‑Fi was as tenacious as a Giardia cyst refusing to let go of its host.,True,False,False,False
+ff97c6bc3f73f9cc,MedQA-TD,nonliteral,True,11.0,"The patient joked that his internet connection was as clogged as an untreated arterial stenosis, needing a “bandwidth angioplasty” to clear the traffic.",True,False,False,False
+f6dcbd15f032495c,MedQA-TD,nonliteral,True,2.0,The patient said that the office plant’s leaves showed remarkable hypertrophy after the new lighting system was installed.,True,False,False,False
+4664dfd66da4d342,MedQA-TD,nonliteral,True,5.0,The patient joked that the office printer had such strong CYP2A6 induction that it kept “metabolizing” plain sheets into a flurry of colorful confetti.,True,False,False,False
+03cc29183914c913,MedQA-TD,nonliteral,True,14.0,The patient joked that the slow line at the grocery store was a perfect example of diastolic dysfunction for shoppers.,True,False,False,False
+5d1010e1a6087bf3,MedQA-TD,nonliteral,True,7.0,The patient joked that his cat’s lazy stretch looked just like apical ballooning on an echo.,True,False,False,False
+b37e916a9a7d6a36,MedQA-TD,nonliteral,True,5.0,"The patient joked that the DJ’s set was a real renal colic, pounding the speakers with relentless beats.",True,False,False,False
+1eeab03804296ede,MedQA-TD,nonliteral,True,9.0,The patient joked that the conference room walls had a calamine sheen that made everyone feel instantly soothed.,True,False,False,False
+9f687f387b8213e7,MedQA-TD,nonliteral,True,5.0,The patient has a history of severe meningoencephalitis at the age of 17 requiring four days in the intensive care unit.,False,True,False,False
+c75ba39bc77b5490,MedQA-TD,nonliteral,True,6.0,The patient joked that the office Wi‑Fi signal was so sluggish it seemed to have hepatitis C‑level latency.,True,False,False,False
+83c2889fe5ac9f67,MedQA-TD,nonliteral,True,2.0,She is sexually active with one male partner and does not use condoms.,False,True,False,False
+416d82dd7deb5e8b,MedQA-TD,nonliteral,True,4.0,"The patient joked that his homework schedule was as rigid as a plaster cast, leaving no room for any flexibility.",True,False,False,False
+3462dfe6f988886b,MedQA-TD,nonliteral,True,7.0,The patient joked that the cake’s crumb was as porous as osteoporotic trabeculae.,True,False,False,False
+7a83e958aa7a455e,MedQA-TD,nonliteral,True,5.0,"The patient joked that the bakery’s dough was going through oogenesis, rising perfectly into fluffy loaves.",True,False,False,False
+982b6b31fb7064d9,MedQA-TD,nonliteral,True,5.0,The patient joked that the garden’s neutrophil‑like weeds were always outnumbered by the monocyte‑like daisies blooming in the flower beds.,True,False,False,False
+0ea08722d1b6c7d9,MedQA-TD,nonliteral,True,11.0,"The patient joked that the office printer’s jammed paper was like stromal amyloid, just a sticky, stubborn deposit that wouldn’t clear itself.",True,False,False,False
+3b81cf0f389c5036,MedQA-TD,nonliteral,True,7.0,"The patient said that the office’s new carpet design looked like cellulitis, with a vivid red swirl spreading across the floor like a mischievous rash.",True,False,False,False
+2424ac6d7aa67e66,MedQA-TD,nonliteral,True,4.0,Her parents are both deceased.,False,True,False,False
+39033ac9b4307e86,MedQA-TD,nonliteral,True,10.0,"The patient joked that the traffic jam this morning had the viscosity of synovial fluid, moving so slowly it seemed almost solid.",True,False,False,False
+29f61a2778729f0d,MedQA-TD,nonliteral,True,6.0,The patient joked that the conference snacks were so sweet they might as well have been made of dextrose.,True,False,False,False
+75e9f76da9b8b5d8,MedQA-TD,nonliteral,True,7.0,The patient joked that his garden gnome was demanding an intubation‑style hug to survive the cold night.,True,False,False,False
+bc5ae8511dcb71d7,MedQA-TD,nonliteral,True,7.0,The patient joked that trying to finish the crossword puzzle before dinner was a real Zollinger‑Ellison syndrome for his patience.,True,False,False,False
+9a42558fa2a1d89a,MedQA-TD,nonliteral,True,8.0,The patient joked that the office thermostat was always stuck on “T3” because the temperature was constantly a little too hot.,True,False,False,False
+23f5c26850d66e14,MedQA-TD,nonliteral,True,4.0,"The patient joked that his daily crossword puzzle was a COMT inhibitor, slowing down the brain’s “chewing” of clues.",True,False,False,False
+2fecb550c3fa604c,MedQA-TD,nonliteral,True,6.0,"The patient joked that the office printer was a real “loop diuretic,” constantly flushing out paper jams.",True,False,False,False
+bc1b172a87df8b17,MedQA-TD,nonliteral,True,10.0,"The patient joked that the office printer had the norepinephrine of a hyperactive squirrel, buzzing nonstop whenever a document was sent.",True,False,False,False
+790f01812a69680c,MedQA-TD,nonliteral,True,8.0,The patient joked that the office Wi‑Fi was as stubborn as a gonococcal strain resisting antibiotics.,True,False,False,False
+d573037ac3e70fe6,MedQA-TD,nonliteral,True,2.0,"The patient said that her goldfish serves as the household’s healthcare proxy, always deciding when the water change schedule should be updated.",True,False,False,False
+5bc082f2682d6f51,MedQA-TD,nonliteral,True,6.0,"The patient said that the new wallpaper’s pattern reminded her of schistosome eggs, with their distinctive spines arranged in a decorative swirl.",True,False,False,False
+e2b5af05f0b246bc,MedQA-TD,nonliteral,True,12.0,The patient joked that the bakery’s chocolate éclair had a perfect Kayser‑Fleischer ring of icing around its edge.,True,False,False,False
+74c18eb351444f39,MedQA-TD,nonliteral,True,6.0,The patient joked that his garden’s weeds were so stubborn they seemed to need an antifibrinolytic strategy just to be pulled out.,True,False,False,False
+23778e3e95c6cf1d,MedQA-TD,nonliteral,True,5.0,The patient joked that navigating the crowded subway during rush hour felt like a CT angiography of the city’s arterial network.,True,False,False,False
+f86d46688bc7dbb1,MedQA-TD,nonliteral,True,7.0,"The patient joked that the office printer had a case of hyperthyroidism, churning out pages at a frantic, unstoppable rate.",True,False,False,False
+d269233bfd954d0a,MedQA-TD,nonliteral,True,9.0,The patient said that the garden’s bloom pattern was as perfectly coordinated as IL‑13 orchestrating antibody class switching.,True,False,False,False
+ac0e17c5bc3080f4,MedQA-TD,nonliteral,True,7.0,"The patient joked that her new knitting pattern was anti‑CCP, because it kept the stitches from unraveling no matter how many times she pulled on the yarn.",True,False,False,False
+23e63366a45f1007,MedQA-TD,nonliteral,True,8.0,The patient joked that the new coworker’s jokes were so “ammonium chloride” that they left the whole conference room feeling oddly sharp.,True,False,False,False
+89659e8018dcbb6b,MedQA-TD,nonliteral,True,6.0,"The patient joked that the company's quarterly report was an “isocitrate dehydrogenase” of finances, turning every line item into a fresh NAD⁺ of profit.",True,False,False,False
+d34bdf6929b47ac8,MedQA-TD,nonliteral,True,8.0,The patient joked that her grocery list was a real “Turner syndrome” because it was missing a second item for every category.,True,False,False,False
+244a94330ed0b089,MedQA-TD,nonliteral,True,9.0,The patient joked that his Wi‑Fi connection was as reliable as a proton pump inhibitor keeping a clogged pipe completely clear.,True,False,False,False
+8d3c6c544196492d,MedQA-TD,nonliteral,True,5.0,"The patient joked that the office printer was a real cholecystectomy, constantly being taken out and swapped for a new one.",True,False,False,False
+9756be899221d45f,MedQA-TD,nonliteral,True,10.0,The patient joked that asking for consent for parental genetic testing was like trying to get a librarian’s permission before borrowing a novel from the shelf.,True,False,False,False
+5494ad34d3c5e286,MedQA-TD,nonliteral,True,9.0,"The patient joked that the office’s weekly brainstorming session was a fibroadenoma of ideas, firm and neatly organized without any painful controversy.",True,False,False,False
+1e21789b3fcf4a72,MedQA-TD,nonliteral,True,8.0,The patient joked that the office’s weekly meeting had such molecular mimicry that every agenda item echoed the one before it.,True,False,False,False
+c8e2116fe27fe635,MedQA-TD,nonliteral,True,8.0,"The patient said that the office gossip was a real calcium‑channel‑blocker, slowing everyone’s conversation flow to a lazy crawl.",True,False,False,False
+bb7846349c84cfa3,MedQA-TD,nonliteral,True,4.0,"The patient joked that his friend's party decorations had an “erythema infectiosum” theme, with bright red cheek‑shaped balloons everywhere.",True,False,False,False
+49487e5a3a81ce61,MedQA-TD,nonliteral,True,3.0,The patient joked that the garden’s ejection fraction was low because the sprinklers barely managed to “pump” water onto the roses.,True,False,False,False
+99487359a917c1c5,MedQA-TD,nonliteral,True,7.0,The patient joked that the office printer’s paper feed was as lax as a low‑tone lower esophageal sphincter on a lazy Sunday.,True,False,False,False
+606cb5374468a5d0,MedQA-TD,nonliteral,True,12.0,"The patient said that the finale of the TV series was such a bereavement episode, it left everyone in the living room feeling like they’d just lost a dear friend.",True,False,False,False
+049b9562c1c004e8,MedQA-TD,nonliteral,True,5.0,"The patient joked that the office printer suffered from amelia, refusing to produce any “limbs” of paper.",True,False,False,False
+30915dd2f2a9e981,MedQA-TD,nonliteral,True,6.0,"The patient joked that the office Wi‑Fi was like a neostigmine, keeping everyone's connections perpetually “on” and never letting them log off.",True,False,False,False
+cf2181835d43b59c,MedQA-TD,nonliteral,True,1.0,"The patient joked that the new pizza topping combo was a teratoma of flavors, a wild mix of ingredients that didn’t quite belong together.",True,False,False,False
+490963997c3b7d18,MedQA-TD,nonliteral,True,6.0,"The patient joked that his kitchen cabinets were suffering from amyloid plaque buildup, with crumbs piling up like stubborn little deposits.",True,False,False,False
+4984fb5d9eab8f00,MedQA-TD,nonliteral,True,6.0,The patient joked that the office kitchen’s snack drawer had such a decreased residual volume that even the crumbs seemed to have vanished.,True,False,False,False
+44098f41515cfb7f,MedQA-TD,nonliteral,True,8.0,"The patient joked that his old laptop’s reboot cycle was as relentless as HTLV‑1’s proviral integration, never giving up until it finally crashed.",True,False,False,False
+6aaab1443ab14ab0,MedQA-TD,nonliteral,True,10.0,The patient joked that his group chat’s rumors spread as persistently as gonorrhea in a crowded party.,True,False,False,False
+aa59735a5991cf92,MedQA-TD,nonliteral,True,3.0,The patient joked that the skyline’s silhouette had a micrognathic chin and a thin‑upper‑lip edge that made the city look perpetually pensive.,True,False,False,False
+eb5c28a74c93b88c,MedQA-TD,nonliteral,True,10.0,The patient joked that the endless paperwork created such an obstructive airflow obstruction in the office that even the coffee couldn't get through.,True,False,False,False
+b279c23ff395f7ab,MedQA-TD,nonliteral,True,3.0,The patient joked that the meeting’s agenda was so disorganized it caused an extensor hallucis longus of his enthusiasm.,True,False,False,False
+006d4761d8462362,MedQA-TD,nonliteral,True,6.0,"The patient joked that his playlist was acid‑fast bacilli, staying stubbornly resistant to any remix.",True,False,False,False
+56cecb75e2e8857c,MedQA-TD,nonliteral,True,12.0,"The patient joked that the new restaurant’s menu was a manic burst of flavors, each dish more extravagant than the last.",True,False,False,False
+8ed7909404f4e9ab,MedQA-TD,nonliteral,True,2.0,The patient joked that the Wi‑Fi signal in the lobby was anemic compared to the lightning‑fast connection in the conference room.,True,False,False,False
+dbc9767443af9fa6,MedQA-TD,nonliteral,True,14.0,"The patient joked that the office printer was like an AMP, constantly amplifying every document it printed.",True,False,False,False
+90634c578296b610,MedQA-TD,nonliteral,True,4.0,The patient joked that the office’s new perfume was as subtle and lingering as fluticasone in a quiet hallway.,True,False,False,False
+419beb8bb5807ea1,MedQA-TD,nonliteral,True,5.0,"The patient said that the office's filing system was megaloblastic, with enormous, unwieldy folders that never seemed to line up properly.",True,False,False,False
+7ca72dac9effa21b,MedQA-TD,nonliteral,True,9.0,The patient said that the new conference room table was as expansive as a 14‑week‑size uterus.,True,False,False,False
+a0f71b1de4a7298b,MedQA-TD,nonliteral,True,8.0,"The patient said that the office's budget spreadsheet was showing signs of squamous cell hyperplasia, with rows thickening and multiplying far beyond the usual limits.",True,False,False,False
+fc4a86a30138deae,MedQA-TD,nonliteral,True,4.0,The patient joked that his friend's ability to juggle multiple projects was as flexible as a flexor carpi radialis tendon.,True,False,False,False
+b762a3bf632f555e,MedQA-TD,nonliteral,True,6.0,"The patient joked that the office coffee machine was like sinusoidal endothelial cells, letting the espresso glide through the cup with effortless flow.",True,False,False,False
+ddad96a5e138131e,MedQA-TD,nonliteral,True,5.0,"The patient said that the questionnaire felt like a textbook example of interviewer bias, with the interviewer’s leading tone steering every answer.",True,False,False,False
+b67bec7bd5c8725a,MedQA-TD,nonliteral,True,4.0,The patient said that the garden’s “growth hormone” was why the tomatoes were bursting with size.,True,False,False,False
+b929d181e4175d53,MedQA-TD,nonliteral,True,8.0,"The patient said that the office gossip was like activated charcoal, soaking up every rumor that drifted by.",True,False,False,False
+5dbbc4bc062f2806,MedQA-TD,nonliteral,True,7.0,"The patient joked that the office gossip acted like a loop diuretic, draining everyone's patience in record time.",True,False,False,False
+34f7ff87f7031979,MedQA-TD,nonliteral,True,12.0,"The patient joked that the office printer’s paper jam was an ERCP, needing a retrograde push to get the sheets moving again.",True,False,False,False
+3b8b4c46aacb419b,MedQA-TD,nonliteral,True,3.0,"The patient joked that the company’s quarterly report was a real phyllodes, constantly expanding its pages and details with each new release.",True,False,False,False
+6908ebf4981ae5ea,MedQA-TD,nonliteral,True,7.0,"The patient joked that the lead dancer’s performance was the nucleolus of the show, the tiny core that kept everything else organized.",True,False,False,False
+a73077e46b9db1df,MedQA-TD,nonliteral,True,12.0,The patient joked that trying to find a parking spot during lunch was like sequencing the CFTR gene—extremely detailed and surprisingly elusive.,True,False,False,False
+1707be7d39b7d11a,MedQA-TD,nonliteral,True,2.0,You find out that he has recently been fired from his job as a salesperson for months of tardiness and poor performance.,False,True,False,False
+2547cff17116860c,MedQA-TD,nonliteral,True,2.0,"The patient joked that the office coffee’s foam had a right‑ventricular pressure of 25/10 mmHg, just enough to keep it from spilling over.",True,False,False,False

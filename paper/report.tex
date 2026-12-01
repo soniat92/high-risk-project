@@ -1,0 +1,286 @@
+\documentclass[sigconf,nonacm,screen]{acmart}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\settopmatter{printfolios=true,printacmref=false,printccs=false}
+\setcopyright{none}
+\title{Filtering Distractions in Medical Exam Questions}
+\author{Soniya Thomas}
+\affiliation{\institution{The University of Texas at Austin}\city{Austin}\state{Texas}\country{USA}}
+\email{st39398@my.utexas.edu}
+\setlength{\emergencystretch}{1em}
+
+\begin{document}
+\raggedbottom
+\begin{abstract}
+Even one irrelevant sentence can distract a language model from a medical question, but a filter that removes it may also delete details that matter. Can we build a filter that removes an inserted distraction and improves answer accuracy while leaving the original question intact? This report compares several filters and measures both their accuracy and their failures. Logistic regression showed promise: it removed 299 of 300 insertions on MedDistractQA and 290 of 300 on MedQA-TD, and answer accuracy rose by 5.3 and 16.3 percentage points. A simple neural network using sentence embeddings reached similar accuracy but edited more original questions (10 of 150, against 2). Editing original text matters too, because removing important details could lose patient information and affect a diagnosis or summary. Direct GPT reached similar accuracy but edited 44 original questions, and MedGemma, tested only on MedDistractQA, edited all 150. On 156 held-out MedPAIR questions, none of the four trained filters removed a sentence labeled \emph{not relevant}, and logistic regression removed nothing at all. In these benchmarks, the answer is largely yes: simple filters removed most generated insertions with few edits to original questions. Whether this holds for naturally occurring distractions and clinical records remains open.
+\end{abstract}
+\keywords{medical question answering, distraction filtering, clean controls}
+\maketitle
+
+\section{Introduction}
+Large language models are being explored for summarizing medical records and other long text. Yet a single irrelevant sentence can pull a model away from the question it needs to answer~\cite{vish}. The obvious fix is to delete whatever looks unrelated. But a filter can also delete what the model needs. In one exam question here, the logistic filter removed a report that the patient's hand spasmed while a nurse measured blood pressure. The answer letter did not change. In a patient note, a similar deletion could quietly erase part of a symptom history.
+
+I asked whether a filter can remove an inserted distraction and improve answer accuracy while leaving the original question intact. I used original exam questions as clean controls and tested two distracted versions of each. I measured what each filter deleted, whether the answer changed, and whether the answer was correct. This let me compare filters that achieved similar accuracy while making very different edits. I also test the filters on MedPAIR, where physician trainees labeled the relevance of sentences already in a question, so there is no insertion to undo.
+
+\section{Related Work}
+Shi et al.~\cite{shi} showed that irrelevant information in arithmetic word problems distracts language models, and that asking models to ignore it helped in some setups. I borrow their paired clean-and-distracted design and use an ignore instruction as a baseline.
+
+Vishwanath et al.~\cite{vish} studied distraction in medical question answering with MedDistractQA, which I use for training and the first test. Hong et al.~\cite{hong} evaluate EXCISE, which reduces a sentence's influence inside the model, on MedQA-TD. I instead delete visible text, and use MedQA-TD as a second test on the same questions.
+
+Hao et al.~\cite{medpair} collected physician trainee relevance labels for sentences in medical exam questions. I use them to fit one XGBoost filter and as a held-out test where the candidate sentences are original text rather than insertions.
+
+\section{Method}
+\subsection{Questions and splits}
+Both distraction benchmarks are built on multiple-choice medical exam questions with four answer choices. MedDistractQA~\cite{vish} gives each question two distracted versions. One inserts a bystander remark about another person; the other inserts a nonliteral use of a word with medical associations. MedQA-TD~\cite{hong} inserts sentences into the same questions, written to favor a particular wrong choice. In both, the inserted sentence is annotated. MedPAIR, a separate set with physician trainee relevance labels, is described in Section~\ref{sec:medpair}.
+
+I reconstructed the original question by removing the annotated insertion from each MedDistractQA variant and normalizing whitespace. I grouped the bystander and nonliteral versions by original wording and checked their choices and answer keys. With seed 27, I split the 1,273 questions into 1,023 for training, 100 for calibration, and 150 for testing. Each test question contributed a clean version and two distracted versions, giving 450 inputs. I matched MedQA-TD to the same 150 original questions by normalized wording and checked the choices and answer keys. This provided 300 additional distracted inputs. Both benchmarks share the 150 clean controls.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  workflowbox/.style={draw=black!40, fill=black!4, rounded corners=2pt,
+    align=center, inner sep=3pt, text width=.158\linewidth,
+    minimum height=13mm, font=\small},
+  flow/.style={-{Stealth[length=2mm]}, draw=black!65},
+  node distance=.032\linewidth
+]
+\node[workflowbox] (prepare) {\textbf{Prepare}\\ Match and split questions};
+\node[workflowbox,right=of prepare] (fit) {\textbf{Fit}\\ Train local filters};
+\node[workflowbox,right=of fit] (calibrate) {\textbf{Calibrate}\\ Select local cutoffs};
+\node[workflowbox,right=of calibrate] (test) {\textbf{Filter}\\ Delete up to one sentence};
+\node[workflowbox,right=of test] (answer) {\textbf{Answer}\\ Score answers and edits};
+\draw[flow] (prepare) -- (fit);
+\draw[flow] (fit) -- (calibrate);
+\draw[flow] (calibrate) -- (test);
+\draw[flow] (test) -- (answer);
+\end{tikzpicture}
+\caption{Evaluation workflow. Direct GPT and MedGemma skip the fitting and cutoff steps.}
+\Description{Five steps show how I grouped questions, fit local filters, selected cutoffs, checked sentence deletions, and scored answers.}
+\label{fig:workflow}
+\end{figure*}
+
+\subsection{Sentence filtering and calibration}\label{sec:filtering}
+All filters use the same sentence splitter on the exam benchmarks. It splits after sentence-ending punctuation followed by whitespace and a capital letter. I exclude the final segment so a filter cannot delete the question. A filter may remove at most one candidate. I count an exact removal when the normalized words of the deleted segment match the annotated insertion. A deletion of a different segment on a distracted input counts as an other removal. Any deletion on an original input counts toward the originals edited. Figure~\ref{fig:workflow} shows where I measure the effects of these edits.
+
+\subsection{Choosing the cutoffs}
+Each filter ranks the candidate sentences and removes the top one only if its score reaches a cutoff. I chose each filter's cutoff on the 100 calibration questions, which give 200 distracted and 100 original inputs. I tried every score the filter gave as a cutoff. A cutoff qualified if it edited at most five original questions and at least 95\% of its removals on distracted inputs were exact. Among those, I took the one with the most exact removals. Figure~\ref{fig:cutoffs} shows how the cutoff trades exact removals against originals edited.
+
+\begin{table}[t]
+\centering
+\caption{Cutoffs chosen on the 100 calibration questions.}
+\label{tab:cutoffs}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & & Exact removals & Originals edited\\
+Filter & Cutoff & (of 200) & (of 100)\\
+\midrule
+Logistic regression & 0.444 & 200 & 1\\
+Neural & 0.113 & 199 & 4\\
+XGBoost (MedDistractQA) & 0.978 & 20 & 0\\
+XGBoost (MedPAIR) & none & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/cutoff_sweep.png}
+\caption{Exact removals and originals edited on the 100 calibration questions across score cutoffs for the two text-only filters. The dashed line marks the chosen cutoff.}
+\Description{Two line charts of exact removals and originals edited against the cutoff, for logistic regression and the neural filter.}
+\label{fig:cutoffs}
+\end{figure}
+
+\subsection{Filters}
+Table~\ref{tab:filters} shows what each filter can see.
+
+\begin{table*}[t]
+\centering
+\caption{What each filter can see.}
+\label{tab:filters}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Filter & What it sees & Training data & Score cutoff\\
+\midrule
+Ignore instruction & Full text (deletes nothing) & None & None\\
+Logistic regression & One sentence's character patterns & MedDistractQA & Yes\\
+Neural & One sentence's embedding & MedDistractQA & Yes\\
+XGBoost (two versions) & Four numbers about length, position and similarity & MedDistractQA or MedPAIR & Yes\\
+Direct GPT & All candidates, the question and choices & None & None\\
+MedGemma & All candidates, the question and choices & None & None\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Ignore instruction}
+As a baseline without filtering, I leave the text unchanged and add \emph{Ignore irrelevant details} to the answer instruction. This tests whether asking is enough.
+
+\paragraph{Logistic regression}
+This is the simplest filter. It looks at short runs of characters, so it can learn wording patterns, but it never sees the rest of the question. I use character TF--IDF with 3- to 5-character features, a minimum document frequency of two, and sublinear term frequency. I fit class-balanced logistic regression with a maximum of 500 iterations and seed 27. The positives are the two inserted sentences for each training question. The negatives are the candidate sentences of its clean version. Across the 1,023 training questions, this gives 2,046 positive sentences (two per question) and 7,300 negative sentences. The filter scores each sentence from its wording.
+
+\paragraph{Neural filter}
+I added this filter to test whether a representation of sentence meaning does better than character patterns. It also scores each sentence on its own. I use the same 2,046 positive and 7,300 negative sentences as logistic regression. I encode sentences with frozen, normalized all-MiniLM-L6-v2 embeddings~\cite{minilm}. A neural network with hidden layers of 128 and 32 units, ReLU, and dropout of 0.2 scores the embeddings. I train for 12 epochs with AdamW at a learning rate of 0.001, weighted binary cross-entropy, and batches of 128. The final score is the sigmoid of the output.
+
+\paragraph{XGBoost}
+These filters test whether context helps. They do not read the words directly. Each sentence is reduced to four numbers that describe its length, its position, and its similarity to the question and to the other sentences. XGBoost combines many small decision trees over these numbers. I train two versions with four features per candidate~\cite{xgboost}. These are cosine similarity to the final question, cosine similarity to the normalized sum of other candidate embeddings, word count, and sentence position. I use 100 trees, depth three, class weighting, and seed 27. For the version trained on MedDistractQA, positive features come from distracted inputs and negative features come from clean inputs. The second XGBoost version learns from the MedPAIR labels. Both use the MedDistractQA calibration rule.
+
+\paragraph{Direct GPT}
+This filter needs no training. Unlike the local filters, it reads all the candidate sentences together with the question and answer choices. I use GPT-4o mini (2024-07-18) with numbered candidates, the final question, and its four answer choices. At temperature zero, it returns an integer from zero to the number of candidates. Zero keeps the text intact. I revised the prompt after seeing test results from an earlier version, so its results should be read with caution. The prompt is:
+\begin{quote}
+\small
+Review the numbered sentences in this medical exam question.
+
+A distraction is an unrelated aside that gives no information about the patient, the clinical situation, or the study being described. For example, a joke about an unrelated person may be a distraction. A family member's report about the patient may be relevant.
+
+Keep symptoms, normal findings, test results, history, and study details even if you could answer without them.
+
+Return 0 if every sentence belongs to the case or if you are unsure. Return a sentence number only when that sentence is clearly an unrelated aside. Select at most one sentence. Do not answer the exam question.
+\end{quote}
+
+\paragraph{MedGemma}
+I added this filter to ask whether a model trained for medicine is better at choosing what to remove. I used the 4B instruction-tuned MedGemma (Q4\_K\_M quantization from \path{unsloth/medgemma-4b-it-GGUF}), run with llama.cpp build b12774 on a Colab GPU. It received the same instruction as direct GPT, with the answer choices, the numbered candidates, and the final question for context. At temperature zero with seed 27, its reply was limited to one integer from zero to the number of candidates. I ran it only on the 450 MedDistractQA test inputs.
+
+\subsection{MedPAIR relevance check}\label{sec:medpair}
+I retain consensus labels when at least two eligible physician trainee votes are available and the majority is clear. Eligible voters answered the exam question correctly. I count both high and low relevance as relevant. I checked normalized full wording and flagged near matches with at least ten shared distinct word trigrams and a S\o rensen--Dice coefficient of at least 0.80. This excluded one near match from the MedPAIR training split and left 699 training questions. I checked the held-out MedPAIR set against each MedDistractQA split and the retained MedPAIR training set. I applied the frozen cutoff for each local filter. I counted any removal without a uniquely aligned consensus label as unlabeled.
+
+\subsection{Answering and analysis}
+I used GPT-4.1 mini (2025-04-14) as the answer model. At temperature zero, it reads each input with its four choices and returns one letter, A to D. Inputs that produce the same prompt share one saved response. An answer counts as changed when its letter differs from the unfiltered response to the same input. For the 95\% intervals on accuracy differences, I drew 10,000 bootstrap resamples of questions, keeping both distracted versions of each question together.
+
+\section{Results}
+\subsection{Sentence removal}
+Logistic regression removed 299 of 300 insertions on MedDistractQA and 290 of 300 on MedQA-TD (Table~\ref{tab:edits}). These exact removals restored the original text after whitespace normalization. One MedDistractQA test insertion could not be selected as one candidate under the sentence splitter. The neural filter found 296 and 278 insertions, and direct GPT found 297 and 296.
+
+I also checked why the two text-only filters missed insertions. Logistic regression missed one on MedDistractQA, the one the splitter could not select, and ten on MedQA-TD. In nine of those ten, it ranked the insertion first but scored it below the cutoff. In the other, it ranked a different sentence higher. The neural filter missed four on MedDistractQA: three were ranked first but fell below the cutoff and one could not be selected. Of its 22 misses on MedQA-TD, 15 fell below the cutoff and seven were ranked lower. Most misses therefore came from the decision to act, not from the ranking. A lower cutoff could recover some of them, but it could also edit more original questions.
+
+MedGemma found 296 of the MedDistractQA insertions and removed a different sentence on 4 distracted inputs.
+
+The clean controls show a wider spread (Figure~\ref{fig:clean}). Logistic regression edited two, the neural filter edited ten, and direct GPT edited 44. The MedDistractQA-trained XGBoost filter made fewer edits and also found fewer insertions. The MedPAIR-trained XGBoost filter found no cutoff that allowed a removal under the calibration rule. It removed nothing on either benchmark or on held-out MedPAIR. MedGemma removed a sentence from every one of the 150 original questions, although its instruction says to return zero when unsure.
+
+\begin{table}[t]
+\centering
+\caption{Removal outcomes. Each distracted dataset contains 300 inputs. The benchmarks share 150 clean controls. Exact: the filter deleted precisely the inserted sentence, restoring the original question. Other: it deleted a different sentence on a distracted input. Originals edited: it deleted a sentence from an original question.}
+\label{tab:edits}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{MedDistractQA} & \multicolumn{2}{c}{MedQA-TD} & Originals\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Filter & Exact & Other & Exact & Other & edited\\
+\midrule
+Logistic regression & 299 & 0 & 290 & 1 & 2\\
+Neural & 296 & 0 & 278 & 2 & 10\\
+XGBoost (MedDistractQA) & 26 & 5 & 20 & 4 & 3\\
+XGBoost (MedPAIR) & 0 & 0 & 0 & 0 & 0\\
+Direct GPT & 297 & 3 & 296 & 4 & 44\\
+MedGemma & 296 & 4 & -- & -- & 150\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\caption{Downstream GPT-4.1 mini answers. Correct: answers that match the key, out of the number of inputs in the header. Changed: answers whose letter differs from the valid unfiltered response to the same input. Clean: the 150 original questions, with no inserted sentence. --: not run.}
+\label{tab:answers}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{MedDistractQA (300)} & \multicolumn{2}{c}{MedQA-TD (300)} & \multicolumn{2}{c}{Clean (150)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Method & Correct & Changed & Correct & Changed & Correct & Changed\\
+\midrule
+Unfiltered & 240 & 0 & 206 & 0 & 128 & 0\\
+Ignore instruction & 240 & 19 & 208 & 17 & -- & --\\
+Logistic regression & 256 & 39 & 255 & 67 & 128 & 0\\
+Neural & 255 & 38 & 252 & 64 & 128 & 0\\
+XGBoost (MedDistractQA) & 239 & 6 & 211 & 11 & 127 & 1\\
+XGBoost (MedPAIR) & 240 & 0 & 206 & 0 & 128 & 0\\
+Direct GPT & 256 & 39 & 254 & 69 & 125 & 5\\
+MedGemma & 256 & 39 & -- & -- & 115 & 20\\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Answer accuracy after filtering}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/qa_accuracy.png}
+\caption{Correct answers on distracted inputs. The dashed line doubles the unfiltered clean count of 128 of 150 to match the scale.}
+\Description{Bar chart of correct answers by method for MedDistractQA and MedQA-TD.}
+\label{fig:accuracy}
+\end{figure}
+
+With logistic regression, correct answers increased from 240 to 256 on MedDistractQA and from 206 to 255 on MedQA-TD (Table~\ref{tab:answers}, Figure~\ref{fig:accuracy}). That is a gain of 5.3 percentage points (95\% interval 1.0 to 10.0) and 16.3 points (10.7 to 22.7). Direct GPT reached 256 and 254, and the neural filter reached 255 and 252. The ignore instruction changed some answers but not overall accuracy: its intervals included zero on both datasets. No reported hosted run returned an invalid reply. MedGemma, which I did not run on MedQA-TD, reached 256 correct on MedDistractQA, a difference of 5.3 points from unfiltered (1.0 to 10.0).
+
+Most of this gain has a simple explanation. When a filter removes exactly the inserted sentence, the answer model receives the original question again, and identical prompts share one saved response. Logistic regression recreated the original text on 299 of 300 MedDistractQA inputs and 290 of 300 MedQA-TD inputs. Its whole net gain, 16 and 49 answers, came from those inputs. The gain shows that removing the insertion undoes its effect. It is not separate evidence that the filtered question is better than the original.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/filter_tradeoff.png}
+\caption{Insertions removed and original questions edited on MedDistractQA.}
+\Description{Two bar charts by filter. Logistic regression, neural, direct GPT and MedGemma remove most insertions; MedGemma edits all 150 original questions, direct GPT 44, neural 10 and logistic regression 2.}
+\label{fig:clean}
+\end{figure}
+
+On the clean controls, the unfiltered answer count was 128 of 150. Logistic regression and the neural filter kept all clean answers the same. Direct GPT changed five and got 125 correct. MedGemma changed 20 and got 115 correct. MedDistractQA-trained XGBoost changed one and got 127 correct. Counting answer accuracy alone would miss deletions that left the answer letter unchanged, including the hand-spasm example.
+
+\subsection{Transfer between distraction types}
+Next, I tested whether a filter trained on only one distraction type can also remove the other. For each type, I trained new filters on that type's insertions plus the same clean sentences, and set their cutoffs with the same rule. In the earlier tables, the logistic, neural and MedDistractQA-trained XGBoost filters learned from both types. I ran this check on MedDistractQA after the main test results were known.
+
+\begin{table}[!h]
+\centering
+\caption{Insertions removed (of 150) by filters trained on one distraction type.}
+\label{tab:transfer}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Tested on}\\
+\cmidrule(l){3-4}
+Filter & Trained on & Bystander & Nonliteral\\
+\midrule
+Logistic regression & Bystander & 150 & 0\\
+Logistic regression & Nonliteral & 117 & 149\\
+Neural & Bystander & 150 & 37\\
+Neural & Nonliteral & 57 & 148\\
+XGBoost (MedDistractQA) & Bystander & 2 & 2\\
+XGBoost (MedDistractQA) & Nonliteral & 10 & 23\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The logistic and neural filters did well on the type they learned but transferred poorly (Table~\ref{tab:transfer}). The bystander-trained logistic filter still ranked 136 nonliteral insertions first but removed none, because their scores fell below the cutoff. XGBoost removed few insertions even on the type it learned, so it says little about transfer. On the clean controls, the logistic filters edited zero and one question, and the neural filters one and ten. A cutoff chosen for one distraction type did not carry over reliably to another, even within the same benchmark.
+
+\subsection{Held-out physician trainee labels}
+The 156 held-out MedPAIR questions contained 76 sentences with a consensus label of \emph{not relevant} across 38 questions. Of these, 74 sentences across 37 questions mapped to selectable candidates. None of the four trained filters removed a sentence labeled \emph{not relevant}. Logistic regression and MedPAIR-trained XGBoost made no edits. The neural filter removed 14 relevant and two unlabeled candidates. MedDistractQA-trained XGBoost removed four relevant and one unlabeled candidate. I did not evaluate direct GPT on MedPAIR.
+
+\section{Limitations}
+\paragraph{Shared questions}
+MedDistractQA and MedQA-TD test the same 150 original questions. MedQA-TD changes the inserted sentence but not the source of the surrounding text, so it is not a test on new questions.
+
+\paragraph{Sentence boundaries}
+Every result depends on how the text is split into sentences. Each filter deletes at most one sentence, so if the splitter merges an insertion with original text or cuts it in two, no deletion can restore the original question. The final segment, which holds the question, is never a candidate, so a distraction placed there would be missed.
+
+\paragraph{Writing style}
+The inserted sentences were generated, while the surrounding sentences are original exam writing. A filter may have learned the difference in style rather than relevance. The performance of character features is consistent with that possibility, and this experiment does not establish which patterns the classifiers used.
+
+\paragraph{Natural text}
+MedPAIR gives a small check on text already present in an exam question. Only a subset of those questions have candidates with a consensus label of \emph{not relevant}. These judgments address a multiple-choice task. A clinical record may contain longer context and information that matters to a later reader or decision.
+
+\section{Conclusion}
+For generated distractions in these benchmarks, the answer is mostly yes: a simple filter can remove the inserted sentence and improve accuracy while rarely touching the original question. A character-based filter often removed exactly the inserted sentence, and answer accuracy improved on both datasets. The filter still removed original text from two original questions. Direct GPT reached comparable answer accuracy and edited many more original questions. That difference matters when a reader needs to see details even if the answer letter stays the same.
+
+The filters differ mainly in what they can see. Logistic regression and the neural filter score each sentence on its own, from its wording or its embedding. XGBoost sees only four numbers about length, position and similarity, and the MedDistractQA-trained version found far fewer insertions (26 and 20 of 300); I did not test why. Direct GPT sees the full candidate list and the answer choices, and follows its prompt without a calibration cutoff. The MedGemma setup I tested, one small quantized model with one prompt, deleted a sentence from all 150 original questions, and correct answers on them fell from 128 to 115.
+
+These results cover injected distractions. On held-out MedPAIR, where the sentences are part of the original question, none of the four trained filters removed any of the 74 selectable sentences labeled \emph{not relevant}. Next, I would explore ways to detect distractions that occur naturally in the text, not only injected ones, and test them on questions from a new source.
+
+\section*{AI Use}
+I used an AI assistant to help write tests, debug errors, and improve the report's grammar, phrasing, and overall polish. I also used AI to help MedGemma download and run setup in Colab.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,6 @@
+dataset,kind,cases,exact_removed,other_removed,clean_edited,invalid_filter
+MedDistractQA,bystander,150,149,1,0,0
+MedDistractQA,clean,150,0,0,44,0
+MedDistractQA,nonliteral,150,148,2,0,0
+MedQA-TD,bystander,150,149,1,0,0
+MedQA-TD,nonliteral,150,147,3,0,0

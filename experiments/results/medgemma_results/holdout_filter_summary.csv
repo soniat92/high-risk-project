@@ -1,0 +1,4 @@
+kind,inputs,edits,exact_removals,other_deletions,invalid
+clean,150,150,0,150,0
+bystander,150,150,149,1,0
+nonliteral,150,150,147,3,0

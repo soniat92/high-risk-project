@@ -1,0 +1,7 @@
+measure,count
+heldout_questions,156
+not_relevant_sentences,76
+questions_with_not_relevant,38
+not_relevant_selectable_sentences,74
+questions_with_selectable_not_relevant,37
+medpair_training_questions,699

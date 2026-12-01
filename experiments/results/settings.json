@@ -1,0 +1,18 @@
+{
+  "seed": 27,
+  "clean_budget": 5,
+  "distracted_precision_minimum": 0.95,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "training_rows": {
+    "MedDistractQA": {
+      "positive": 2046,
+      "negative": 7300
+    },
+    "MedPAIR": {
+      "positive": 228,
+      "negative": 5911
+    }
+  },
+  "xgb_positive_boundary_fallbacks": 5
+}
